@@ -1,34 +1,39 @@
 {
-  "generatedAt": "2026-12-02T11:55:31.457Z",
+  "generatedAt": "2026-12-03T15:59:14.386Z",
   "tier": "tier-1",
   "counts": {
-    "fetched": 2107,
-    "kept": 565,
-    "dropped": 1542,
+    "fetched": 2015,
+    "kept": 523,
+    "dropped": 1492,
     "byVerdict": {
-      "strong": 97,
-      "possible": 236,
-      "weak": 183,
-      "skip": 49
+      "strong": 80,
+      "possible": 219,
+      "weak": 177,
+      "skip": 47
     },
     "droppedByReason": {
-      "excluded-title": 856,
-      "off-role-family": 470,
-      "on-site-only": 18,
-      "non-us-location": 171,
-      "below-comp-floor": 27
+      "excluded-title": 836,
+      "off-role-family": 467,
+      "on-site-only": 16,
+      "non-us-location": 161,
+      "below-comp-floor": 12
     }
   },
   "errors": [
     {
-      "company": "Plaid",
-      "ats": "lever",
-      "message": "Lever \"plaid\" → HTTP 404"
+      "company": "Workday",
+      "ats": "workday",
+      "message": "Workday \"workday\" list (software engineer) → HTTP 429"
     },
     {
       "company": "Unum",
       "ats": "workday",
       "message": "Workday \"unum\" list (software engineer) → HTTP 429"
+    },
+    {
+      "company": "Plaid",
+      "ats": "lever",
+      "message": "Lever \"plaid\" → HTTP 404"
     }
   ],
   "candidates": [
@@ -41,7 +46,7 @@
       "remote": true,
       "url": "https://careers.airbnb.com/positions/8431720?gh_jid=8431720",
       "descriptionText": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.\n\nThe Difference You Will Make:\n\nThe Service Tools team's mission is to enable Airbnb backend developers to develop, test, and maintain their code quickly and reliably. We own the standard development lifecycle for service owners — from AI-assisted development, through the build system, integration testing and code review, to how services get built for deployment. This represents Airbnb's largest cohort of developers, and you will have a direct impact on their productivity.\n\nAs a Staff Engineer, you will set technical direction rather than only deliver against it. You will own a platform-spanning area of the developer lifecycle end to end — framing the problem, building the measurement that proves it matters, driving a roadmap with partner teams across the company, and growing the engineers who build it with you. The next 18–24 months of this platform are genuinely open: agentic development is changing what the inner loop looks like, and we want someone who wants to help decide what it should become.\n\nA Typical Day:\n\nOwning a multi-quarter, platform-spanning workstream — agentic developer workflows, intelligent build…",
-      "postedAt": "2026-12-01T19:56:39-05:00",
+      "postedAt": "2026-12-03T01:52:23-05:00",
       "score": {
         "fit": 95,
         "verdict": "strong",
@@ -60,30 +65,29 @@
       }
     },
     {
-      "id": "7f2f13da",
-      "source": "workday",
-      "company": "Workday",
-      "title": "Senior Software Development Engineer",
-      "location": "USA.VA.Reston — United States of America",
-      "remote": "unknown",
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USAVAReston/Senior-Software-Development-Engineer_JR-0104081",
-      "descriptionText": "Your work days are brighter here.\n\nWe’re obsessed with making hard work pay off, for our people, our customers, and the world around us. As a Fortune 500 company and a leading AI platform for managing people, money, and agents, we’re shaping the future of work so teams can reach their potential and focus on what matters most. The minute you join, you’ll feel it. Not just in the products we build, but in how we show up for each other. Our culture is rooted in integrity, empathy, and shared enthusiasm. We’re in this together, tackling big challenges with bold ideas and genuine care. We look for curious minds and courageous collaborators who bring sun-drenched optimism and drive. Whether you're building smarter solutions, supporting customers, or creating a space where everyone belongs, you’ll do meaningful work with Workmates who’ve got your back. In return, we’ll give you the trust to take risks, the tools to grow, the skills to develop and the support of a company invested in you for the long haul. So, if you want to inspire a brighter work day for everyone, including yourself, you’ve found a match in Workday, and we hope to be a match for you too.\n\nAbout the Team\nThe Data Platform and Observability team, located in Pleasanton, CA; Boston, MA; Boulder, CO, Atlanta, GA, and Dublin, Ireland, empowers real-time insights across Workday's platforms, infrastructure, and applications. Our mission is to develop and operate a large-scale distributed data platform that fuels…",
-      "postedAt": "2026-09-21",
+      "id": "574a95af",
+      "source": "greenhouse",
+      "company": "Twilio",
+      "title": "Principal Engineer, Cloud Security",
+      "location": "Remote - US",
+      "remote": true,
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8405813",
+      "descriptionText": "Who we are\n\nAt Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n\nOur dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n.\n\nHiring and how we work\n\nWe use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n\nAlso, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n.\n\nSee yourself at Twilio\n\nJoin the team as Twilio’s next Principal Engineer, Cloud Security\n\nAbout the job\n\nThis position is needed to lead the strategic design, implementation, and governance of Twilio's global cloud security architecture and infrastructure.\n\nAs a Principal Cloud Security Engineer, you will shape Twilio's cloud security strategy, driving secure-by-default architecture across multi-cloud environments. You will tackle complex infrastructure challenges, championing robust protection mechanisms…",
+      "postedAt": "2026-12-03T09:40:47-05:00",
       "score": {
-        "fit": 95,
+        "fit": 92,
         "verdict": "strong",
-        "rationale": "Senior Software Development Engineer at Workday scores 95/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Strong engineering culture; HCM / group-benefits domain overlap — Ryan's EOI / Absence Management experience translates directly. Concerns: comp unstated; remote unstated.",
+        "rationale": "Principal Engineer, Cloud Security at Twilio scores 92/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Strong engineering culture; Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
           "Platform / reliability / observability — Ryan's secondary strength",
           "AI-native engineering (a SWE who drives AI adoption)",
           "Strong engineering culture",
-          "HCM / group-benefits domain overlap — Ryan's EOI / Absence Management experience translates directly"
+          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
         ],
         "concerns": [
-          "comp unstated",
-          "remote unstated"
+          "comp unstated"
         ]
       }
     },
@@ -96,7 +100,7 @@
       "remote": true,
       "url": "https://careers.airbnb.com/positions/8238592?gh_jid=8238592",
       "descriptionText": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.\n\nThe Community You Will Join\n\nAs a Senior Staff Engineer on Airbnb's Guest & Host team, you'll set the technical direction for the backend platforms at the core of our marketplace. These systems store and serve listing data for Stays, Experiences, and Services, and they decide whether each listing is searchable, visible, and bookable. They also uphold the quality bar for hosts through ML, enforcement, and host guidance. As AI-assisted features and agents become first-class clients of these systems, you'll shape how our APIs, data provenance, and architecture evolve to stay stable, simple, and extensible. You'll partner with engineers across Guest & Host, Trust, Infrastructure, and our AI Platform team to define how listings and quality architecture fits with the rest of Airbnb.\n\nA Typical Day:\n\nSet the multi-year technical strategy and roadmap for Listings and Quality backend, and bring the team and stakeholders along.\n\nPartner with AI Platform, Trust, Infrastructure, and Product teams to shape how Listings and Quality architecture fits with the rest of Airbnb, and set the platform contracts between them.\n\nDesign APIs,…",
-      "postedAt": "2026-12-01T19:56:39-05:00",
+      "postedAt": "2026-12-03T01:52:23-05:00",
       "score": {
         "fit": 92,
         "verdict": "strong",
@@ -122,7 +126,7 @@
       "remote": true,
       "url": "https://careers.airbnb.com/positions/8325753?gh_jid=8325753",
       "descriptionText": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.\n\nThe Community You Will Join:\n\nThe UI Foundation team has a deep history at Airbnb, responsible for the design system, accessibility, motion, and the tooling that connects how Airbnb designs and builds products. Within UI Foundation, the UI Tooling team is the connective tissue between Airbnb's Design Language System and the day-to-day workflows of hundreds of designers, engineers, and product managers across the company.\n\nUI Tooling owns the platforms, integrations, and tooling that power how designers, engineers, and product managers work - spanning design tooling, UI engineering workflow tooling, collaboration platforms, and increasingly, AI-powered workflows across all three. As AI enablement for designers and engineers accelerates, this team sits at the center of some of Airbnb's most strategic infrastructure investments.\n\nThe Difference You Will Make:\n\nAs a Staff Software Engineer on the UI Tooling team, you will lead our prototyping and rapid deployment platform, Kyber. You will drive implementation, maintenance, and scaling of a system that supports thousands of internal projects and users and enables…",
-      "postedAt": "2026-12-01T19:56:39-05:00",
+      "postedAt": "2026-12-03T01:52:23-05:00",
       "score": {
         "fit": 92,
         "verdict": "strong",
@@ -147,8 +151,8 @@
       "location": "Remote US",
       "remote": true,
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8015279003",
-      "descriptionText": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nWe are reinventing credit cards entirely. We are working directly with card issuers to change how credit is used throughout the world, creating new types of cards that work for both their everyday lives and large purchases with extremely straightforward, flexible terms. We are looking for a Senior Staff Software Engineer to take on a critical role in defining and leading technical excellence. You’ll partner with other engineering leaders in revolutionizing the way the team works, shaping the culture of engineering across Cards.\n\nYou will lead from the front on AI while holding the bar high on quality. You’ll collaborate with engineering leaders, create and implement technical strategy across full-stack teams, and coordinate closely with stakeholders to build scalable, reliable, and high-performing solutions. You'll help shape best practices, guide architectural choices, and drive the successful delivery of critical initiatives.\n\nThis role requires a high level of technical ability, leadership and project management skills, strong cross-functional communication, and a customer-first mindset.\n\nWhat You'll Do\n\nLead the vision – Define the technical direction, long-term technical roadmap, and strategic initiatives in Cards.\n\nBe a role model - Lead from the front as an example in using AI to build fast,…",
-      "postedAt": "2026-12-01T14:26:48-05:00",
+      "descriptionText": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nWe are reinventing credit cards entirely. We are working directly with card issuers to change how credit is used throughout the world, creating new types of cards that work for both their everyday lives and large purchases with extremely straightforward, flexible terms. We are looking for a Senior Staff Software Engineer to take on a critical role in defining and leading technical excellence. You’ll partner with other engineering leaders in revolutionizing the way the team works, shaping the culture of engineering across Cards.\n\nYou will lead from the front on AI while holding the bar high on quality. You’ll collaborate with engineering leaders, create and implement technical strategy across full-stack teams, and coordinate closely with stakeholders to build scalable, reliable, and high-performing solutions. You'll help shape best practices, guide architectural choices, and drive the successful delivery of critical initiatives.\n\nThis role requires a high level of technical ability, leadership and project management skills, strong cross-functional communication, and a customer-first mindset.\n\nWhat You'll Do\n\nDrive the technical direction, AI adoption vision, and innovation for over 100 engineers. Influence engineering company-wide\n\nLead the vision – Define the technical direction, long-term…",
+      "postedAt": "2026-12-02T17:33:20-05:00",
       "score": {
         "fit": 92,
         "verdict": "strong",
@@ -167,195 +171,6 @@
       }
     },
     {
-      "id": "15def300",
-      "source": "greenhouse",
-      "company": "Twilio",
-      "title": "Staff Mobile Software Engineer (P4)",
-      "location": "Remote - US",
-      "remote": true,
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8067027",
-      "descriptionText": "Who we are\n\nAt Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n\nOur dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n.\n\nHiring and how we work\n\nWe use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n\nAlso, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n.\n\nSee yourself at Twilio\n\nJoin the team as Twilio's next Staff Mobile Software Engineer for Stytch, where you'll shape the next generation of identity and fraud prevention products.\n\nAbout the job\n\nThe position is needed to help scale Stytch’s core identity and fraud products as we bring Stytch capabilities to Twilio’s full customer base, delivering secure, developer-first identity and fraud prevention experiences. You’ll build mobile SDK products that power authentication, fraud detection and prevention as…",
-      "postedAt": "2026-12-01T12:47:33-05:00",
-      "score": {
-        "fit": 92,
-        "verdict": "strong",
-        "rationale": "Staff Mobile Software Engineer (P4) at Twilio scores 92/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Strong engineering culture; Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Strong engineering culture",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": [
-          "comp unstated"
-        ]
-      }
-    },
-    {
-      "id": "574a95af",
-      "source": "greenhouse",
-      "company": "Twilio",
-      "title": "Principal Engineer, Cloud Security",
-      "location": "Remote - US",
-      "remote": true,
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8405813",
-      "descriptionText": "Who we are\n\nAt Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n\nOur dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n.\n\nHiring and how we work\n\nWe use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n\nAlso, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n.\n\nSee yourself at Twilio\n\nJoin the team as Twilio’s next Principal Engineer, Cloud Security\n\nAbout the job\n\nThis position is needed to lead the strategic design, implementation, and governance of Twilio's global cloud security architecture and infrastructure.\n\nAs a Principal Cloud Security Engineer, you will shape Twilio's cloud security strategy, driving secure-by-default architecture across multi-cloud environments. You will tackle complex infrastructure challenges, championing robust protection mechanisms…",
-      "postedAt": "2026-12-01T03:30:33-05:00",
-      "score": {
-        "fit": 92,
-        "verdict": "strong",
-        "rationale": "Principal Engineer, Cloud Security at Twilio scores 92/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Strong engineering culture; Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Strong engineering culture",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": [
-          "comp unstated"
-        ]
-      }
-    },
-    {
-      "id": "abb303fa",
-      "source": "workday",
-      "company": "Workday",
-      "title": "Senior Software Engineer, Agent Factory",
-      "location": "USA, CA, Pleasanton — United States of America",
-      "remote": "unknown",
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Senior-Software-Engineer--Agent-Factory_JR-0112046",
-      "descriptionText": "Your work days are brighter here.\n\nWe’re obsessed with making hard work pay off, for our people, our customers, and the world around us. As a Fortune 500 company and a leading AI platform for managing people, money, and agents, we’re shaping the future of work so teams can reach their potential and focus on what matters most. The minute you join, you’ll feel it. Not just in the products we build, but in how we show up for each other. Our culture is rooted in integrity, empathy, and shared enthusiasm. We’re in this together, tackling big challenges with bold ideas and genuine care. We look for curious minds and courageous collaborators who bring sun-drenched optimism and drive. Whether you're building smarter solutions, supporting customers, or creating a space where everyone belongs, you’ll do meaningful work with Workmates who’ve got your back. In return, we’ll give you the trust to take risks, the tools to grow, the skills to develop and the support of a company invested in you for the long haul. So, if you want to inspire a brighter work day for everyone, including yourself, you’ve found a match in Workday, and we hope to be a match for you too.\n\nAbout the Team\nAgent Factory is where Workday’s next chapter gets built. We’re forming small, senior, cross-functional AI teams that bring together product leaders, AI engineers, and full-stack builders to create intelligent agents used by millions of people every day. This is production-grade AI—deeply embedded into Workday’s…",
-      "postedAt": "2026-11-30",
-      "score": {
-        "fit": 92,
-        "verdict": "strong",
-        "rationale": "Senior Software Engineer, Agent Factory at Workday scores 92/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); HCM / group-benefits domain overlap — Ryan's EOI / Absence Management experience translates directly. Concerns: comp unstated; remote unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "HCM / group-benefits domain overlap — Ryan's EOI / Absence Management experience translates directly"
-        ],
-        "concerns": [
-          "comp unstated",
-          "remote unstated"
-        ]
-      }
-    },
-    {
-      "id": "9717fbfe",
-      "source": "workday",
-      "company": "Workday",
-      "title": "Principal Software Engineer, Agentic UX",
-      "location": "USA, CA, Pleasanton — United States of America",
-      "remote": "unknown",
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Principal-Software-Engineer--Agentic-UX_JR-0110769",
-      "descriptionText": "Your work days are brighter here.\n\nWe’re obsessed with making hard work pay off, for our people, our customers, and the world around us. As a Fortune 500 company and a leading AI platform for managing people, money, and agents, we’re shaping the future of work so teams can reach their potential and focus on what matters most. The minute you join, you’ll feel it. Not just in the products we build, but in how we show up for each other. Our culture is rooted in integrity, empathy, and shared enthusiasm. We’re in this together, tackling big challenges with bold ideas and genuine care. We look for curious minds and courageous collaborators who bring sun-drenched optimism and drive. Whether you're building smarter solutions, supporting customers, or creating a space where everyone belongs, you’ll do meaningful work with Workmates who’ve got your back. In return, we’ll give you the trust to take risks, the tools to grow, the skills to develop and the support of a company invested in you for the long haul. So, if you want to inspire a brighter work day for everyone, including yourself, you’ve found a match in Workday, and we hope to be a match for you too.\n\nAbout the Team\nAgent Factory is where Workday’s next chapter gets built. We’re forming small, senior, cross-functional AI teams that bring together product leaders, AI engineers, and full-stack builders to create intelligent agents used by millions of people every day. This is production-grade AI—deeply embedded into Workday’s…",
-      "postedAt": "2026-11-24",
-      "score": {
-        "fit": 92,
-        "verdict": "strong",
-        "rationale": "Principal Software Engineer, Agentic UX at Workday scores 92/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); HCM / group-benefits domain overlap — Ryan's EOI / Absence Management experience translates directly. Concerns: comp unstated; remote unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "HCM / group-benefits domain overlap — Ryan's EOI / Absence Management experience translates directly"
-        ],
-        "concerns": [
-          "comp unstated",
-          "remote unstated"
-        ]
-      }
-    },
-    {
-      "id": "9015b262",
-      "source": "workday",
-      "company": "Workday",
-      "title": "P4 Sr Software Development Engineer",
-      "location": "USA, CA, Pleasanton — United States of America",
-      "remote": "unknown",
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/P4-Sr-Software-Development-Engineer_JR-0110776",
-      "descriptionText": "Your work days are brighter here.\n\nWe’re obsessed with making hard work pay off, for our people, our customers, and the world around us. As a Fortune 500 company and a leading AI platform for managing people, money, and agents, we’re shaping the future of work so teams can reach their potential and focus on what matters most. The minute you join, you’ll feel it. Not just in the products we build, but in how we show up for each other. Our culture is rooted in integrity, empathy, and shared enthusiasm. We’re in this together, tackling big challenges with bold ideas and genuine care. We look for curious minds and courageous collaborators who bring sun-drenched optimism and drive. Whether you're building smarter solutions, supporting customers, or creating a space where everyone belongs, you’ll do meaningful work with Workmates who’ve got your back. In return, we’ll give you the trust to take risks, the tools to grow, the skills to develop and the support of a company invested in you for the long haul. So, if you want to inspire a brighter work day for everyone, including yourself, you’ve found a match in Workday, and we hope to be a match for you too.\n\nAbout the Team\nWorkday, founded in 2005, stands as a groundbreaking force in the human capital and financial management industry, with a global presence and a diverse array of customers. Across our offices worldwide, our teams are united by a shared dedication to innovation, collaboration, and excellence!\n\nThe Core Services…",
-      "postedAt": "2026-11-04",
-      "score": {
-        "fit": 92,
-        "verdict": "strong",
-        "rationale": "P4 Sr Software Development Engineer at Workday scores 92/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); HCM / group-benefits domain overlap — Ryan's EOI / Absence Management experience translates directly. Concerns: comp unstated; remote unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "HCM / group-benefits domain overlap — Ryan's EOI / Absence Management experience translates directly"
-        ],
-        "concerns": [
-          "comp unstated",
-          "remote unstated"
-        ]
-      }
-    },
-    {
-      "id": "f1a0a1f1",
-      "source": "workday",
-      "company": "Workday",
-      "title": "AI Engineer",
-      "location": "USA, CA, Pleasanton — United States of America",
-      "remote": "unknown",
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/AI-Engineer_JR-0110881",
-      "descriptionText": "Your work days are brighter here.\n\nWe’re obsessed with making hard work pay off, for our people, our customers, and the world around us. As a Fortune 500 company and a leading AI platform for managing people, money, and agents, we’re shaping the future of work so teams can reach their potential and focus on what matters most. The minute you join, you’ll feel it. Not just in the products we build, but in how we show up for each other. Our culture is rooted in integrity, empathy, and shared enthusiasm. We’re in this together, tackling big challenges with bold ideas and genuine care. We look for curious minds and courageous collaborators who bring sun-drenched optimism and drive. Whether you're building smarter solutions, supporting customers, or creating a space where everyone belongs, you’ll do meaningful work with Workmates who’ve got your back. In return, we’ll give you the trust to take risks, the tools to grow, the skills to develop and the support of a company invested in you for the long haul. So, if you want to inspire a brighter work day for everyone, including yourself, you’ve found a match in Workday, and we hope to be a match for you too.\n\nAbout the Team\nAgent Factory is where Workday’s next chapter gets built. We’re forming small, senior, cross-functional AI teams that bring together product leaders, AI engineers, and full-stack builders to create intelligent agents used by millions of people every day. This is production-grade AI—deeply embedded into Workday’s…",
-      "postedAt": "2026-10-14",
-      "score": {
-        "fit": 92,
-        "verdict": "strong",
-        "rationale": "AI Engineer at Workday scores 92/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); HCM / group-benefits domain overlap — Ryan's EOI / Absence Management experience translates directly. Concerns: comp unstated; remote unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "HCM / group-benefits domain overlap — Ryan's EOI / Absence Management experience translates directly"
-        ],
-        "concerns": [
-          "comp unstated",
-          "remote unstated"
-        ]
-      }
-    },
-    {
-      "id": "c07a9e4b",
-      "source": "workday",
-      "company": "Workday",
-      "title": "Senior Software Engineer",
-      "location": "USA, CA, Pleasanton — United States of America",
-      "remote": "unknown",
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Senior-Software-Engineer_JR-0107919",
-      "descriptionText": "Your work days are brighter here.\n\nWe’re obsessed with making hard work pay off, for our people, our customers, and the world around us. As a Fortune 500 company and a leading AI platform for managing people, money, and agents, we’re shaping the future of work so teams can reach their potential and focus on what matters most. The minute you join, you’ll feel it. Not just in the products we build, but in how we show up for each other. Our culture is rooted in integrity, empathy, and shared enthusiasm. We’re in this together, tackling big challenges with bold ideas and genuine care. We look for curious minds and courageous collaborators who bring sun-drenched optimism and drive. Whether you're building smarter solutions, supporting customers, or creating a space where everyone belongs, you’ll do meaningful work with Workmates who’ve got your back. In return, we’ll give you the trust to take risks, the tools to grow, the skills to develop and the support of a company invested in you for the long haul. So, if you want to inspire a brighter work day for everyone, including yourself, you’ve found a match in Workday, and we hope to be a match for you too.\n\nAbout the Team\nWorkday, founded in 2005, stands as a groundbreaking force in the human capital and financial management industry, with a global presence and a diverse array of customers. Across our offices worldwide, our teams are united by a shared dedication to innovation, collaboration, and excellence!\n\nThe Core Services…",
-      "postedAt": "2026-10-07",
-      "score": {
-        "fit": 92,
-        "verdict": "strong",
-        "rationale": "Senior Software Engineer at Workday scores 92/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); HCM / group-benefits domain overlap — Ryan's EOI / Absence Management experience translates directly. Concerns: comp unstated; remote unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "HCM / group-benefits domain overlap — Ryan's EOI / Absence Management experience translates directly"
-        ],
-        "concerns": [
-          "comp unstated",
-          "remote unstated"
-        ]
-      }
-    },
-    {
       "id": "191ef198",
       "source": "greenhouse",
       "company": "Twilio",
@@ -364,7 +179,7 @@
       "remote": true,
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8419044",
       "descriptionText": "Who we are\n\nAt Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n\nOur dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n.\n\nHiring and how we work\n\nWe use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n\nAlso, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n.\n\nSee yourself at Twilio\n\nJoin the team as Twilio's next Software Engineer, Platform Access (L3).\n\nAbout the job\n\nPlatform Access is part of Twilio's Cloud Native Foundations team. We build the identity and access platform engineers use to work in the cloud: federation, just-in-time (JIT) access, account vending and the guardrails around them, across a large multi-account, multi-cloud environment.\n\nYou'll design, build and operate the systems behind that access, including:\n\n- Just-in-time access with…",
-      "postedAt": "2026-12-01T15:18:06-05:00",
+      "postedAt": "2026-12-03T10:20:52-05:00",
       "score": {
         "fit": 89,
         "verdict": "strong",
@@ -382,19 +197,19 @@
       }
     },
     {
-      "id": "f1d2e5c4",
+      "id": "1ffa0f6e",
       "source": "greenhouse",
-      "company": "Affirm",
-      "title": "Senior Software Engineer, Fullstack (Capital Orchestration)",
-      "location": "Remote US",
+      "company": "Twilio",
+      "title": "Staff, Fullstack Software Engineer (P4)",
+      "location": "Remote - US",
       "remote": true,
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8208580003",
-      "descriptionText": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nWe are looking for a passionate engineer to join our Capital Orchestration team, which is responsible for providing liquidity to Affirm by enabling the sale and collateralization of Affirm loan assets. To achieve this, our team develops a robust and extensible platform for on-demand transactions with low operational risk that scales to billions of dollars of collateral movement each month. In simpler terms, we help ensure Affirm has enough money to originate loans, pay merchants, and continue to grow.\n\nWhat You'll Do\n\nTeam-specific\n\nBuild a foundational platform enabling us to reconcile each transaction across systems, partners, and cash movements.\n\nBuild and integrate data pipelines from a variety of products and systems.\n\nBuild intuitive and thoughtful user experiences to streamline the workflows of our business counterparts.\n\nDevelop a deep understanding of the capital systems which power and fund Affirm.\n\nPartner with engineers on the team to help improve designs, code quality, and testing.\n\nCollaborate with product managers and business counterparts to design best-in-class systems and processes.\n\nPartner with other engineering teams who provide infrastructure, build financial products, and perform financial transactions at Affirm.\n\nAffirm-wide\n\nYou will be responsible for owning and delivering…",
-      "postedAt": "2026-12-01T14:26:48-05:00",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8393931",
+      "descriptionText": "Who we are\n\nAt Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n\nOur dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n.\n\nHiring and how we work\n\nWe use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n\nAlso, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n.\n\nSee yourself at Twilio\n\nJoin the team as Twilio’s next Staff Fullstack Software Engineer for Stytch, where you'll shape the next generation of identity products.\n\nAbout the job\n\nThis position is needed to help scale Stytch’s core product as we bring Stytch capabilities to Twilio’s full customer base, delivering secure, developer-first identity experiences. For this role, we are looking for frontend-focused engineers with a working knowledge of backend development, who are excited about owning features…",
+      "postedAt": "2026-12-03T09:40:47-05:00",
       "score": {
         "fit": 89,
         "verdict": "strong",
-        "rationale": "Senior Software Engineer, Fullstack (Capital Orchestration) at Affirm scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
+        "rationale": "Staff, Fullstack Software Engineer (P4) at Twilio scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
@@ -408,19 +223,95 @@
       }
     },
     {
-      "id": "cea72d81",
+      "id": "e1dbd298",
+      "source": "greenhouse",
+      "company": "Twilio",
+      "title": "Senior Software Engineer, Identity",
+      "location": "Remote - US",
+      "remote": true,
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8056276",
+      "descriptionText": "Who we are\n\nAt Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n\nOur dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n.\n\nHiring and how we work\n\nWe use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n\nAlso, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n.\n\nSee yourself at Twilio\n\nJoin the team as a Twilio's next Senior Software Engineer for Stytch, where you'll shape the next generation of identity products.\n\nAbout the job\n\nThe postion is needed to scale Stytch’s core product as we bring Stytch capabilities to Twilio’s full customer base, delivering secure, developer-first identity experiences. You’ll build backend APIs that power authentication, authorization, and emerging agentic and non-human identity use cases. You’ll partner closely with product and…",
+      "postedAt": "2026-12-03T09:40:45-05:00",
+      "score": {
+        "fit": 89,
+        "verdict": "strong",
+        "rationale": "Senior Software Engineer, Identity at Twilio scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)",
+          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
+        ],
+        "concerns": [
+          "comp unstated"
+        ]
+      }
+    },
+    {
+      "id": "267bdf1d",
+      "source": "greenhouse",
+      "company": "Block",
+      "title": "Software Engineer, Payment Interfaces",
+      "location": "Bay Area, CA, United States of America",
+      "remote": true,
+      "url": "http://block.xyz/careers/jobs/5426213008?gh_jid=5426213008",
+      "descriptionText": "Since we opened our doors in 2009, the world of commerce has evolved immensely, and so has Square. After enabling anyone to take payments and never miss a sale, we saw sellers stymied by disparate, outmoded products and tools that wouldn’t work together.\n\nSo we expanded into software and started building integrated, omnichannel solutions – to help sellers sell online, manage inventory, offer buy now, pay later functionality, book appointments, engage loyal buyers, and hire and pay staff. Across it all, we’ve embedded financial services tools at the point of sale, so merchants can access a business loan and manage their cash flow in one place. Afterpay furthers our goal to provide omnichannel tools that unlock meaningful value and growth, enabling sellers to capture the next generation shopper, increase order sizes, and compete at a larger scale.\n\nToday, we are a partner to sellers of all sizes – large, enterprise-scale businesses with complex operations, sellers just starting, as well as merchants who began selling with Square and have grown larger over time. As our sellers grow, so do our solutions. There is a massive opportunity in front of us. We’re building a significant, meaningful, and lasting business, and we are helping sellers worldwide do the same.\n\nThe Role\n\nPayment Interfaces builds and operates the APIs and services that power payment experiences across Block, including Square, Cash App, and Afterpay. Our systems process payment traffic worldwide, helping…",
+      "postedAt": "2026-12-02T14:55:32-05:00",
+      "compHint": "$217,800–$326,800, $207,000–$310,400, $196,100–$294,100, $185,200–$277,800",
+      "score": {
+        "fit": 89,
+        "verdict": "strong",
+        "rationale": "Software Engineer, Payment Interfaces at Block scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)",
+          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
+        ],
+        "concerns": []
+      }
+    },
+    {
+      "id": "31c77d8e",
+      "source": "greenhouse",
+      "company": "Block",
+      "title": "Staff Software Engineer, Financial Platform - Issuing",
+      "location": "Bay Area, CA, United States of America",
+      "remote": true,
+      "url": "http://block.xyz/careers/jobs/5414624008?gh_jid=5414624008",
+      "descriptionText": "It all started with an idea at Block in 2013. Initially built to take the pain out of peer-to-peer payments, Cash App has gone from a simple product with a single purpose to a dynamic ecosystem, developing unique financial products, including Afterpay/Clearpay, to provide a better way to send, spend, invest, borrow and save to our 50+ million monthly active customers. We want to redefine the world’s relationship with money to make it more relatable, instantly available, and universally accessible.\n\nToday, Cash App has thousands of employees working globally across office and remote locations, with a culture geared toward innovation, collaboration and impact. We’ve been a distributed team since day one, and many of our roles can be done remotely from the countries where Cash App operates. No matter the location, we tailor our experience to ensure our employees are creative, productive, and happy.\n\nThe Role\n\nAt Block, we strive to build the best financial products in the world. The Financial Platform Issuing team owns the card issuing platform that serves every Block brand — powering Cash App Card, the fourth-largest debit card program in the US, alongside Square Card and the new card programs Block launches next.\n\nWe run the full lifecycle of a card: issuance, fulfillment, and activation; real-time transaction authorization and processing across card networks; digital wallet provisioning; 3-D Secure authentication; clearing and settlement; and disputes. When a customer taps…",
+      "postedAt": "2026-12-02T12:17:13-05:00",
+      "compHint": "$263,600–$395,400, $263,600–$395,400, $263,600–$395,400, $263,600–$395,400",
+      "score": {
+        "fit": 89,
+        "verdict": "strong",
+        "rationale": "Staff Software Engineer, Financial Platform - Issuing at Block scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)",
+          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
+        ],
+        "concerns": []
+      }
+    },
+    {
+      "id": "f1d2e5c4",
       "source": "greenhouse",
       "company": "Affirm",
-      "title": "Staff Software Engineer, Backend (Observability)",
+      "title": "Senior Software Engineer, Fullstack (Capital Orchestration)",
       "location": "Remote US",
       "remote": true,
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040396003",
-      "descriptionText": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nThe Observability team builds the platform every Affirm engineer relies on to understand the behavior and performance of our systems. Our platform ingests 200+ TB/day of metrics, logs, and traces from hundreds of services across 80+ Kubernetes clusters, and when a user's checkout fails, our data is how engineers find out why. Over the next year, we’re moving to wide events, with one context-rich event per request, improving the signal-to-noise ratio to make debugging faster. We’re also introducing log sampling and building observability best practices into agentic development and code review, so that AI-assisted code is well instrumented by default.\n\nWe’re looking for a Staff Software Engineer to be the technical lead for Observability. You’ll spend most of your time hands-on while defining the roadmap, driving cross-functional projects, mentoring a team of six engineers, and partnering closely with infrastructure and product teams.\n\nWhat You'll Do\n\n· You will own the architecture of Affirm’s telemetry pipeline, balancing reliability, query performance, and cost at 200+ TB/day.\n· You will design log sampling strategies that significantly reduce volume and cost without losing the signal engineers need during incidents.\n· You will shape how observability fits into agentic development, so that AI…",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8208580003",
+      "descriptionText": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nWe are looking for a passionate engineer to join our Capital Orchestration team, which is responsible for providing liquidity to Affirm by enabling the sale and collateralization of Affirm loan assets. To achieve this, our team develops a robust and extensible platform for on-demand transactions with low operational risk that scales to billions of dollars of collateral movement each month. In simpler terms, we help ensure Affirm has enough money to originate loans, pay merchants, and continue to grow.\n\nWhat You'll Do\n\nTeam-specific\n\nBuild a foundational platform enabling us to reconcile each transaction across systems, partners, and cash movements.\n\nBuild and integrate data pipelines from a variety of products and systems.\n\nBuild intuitive and thoughtful user experiences to streamline the workflows of our business counterparts.\n\nDevelop a deep understanding of the capital systems which power and fund Affirm.\n\nPartner with engineers on the team to help improve designs, code quality, and testing.\n\nCollaborate with product managers and business counterparts to design best-in-class systems and processes.\n\nPartner with other engineering teams who provide infrastructure, build financial products, and perform financial transactions at Affirm.\n\nAffirm-wide\n\nYou will be responsible for owning and delivering…",
       "postedAt": "2026-12-01T14:26:48-05:00",
       "score": {
         "fit": 89,
         "verdict": "strong",
-        "rationale": "Staff Software Engineer, Backend (Observability) at Affirm scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
+        "rationale": "Senior Software Engineer, Fullstack (Capital Orchestration) at Affirm scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
@@ -459,83 +350,6 @@
       }
     },
     {
-      "id": "e1dbd298",
-      "source": "greenhouse",
-      "company": "Twilio",
-      "title": "Senior Software Engineer, Identity",
-      "location": "Remote - US",
-      "remote": true,
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8056276",
-      "descriptionText": "Who we are\n\nAt Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n\nOur dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n.\n\nHiring and how we work\n\nWe use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n\nAlso, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n.\n\nSee yourself at Twilio\n\nJoin the team as a Twilio's next Senior Software Engineer for Stytch, where you'll shape the next generation of identity products.\n\nAbout the job\n\nThe postion is needed to scale Stytch’s core product as we bring Stytch capabilities to Twilio’s full customer base, delivering secure, developer-first identity experiences. You’ll build backend APIs that power authentication, authorization, and emerging agentic and non-human identity use cases. You’ll partner closely with product and…",
-      "postedAt": "2026-12-01T03:40:14-05:00",
-      "score": {
-        "fit": 89,
-        "verdict": "strong",
-        "rationale": "Senior Software Engineer, Identity at Twilio scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": [
-          "comp unstated"
-        ]
-      }
-    },
-    {
-      "id": "1ffa0f6e",
-      "source": "greenhouse",
-      "company": "Twilio",
-      "title": "Staff, Fullstack Software Engineer (P4)",
-      "location": "Remote - US",
-      "remote": true,
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8393931",
-      "descriptionText": "Who we are\n\nAt Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n\nOur dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n.\n\nHiring and how we work\n\nWe use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n\nAlso, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n.\n\nSee yourself at Twilio\n\nJoin the team as Twilio’s next Staff Fullstack Software Engineer for Stytch, where you'll shape the next generation of identity products.\n\nAbout the job\n\nThis position is needed to help scale Stytch’s core product as we bring Stytch capabilities to Twilio’s full customer base, delivering secure, developer-first identity experiences. For this role, we are looking for frontend-focused engineers with a working knowledge of backend development, who are excited about owning features…",
-      "postedAt": "2026-12-01T03:24:46-05:00",
-      "score": {
-        "fit": 89,
-        "verdict": "strong",
-        "rationale": "Staff, Fullstack Software Engineer (P4) at Twilio scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": [
-          "comp unstated"
-        ]
-      }
-    },
-    {
-      "id": "267bdf1d",
-      "source": "greenhouse",
-      "company": "Block",
-      "title": "Software Engineer, Payment Interfaces",
-      "location": "Bay Area, CA, United States of America",
-      "remote": true,
-      "url": "http://block.xyz/careers/jobs/5426213008?gh_jid=5426213008",
-      "descriptionText": "Since we opened our doors in 2009, the world of commerce has evolved immensely, and so has Square. After enabling anyone to take payments and never miss a sale, we saw sellers stymied by disparate, outmoded products and tools that wouldn’t work together.\n\nSo we expanded into software and started building integrated, omnichannel solutions – to help sellers sell online, manage inventory, offer buy now, pay later functionality, book appointments, engage loyal buyers, and hire and pay staff. Across it all, we’ve embedded financial services tools at the point of sale, so merchants can access a business loan and manage their cash flow in one place. Afterpay furthers our goal to provide omnichannel tools that unlock meaningful value and growth, enabling sellers to capture the next generation shopper, increase order sizes, and compete at a larger scale.\n\nToday, we are a partner to sellers of all sizes – large, enterprise-scale businesses with complex operations, sellers just starting, as well as merchants who began selling with Square and have grown larger over time. As our sellers grow, so do our solutions. There is a massive opportunity in front of us. We’re building a significant, meaningful, and lasting business, and we are helping sellers worldwide do the same.\n\nThe Role\n\nPayment Interfaces builds and operates the APIs and services that power payment experiences across Block, including Square, Cash App, and Afterpay. Our systems process payment traffic worldwide, helping…",
-      "postedAt": "2026-11-23T14:14:24-05:00",
-      "compHint": "$217,800–$326,800, $207,000–$310,400, $196,100–$294,100, $185,200–$277,800",
-      "score": {
-        "fit": 89,
-        "verdict": "strong",
-        "rationale": "Software Engineer, Payment Interfaces at Block scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": []
-      }
-    },
-    {
       "id": "33d02d01",
       "source": "greenhouse",
       "company": "Block",
@@ -550,218 +364,6 @@
         "fit": 89,
         "verdict": "strong",
         "rationale": "Software Engineer, Finance Applications at Block scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": []
-      }
-    },
-    {
-      "id": "bc2ce750",
-      "source": "smartrecruiters",
-      "company": "ServiceNow",
-      "title": "Sr Software Engineer",
-      "location": "Santa Clara, CALIFORNIA, United States",
-      "remote": "unknown",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162883690-sr-software-engineer?oga=true",
-      "descriptionText": "About the Role\nWe’re the Component Library team. We build reusable, AI-native UI components for product teams and customers across the ServiceNow AI Platform. We work closely with product managers, designers, and workflow and platform teams to take components from definition through release.\nWhat You'll Do\nOwn the delivery of reusable UI components end to end, from definition through release.\nPartner with designers and product managers from definition through verification, weighing trade-offs between user value, complexity, and delivery timelines.\nDesign and build components that are accessible (WCAG), performant, and secure in the browser, including protection against cross-site scripting (XSS) and unsafe rendering.\nDefine testing strategies and automation, covering functional, regression, integration, accessibility, and performance testing within CI/CD pipelines.\nReview pull requests and raise the team's bar for code quality, maintainability, and testability.\nApply AI coding tools throughout the development lifecycle and review AI-generated code for correctness, security, accessibility, and performance before merging.\nImprove the team's tooling and development workflows. Mentor engineers and share best practices for AI-assisted development and code quality.\nLead defect burn-down efforts, resolve complex customer issues, and support teams integrating our components.\n\nTo be successful in this role you have:\n5+ years of software development experience building modern web…",
-      "postedAt": "2026-11-21T02:09:34.636Z",
-      "score": {
-        "fit": 89,
-        "verdict": "strong",
-        "rationale": "Sr Software Engineer at ServiceNow scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated; remote unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": [
-          "comp unstated",
-          "remote unstated"
-        ]
-      }
-    },
-    {
-      "id": "e4ecf877",
-      "source": "smartrecruiters",
-      "company": "ServiceNow",
-      "title": "Staff Research Engineer/Scientist - Conversational AI",
-      "location": "Santa Clara, California, United States",
-      "remote": "unknown",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162809019-staff-research-engineer-scientist-conversational-ai?oga=true",
-      "descriptionText": "Staff Research Engineer — Conversational AI\nAs a Staff AI Research Engineer, you will drive the research and development of agentic AI systems that can reason over real enterprise data, execute complex workflows, and operate reliably at Fortune 500 scale.\nYou will work at the intersection of applied AI research and systems engineering, exploring new approaches to agent architectures, reasoning, orchestration, and evaluation, while translating promising ideas into robust production capabilities.\n- Agent architecture : Research, prototype, and develop advanced agent architectures and design patterns. Explore approaches to planning, reasoning, context management, tool use, memory, and multi-agent collaboration to improve the capabilities of enterprise AI agents.\n- Agent orchestration & harness design : Design and evolve the agent execution harness, exploring different orchestration strategies, control flows, and execution models for multi-step agentic workflows. Determine how agents should interact with tools, delegate tasks, manage state, and recover from failures.\n- Evaluation & benchmarking : Develop rigorous evaluation methodologies to measure agent capabilities across reasoning, task completion, accuracy, robustness, and efficiency. Build benchmarks, evaluation datasets, and systematic experimentation frameworks to compare architectures, models, and agentic approaches.\n- Reliability & agent behavior : Investigate failure modes in agentic systems, including…",
-      "postedAt": "2026-11-20T19:41:10.225Z",
-      "score": {
-        "fit": 89,
-        "verdict": "strong",
-        "rationale": "Staff Research Engineer/Scientist - Conversational AI at ServiceNow scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated; remote unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": [
-          "comp unstated",
-          "remote unstated"
-        ]
-      }
-    },
-    {
-      "id": "09454967",
-      "source": "smartrecruiters",
-      "company": "ServiceNow",
-      "title": "Senior Staff Software Engineer",
-      "location": "Santa Clara, CALIFORNIA, United States",
-      "remote": "unknown",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162794742-senior-staff-software-engineer?oga=true",
-      "descriptionText": "The engineering organization is a dynamic group of builders, thinkers, and problem-solvers dedicated to delivering scalable, AI-powered software products that elevate how organizations work. We value clean architecture, intuitive user experiences, and a culture of continuous improvement. Every engineer here plays a key role in shaping the quality and reliability of our products.  \nThe AI Tooling and Enablement team helps engineers build and ship with AI at scale. We prepare repositories for AI-assisted development and build technology. The Development Productivity Team focused on the internal developers at ServiceNow!  The company has grown quite a bit over the last few years.  What worked for a company with 300 engineers needs to evolve to support the ever-growing list of engineers we are hiring every day.  Our group constantly evaluates the current development pipelines, local developer environment, and release infrastructure to provide the best developer experience possible.\nWhat you get to do in this role:\nWe are looking for someone who can lead and drive projects with senior technical leaders on direction, then drive a workstream and bring other teams along rather than just implement a piece of it. Also drive the solution to adoption relentlessly while keeping the developer experience and pain points in mind for thousands of engineers.\nCommunicate technical decisions (architecture and design) to business and engineering\nEvolve ServiceNow’s end-end CI/CD pipeline to…",
-      "postedAt": "2026-11-20T18:13:01.939Z",
-      "score": {
-        "fit": 89,
-        "verdict": "strong",
-        "rationale": "Senior Staff Software Engineer at ServiceNow scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated; remote unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": [
-          "comp unstated",
-          "remote unstated"
-        ]
-      }
-    },
-    {
-      "id": "71619828",
-      "source": "smartrecruiters",
-      "company": "ServiceNow",
-      "title": "Staff Software Engineer",
-      "location": "Santa Clara, California, United States",
-      "remote": "unknown",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162621689-staff-software-engineer?oga=true",
-      "descriptionText": "The engineering organization is a dynamic group of builders, thinkers, and problem-solvers dedicated to delivering scalable, AI-powered software products that elevate how organizations work. We value clean architecture, intuitive user experiences, and a culture of continuous improvement. Every engineer here plays a key role in shaping the quality and reliability of our products.  \nThe AI Tooling and Enablement team helps engineers build and ship with AI at scale. We prepare repositories for AI-assisted development and build technology. The Development Productivity Team focused on the internal developers at ServiceNow!  The company has grown quite a bit over the last few years.  What worked for a company with 300 engineers needs to evolve to support the ever-growing list of engineers we are hiring every day.  Our group constantly evaluates the current development pipelines, local developer environment, and release infrastructure to provide the best developer experience possible.\nWhat you get to do in this role:\nParticipate in all technical aspects of team deliverables, including quality, performance, maintainability, and scalability\nCommunicate technical decisions (architecture and design) to business and engineering\nEvolve ServiceNow’s end-end CI/CD pipeline to speed high-quality software development \nImplement AI assistance tools at every stage of our SDLC \n\nLeverage AI to identify and assist with the automation of testing gaps of a mission critical product used by…",
-      "postedAt": "2026-11-20T00:14:57.410Z",
-      "score": {
-        "fit": 89,
-        "verdict": "strong",
-        "rationale": "Staff Software Engineer at ServiceNow scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated; remote unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": [
-          "comp unstated",
-          "remote unstated"
-        ]
-      }
-    },
-    {
-      "id": "f6706d4f",
-      "source": "smartrecruiters",
-      "company": "ServiceNow",
-      "title": "Senior Staff Engineer, Intelligent Orchestration",
-      "location": "San Diego, California, United States",
-      "remote": true,
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162607200-senior-staff-engineer-intelligent-orchestration-?oga=true",
-      "descriptionText": "Role summary \nThis role will be a core member of the intelligent orchestration function that will work on connecting DT Core Services with integration, automation, and visibility tooling.  \nThe person in this seat isn't building point solutions. They're building the connective tissue that lets identity, network, cloud, application and security domains execute coordinated, time-bound programs - with the same rigor every time. \nThis is a depth-in-two-or-three-domains role, not a generalist scope-of-work position. \n  Key responsibilities \nDesign and own the orchestration architecture that ties collaboration, identity, network, and cloud automation together into repeatable playbooks — not one-off scripts per event \nGuide technical execution for M&A integration and divestiture separation programs: build the BRDs, runbooks, access control phases, and dependency trees that make a multi-geography large-scale integration & separation programs predictable rather than improvised \nBuild and maintain the automation and visibility layer that gives Principals early sight of risk - credential expiry, orphaned access, anomalous sessions - before it becomes an incident, especially during high-change windows \nPartner directly with Legal, HR, and Security on scope, audit logging, and sign-off for sensitive access and notification workflows \nAct as the technical escalation point when integration, automation, or visibility gaps threaten a program timeline \nProduce Principal-facing documentation -…",
-      "postedAt": "2026-11-19T21:28:44.910Z",
-      "score": {
-        "fit": 89,
-        "verdict": "strong",
-        "rationale": "Senior Staff Engineer, Intelligent Orchestration at ServiceNow scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": [
-          "comp unstated"
-        ]
-      }
-    },
-    {
-      "id": "d6427159",
-      "source": "smartrecruiters",
-      "company": "ServiceNow",
-      "title": "Senior Software Engineer",
-      "location": "San Diego, California, United States",
-      "remote": "unknown",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162575369-senior-software-engineer?oga=true",
-      "descriptionText": "We are seeking a highly motivated and experienced Software Engineer to be a part of a dynamic team focused on developing cutting-edge customer-facing AI Developer products. The ideal candidate will have experience in applied AI, DevX-centered products/frameworks, NodeJS/TypeScript ecosystem, combined with proven development skills.\n   \n\nWhat you get to do in this role: \nBuild high-quality, clean, scalable and reusable code by enforcing best practices around software engineering architecture and processes (Code Reviews, Unit testing, etc.)\nWork with the product owners to understand detailed requirements and own your code from design, implementation, test automation and delivery of high-quality product to our users.\nImplement software that is simple to use to allow customers to extend and customize the functionality to meet their specific needs\nContribute to the design and implementation of new products and features while also enhancing the existing product suite\nBe a mentor for colleagues and help promote knowledge-sharing\n\nTo be successful in this role you have:\nExperience in leveraging or critically thinking about how to integrate AI into work processes, decision-making, or problem-solving. This may include using AI-powered tools, automating workflows, analyzing AI-driven insights, or exploring AI's potential impact on the function or industry.\n4+ years of experience with JavaScript/TypeScript + NodeJS, Java knowledge is a plus\nPassion for JavaScript and the Web as a…",
-      "postedAt": "2026-11-19T17:48:59.930Z",
-      "score": {
-        "fit": 89,
-        "verdict": "strong",
-        "rationale": "Senior Software Engineer at ServiceNow scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated; remote unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": [
-          "comp unstated",
-          "remote unstated"
-        ]
-      }
-    },
-    {
-      "id": "3fef9b10",
-      "source": "smartrecruiters",
-      "company": "ServiceNow",
-      "title": "Sr Staff Software Engineer",
-      "location": "Albany, NEW YORK, United States",
-      "remote": true,
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162495859-sr-staff-software-engineer?oga=true",
-      "descriptionText": "About the Role\nAs a Sr. Staff SRE at Armis, you’ll set the reliability and infrastructure direction for a high-scale, security-first platform. You’ll own uptime, scalability, and security across our microservices, data stores, and cloud environments, and you’ll lead the technical strategy that shapes how we run them. You’ll have the autonomy to evaluate and adopt new technologies, and you’ll raise the bar for reliability across several engineering teams, not just your own.\nWhat You’ll Do\nSet reliability strategy across multiple teams. Define SLOs, error budgets, and reliability standards for critical services, and drive adoption through technical influence rather than direct authority.\n\nDesign resilient, multi-region infrastructure. Architect highly available, scalable production systems across cloud environments, and lead design reviews for changes that affect platform-wide stability.\n\nLead observability and alerting. Drive system-wide alerting and monitoring strategy across infrastructure and database layers, and reduce alert noise through better signal design and automated triage.\n\nOwn large-scale database reliability. Lead DBRE efforts across distributed data stores, including capacity planning, failover design, backup and recovery validation, and performance tuning.\n\nLead incident response and postmortems. Serve as a senior escalation point during incidents, and ensure postmortems produce systemic fixes rather than one-off patches.\n\nBuild security and compliance into…",
-      "postedAt": "2026-11-19T11:40:23.223Z",
-      "score": {
-        "fit": 89,
-        "verdict": "strong",
-        "rationale": "Sr Staff Software Engineer at ServiceNow scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": [
-          "comp unstated"
-        ]
-      }
-    },
-    {
-      "id": "2ff41af3",
-      "source": "greenhouse",
-      "company": "Block",
-      "title": "Staff Software Engineer, Financial Platform - Issuing",
-      "location": "Seattle, WA, United States of America",
-      "remote": true,
-      "url": "http://block.xyz/careers/jobs/5421096008?gh_jid=5421096008",
-      "descriptionText": "It all started with an idea at Block in 2013. Initially built to take the pain out of peer-to-peer payments, Cash App has gone from a simple product with a single purpose to a dynamic ecosystem, developing unique financial products, including Afterpay/Clearpay, to provide a better way to send, spend, invest, borrow and save to our 50+ million monthly active customers. We want to redefine the world’s relationship with money to make it more relatable, instantly available, and universally accessible.\n\nToday, Cash App has thousands of employees working globally across office and remote locations, with a culture geared toward innovation, collaboration and impact. We’ve been a distributed team since day one, and many of our roles can be done remotely from the countries where Cash App operates. No matter the location, we tailor our experience to ensure our employees are creative, productive, and happy.\n\nThe Role\n\nAt Block, we strive to build the best financial products in the world. The Financial Platform Issuing team owns the card issuing platform that serves every Block brand — powering Cash App Card, the fourth-largest debit card program in the US, alongside Square Card and the new card programs Block launches next.\n\nWe run the full lifecycle of a card: issuance, fulfillment, and activation; real-time transaction authorization and processing across card networks; digital wallet provisioning; 3-D Secure authentication; clearing and settlement; and disputes. When a customer taps…",
-      "postedAt": "2026-11-18T20:23:09-05:00",
-      "compHint": "$263,600–$395,400, $263,600–$395,400, $263,600–$395,400, $263,600–$395,400",
-      "score": {
-        "fit": 89,
-        "verdict": "strong",
-        "rationale": "Staff Software Engineer, Financial Platform - Issuing at Block scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar.",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
@@ -1068,7 +670,7 @@
       "remote": true,
       "url": "https://careers.airbnb.com/positions/8257909?gh_jid=8257909",
       "descriptionText": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.\n\nThe Community You Will Join:\n\nThe Cloud Infrastructure team is responsible for delivering and operating the foundational platforms and cloud environment that power Airbnb. We provide reliable, secure, efficient, and ergonomic platform for all Airbnb services to run seamlessly in the cloud.\n\nAirbnb is a member of the Cloud Native Computing Foundation (CNCF) end user community, and we work closely with the open source community (e.g. k8s, istio) and peer companies to tackle cloud native engineering challenges at scale. You will also have the chance to make an impact on the industry and open source communities.\n\nThe Difference You Will Make:\n\nAs a Software Engineer on our Cloud Infrastructure team, you will be at the forefront of developing the infrastructure platform that supports all teams across Airbnb. Your primary focus will be on operations and delivery of components such as our developer APIs and CLIs, Kubernetes infrastructure, autoscaling and capacity management tools, and cloud infrastructure automation. With a global user base, our team's core values emphasize reliability, scalability, efficiency, and high…",
-      "postedAt": "2026-12-01T19:56:39-05:00",
+      "postedAt": "2026-12-03T01:52:23-05:00",
       "score": {
         "fit": 85,
         "verdict": "strong",
@@ -1087,20 +689,74 @@
       }
     },
     {
-      "id": "904b22b8",
+      "id": "4d6c866e",
       "source": "adzuna",
-      "company": "Perplexity",
-      "title": "Member of Technical Staff (Software Engineer, Training Infrastructure)",
-      "location": "San Francisco, California",
+      "company": "Wells Fargo Bank",
+      "title": "Senior AI Software Engineer",
+      "location": "Charlotte, Mecklenburg County",
       "remote": "unknown",
-      "url": "https://www.adzuna.com/details/5985875328?utm_medium=api&utm_source=e9201d43",
-      "descriptionText": "Perplexity is seeking software engineers to join our Training Infrastructure team. We’re responsible for the large-scale RL and agent evaluation platforms that enable Perplexity to train state-of-the-art models and optimize agent harnesses. We are full-stack engineers with a broad remit. If you join us, you’ll build the distributed systems that orchestrate AI workloads across global-scale compute infrastructure. You’ll also define novel user and agent interfaces for designing, managing, and lau…",
-      "postedAt": "2026-12-02T02:48:40Z",
-      "compHint": "$220,000 - $405,000",
+      "url": "https://www.adzuna.com/details/5987660463?utm_medium=api&utm_source=e9201d43",
+      "descriptionText": "We are seeking an Senior AI Engineer to help design, build, and deliver next-generation AI-enabled applications and agentic systems. This role combines hands-on engineering across frontend applications, Python backend services, MCP infrastructure, agent workflows, and secure enterprise integrations. As an AI Engineer, you will build user-facing applications and backend services that integrate with Model Context Protocol (MCP) servers, LLM-based applications, RAG-based retrieval systems, and age…",
+      "postedAt": "2026-12-03T06:11:00Z",
+      "compHint": "$119,000 - $224,000",
       "score": {
         "fit": 84,
         "verdict": "strong",
-        "rationale": "Member of Technical Staff (Software Engineer, Training Infrastructure) at Perplexity scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
+        "rationale": "Senior AI Software Engineer at Wells Fargo Bank scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: location \"Charlotte, Mecklenburg County\" — confirm US eligibility; remote unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": [
+          "location \"Charlotte, Mecklenburg County\" — confirm US eligibility",
+          "remote unstated"
+        ]
+      }
+    },
+    {
+      "id": "2b7e2846",
+      "source": "adzuna",
+      "company": "Zscaler",
+      "title": "Staff Software Development Engineer- AI Security (Go/Rust/Python)",
+      "location": "Santa Clara, Santa Clara County",
+      "remote": "unknown",
+      "url": "https://www.adzuna.com/details/5987604999?utm_medium=api&utm_source=e9201d43",
+      "descriptionText": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200 public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform. We believe t…",
+      "postedAt": "2026-12-03T05:04:10Z",
+      "compHint": "$152,000 - $190,000",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Staff Software Development Engineer- AI Security (Go/Rust/Python) at Zscaler scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: location \"Santa Clara, Santa Clara County\" — confirm US eligibility; remote unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": [
+          "location \"Santa Clara, Santa Clara County\" — confirm US eligibility",
+          "remote unstated"
+        ]
+      }
+    },
+    {
+      "id": "893a97dc",
+      "source": "adzuna",
+      "company": "True Talent Solutions Partners",
+      "title": "Member of Technical Staff, Full Stack",
+      "location": "San Francisco, California",
+      "remote": "unknown",
+      "url": "https://www.adzuna.com/details/5987532643?utm_medium=api&utm_source=e9201d43",
+      "descriptionText": "About the Role Join a small, technical team building infrastructure that helps enterprise AI agents improve through production evaluations and feedback. This backend-leaning full-stack role offers ownership of core systems and product features, from architecture through deployment and iteration. What You'll Do Build backend systems for agent evaluation and continuous improvement. Develop data models for evaluation datasets, experiment runs, agent traces, knowledge versions, findings, and custom…",
+      "postedAt": "2026-12-03T03:04:45Z",
+      "compHint": "$180,000 - $200,000",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Member of Technical Staff, Full Stack at True Talent Solutions Partners scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
@@ -1109,31 +765,6 @@
         ],
         "concerns": [
           "remote unstated"
-        ]
-      }
-    },
-    {
-      "id": "97046ec0",
-      "source": "greenhouse",
-      "company": "Dropbox",
-      "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
-      "location": "Remote - US: Select locations",
-      "remote": true,
-      "url": "https://jobs.dropbox.com/listing/8356941?gh_jid=8356941",
-      "descriptionText": "Role Description\n\nAs a Senior Client Platform Engineer on CorpFleet Engineering, you will lead the migration to FleetDM and build the shared platform capabilities that support dependable endpoint operations. You will combine hands-on engineering with technical planning, partnering with Windows, macOS, and Linux engineers to introduce changes safely across a distributed environment.\nYou will develop automation, integrations, and configuration-as-code workflows, validate platform capabilities, and guide phased adoption. Beyond migration, you will improve platform reliability, visibility, and maintainability, helping the team reduce manual work and operate the service with shared ownership.\nYou will partner with Security, IAM, CorpInfra, and support teams to resolve dependencies and make practical trade-offs. This is an individual-contributor position with technical leadership and mentoring responsibilities.\n\nResponsibilities\n\nLead the FleetDM migration. Define scope, requirements, architecture, dependencies, and a phased delivery plan with OS specialists and partner teams.\n\nEngineer and operate the shared platform. Maintain configuration, agent workflows, policies, queries, integrations, and operational automation.\n\nMake deployment safe and repeatable. Build version-controlled configuration with automated checks, peer review, controlled rollout, drift detection, and recovery.\n\nValidate capabilities and coexistence. Identify gaps, clarify management authority, and establish…",
-      "postedAt": "2026-12-01T12:09:43-05:00",
-      "score": {
-        "fit": 84,
-        "verdict": "strong",
-        "rationale": "Senior Client Platform Engineer, Endpoint Platform & Automation at Dropbox scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: comp unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)"
-        ],
-        "concerns": [
-          "comp unstated"
         ]
       }
     },
@@ -1328,6 +959,349 @@
           "AI-native engineering (a SWE who drives AI adoption)"
         ],
         "concerns": []
+      }
+    },
+    {
+      "id": "7fa4f44f",
+      "source": "ashby",
+      "company": "OpenAI",
+      "title": "Full Stack Software Engineer, Monetization Platform",
+      "location": "San Francisco",
+      "remote": true,
+      "url": "https://jobs.ashbyhq.com/openai/191e42f8-cd62-4082-8f72-505c26505e67",
+      "descriptionText": "About the Team\n\nAs AI becomes capable of doing more useful work, the way people access and pay for it needs to evolve. Monetization Platform is a new team within Growth building the systems and experiences that make that possible across the entire suite of OpenAI products. Our mission is to make powerful AI easier to access, its value easier to understand, and new ways of using it easier to bring to market.\n\nWe work where product experience, platform architecture, and business strategy meet. A new plan or pricing model can change what customers can accomplish—and requires careful engineering across eligibility, entitlements, usage, and subscriptions. We turn that complexity into capabilities that product teams can build on and experiences that customers can trust.\n\nWorking with Product, Design, Finance, Financial Engineering, and Data Science, we’re shaping a platform that can evolve alongside our models and products. This is an opportunity to help define a new team’s technical direction and build systems that expand what OpenAI can offer.\n\n \n\nAbout the Role\n\nWe’re looking for experienced Staff+ and Senior engineers who combine full-stack product instincts with strong backend and systems depth. You’ll help decide what to build, establish the architecture, and carry ideas through to working products—from a customer’s first interaction with a plan to the services that determine what they can access and use.\n\nThe work spans new pricing and packaging capabilities, plan and usage…",
+      "postedAt": "2026-10-23T17:15:11.941+00:00",
+      "compHint": "$266K - $445K",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Full Stack Software Engineer, Monetization Platform at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": []
+      }
+    },
+    {
+      "id": "9fb8f614",
+      "source": "ashby",
+      "company": "OpenAI",
+      "title": "Principal Software Engineer, Productivity",
+      "location": "San Francisco",
+      "remote": "unknown",
+      "url": "https://jobs.ashbyhq.com/openai/dd9c7c04-7181-4c65-9c6a-0e04313e3707",
+      "descriptionText": "ABOUT THE TEAM\n\nThe Connector Ecosystem team builds the platform and product experiences that let people extend ChatGPT and Codex. We work on plugins, skills, connectors, interactive apps, and open standards like the Model Context Protocol (MCP). We make plugins easy to discover, install, and use, ensure they’re invoked at the right time, and help people find new ways to get value from them.\n\nWe want anyone to be able to turn a useful workflow into a plugin, share it, and have other people use it. A plugin can package instructions and skills with connections to the tools and data it needs. Our work spans creation and publishing, reliable execution across our products, clear permissions and approvals, and the controls admins need to bring plugins to their organizations. We work closely with research to improve tool quality as models evolve.\n\nABOUT THE ROLE\n\nWe’re looking for a product-minded Principal Software Engineer to set technical direction, build the systems behind plugins, and improve how models use them. Depending on your focus, you may scale generalist infrastructure and identity-related integrations across products, improve plugin quality at the intersection of backend engineering and applied AI, or work on the product experience itself to drive plugin usage. You’ll lead complex initiatives across teams and own problems from diagnosis and design through implementation and release.\n\nYou’ll remain hands-on while driving product and design decisions alongside Product,…",
+      "postedAt": "2026-10-22T22:35:52.950+00:00",
+      "compHint": "$459K - $536K",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Principal Software Engineer, Productivity at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": [
+          "remote unstated"
+        ]
+      }
+    },
+    {
+      "id": "9ae48b6d",
+      "source": "ashby",
+      "company": "OpenAI",
+      "title": "Software Engineer, Identity Infrastructure",
+      "location": "San Francisco",
+      "remote": true,
+      "url": "https://jobs.ashbyhq.com/openai/551b0d0d-46c2-42fb-bb05-46e2fba8d4db",
+      "descriptionText": "About the Team\n\nThe Identity Infrastructure Engineering team builds the identity and access systems that OpenAI’s researchers, engineers, and internal teams rely on to protect critical systems and data.\n\nWe partner with Research, Applied Engineering, Infrastructure, IT, and Security to make secure access practical across cloud and internal environments.\n\nAbout the Role\n\nWe’re looking for a hands-on software engineer to design and build high-scale, high-throughput secure access proxies and the distributed systems behind them. These are tier-zero services: researchers, engineers, and agents depend on them to reach critical infrastructure safely and reliably.\n\nYou’ll work at the intersection of networking, distributed systems, and infrastructure security, building the serving paths and control-plane integrations that connect identities to resources. Teleport is a core part of the current platform; the role also includes credential brokers, policy enforcement, and developer-facing integrations.\n\nYou’ll own the services you build from design and implementation through production. That means understanding human, agent, and workload traffic, improving throughput and tail latency, making authorization decisions auditable, and designing for safe multi-region rollout and recovery. We’re looking for someone who can turn a demanding security requirement into software that works well at scale and is straightforward for other engineers to use.\n\nIn this role, you will:\n\n- Design and…",
+      "postedAt": "2026-10-22T16:41:00.891+00:00",
+      "compHint": "$230K - $325K",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Software Engineer, Identity Infrastructure at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": []
+      }
+    },
+    {
+      "id": "21cdbb93",
+      "source": "ashby",
+      "company": "Ramp",
+      "title": "Software Engineer, Backend, AI Spend Management",
+      "location": "New York, NY (HQ)",
+      "remote": true,
+      "url": "https://jobs.ashbyhq.com/ramp/b7514711-8a29-4bd2-a97a-967be14e336f",
+      "descriptionText": "ABOUT RAMP\n\nRamp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.\n\nThe problems are high-stakes, data-dense, and unforgiving.\n\nWe hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.\n\nThe median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.\n\nIf you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.\n\nABOUT THE ROLE\n\nRamp’s AI Spend Management team helps finance and technical teams understand and manage what they spend across AI providers and subscriptions. We are building the third pillar https://ramp.com/blog/ramp-at-44-billion-the-third-pillar of finance. The product brings provider usage and billing information together so customers can see where costs come from, attribute spend, and act on it with greater confidence.\n\nWe’re looking for a senior backend engineer to build the systems behind that experience. You’ll own substantial projects from…",
+      "postedAt": "2026-10-20T13:40:20.264+00:00",
+      "compHint": "$204K - $280K",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Software Engineer, Backend, AI Spend Management at Ramp scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": []
+      }
+    },
+    {
+      "id": "39dd3192",
+      "source": "ashby",
+      "company": "OpenAI",
+      "title": "Software Engineer, Enterprise Controls",
+      "location": "San Francisco",
+      "remote": "unknown",
+      "url": "https://jobs.ashbyhq.com/openai/88164d12-c8ed-4b62-ae26-dcb6f1cc8482",
+      "descriptionText": "About the Team\n\nEnterprise Controls & Console is part of Enterprise Engineering. We build the permissions, governance, and administration capabilities that help organizations use and deploy ChatGPT, Codex, and OpenAI products with confidence. We give administrators granular controls over access and security, helping ensure that people and agents operate within the boundaries their organizations define.\n\nOur work combines complex backend platform engineering with enterprise product needs and touches every major product and model launch. We build scalable, reusable services and intuitive administration experiences, and provide a shared controls foundation that enables internal teams to introduce new capabilities safely.\n\nAbout the Role\n\nWe are looking for an experienced backend software engineer to help shape and build the systems behind enterprise access, governance, and sharing. You will bring deep backend expertise and strong product judgment to problems that span multiple OpenAI products, including how people and agents share access and work together. You will lead technical design and delivery, translate ambiguous enterprise needs into clear system behavior, and remain hands-on from implementation through production operation. This role is based in San Francisco.\n\nIn this role, you will:\n\n- Design and build backend services for permissions, authorization, and governance across ChatGPT, Codex, and OpenAI APIs.\n\n- Develop sharing capabilities between people and agents, with…",
+      "postedAt": "2026-10-03T05:27:16.161+00:00",
+      "compHint": "$230K - $385K",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Software Engineer, Enterprise Controls at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": [
+          "remote unstated"
+        ]
+      }
+    },
+    {
+      "id": "23850da4",
+      "source": "ashby",
+      "company": "OpenAI",
+      "title": "Software Engineer, Search Infrastructure",
+      "location": "San Francisco",
+      "remote": true,
+      "url": "https://jobs.ashbyhq.com/openai/7caed1e8-c6f6-4569-9d45-2d7a7a56a025",
+      "descriptionText": "About the Team\n\nThe Search Product Infrastructure team builds the systems that power search experiences across ChatGPT. We partner with teams developing models, operating inference infrastructure, building specialized search experiences, and maintaining search indexes to bring advances in models and retrieval into production. Our work spans search orchestration, model serving, experimentation, and distributed systems, with direct impact on answer quality, responsiveness, reliability, and efficiency at ChatGPT scale.\n\nAbout the Role\n\nAs a senior engineer on the Search Product Infrastructure team, you will design, build, and operate the systems that connect models with search at ChatGPT scale. You will tackle challenges in search orchestration, inference efficiency, experimentation, and production reliability, making tradeoffs that directly shape answer quality and user experience. Working closely with researchers and partner engineering teams, you will own projects from technical design through launch and iteration, evolving the architecture as models, product capabilities, and demand grow.\n\nThis role is based in San Francisco, CA. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees.\n\nIn this role, you will:\n\n- Design and evolve the services that coordinate search classification, retrieval, ranking, and model inference, working closely with researchers and partner engineering teams to bring new capabilities into…",
+      "postedAt": "2026-09-25T01:05:08.971+00:00",
+      "compHint": "$266K - $445K",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Software Engineer, Search Infrastructure at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": []
+      }
+    },
+    {
+      "id": "45eec0b2",
+      "source": "ashby",
+      "company": "OpenAI",
+      "title": "Mobile / Full Stack Staff & Software Engineer, Consumer Monetization",
+      "location": "San Francisco",
+      "remote": true,
+      "url": "https://jobs.ashbyhq.com/openai/76c2a136-4e93-4e1a-bbdf-de4268498838",
+      "descriptionText": "About the Team\n\nConsumer Monetization builds the experiences and systems that power how customers purchase and pay for OpenAI products. Our scope spans purchasing flows, payments, subscriptions, and billing, along with the shared capabilities that support new products, offers, and distribution channels.\n\nWe own both customer-facing experiences and the underlying platforms that power them. We partner closely with Product, Design, Growth, Data Science, and engineering teams across OpenAI to make purchasing effective and reliable, and new offerings easier to launch and monetize.\n\nAbout the Role\n\nWe’re looking for experienced Staff+ engineers with deep iOS or Android expertise and demonstrated experience contributing beyond mobile to frontend web or backend development.\n\nYou’ll shape and build purchasing and subscription experiences across mobile applications, web, and supporting product APIs. The work spans improving conversion, performance, and reliability, building reusable components, and enabling new product launches. You’ll combine product judgment with technical depth to set direction, lead initiatives across teams, and remain hands-on through implementation and delivery.\n\nApproximately 50% of the work will initially be native mobile development, with the remainder across web and product APIs. We’re looking for engineers who enjoy working across the stack and have concrete examples of doing so professionally. Depth in either iOS or Android is required; experience in both…",
+      "postedAt": "2026-09-24T17:45:59.814+00:00",
+      "compHint": "$266K - $445K",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Mobile / Full Stack Staff & Software Engineer, Consumer Monetization at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": []
+      }
+    },
+    {
+      "id": "6d1ea591",
+      "source": "ashby",
+      "company": "OpenAI",
+      "title": "Full Stack Staff & Software Engineer, Consumer Monetization",
+      "location": "San Francisco",
+      "remote": true,
+      "url": "https://jobs.ashbyhq.com/openai/d4cd5172-d4bc-4f9e-956e-c6bcaef1c355",
+      "descriptionText": "About the Team\n\nConsumer Monetization builds the experiences and systems that power how customers purchase and pay for OpenAI products. Our scope spans purchasing flows, payments, subscriptions, and billing, along with the shared capabilities that support new products, offers, and distribution channels.\n\nWe own both customer-facing experiences and the underlying platforms that power them. We partner closely with Product, Design, Growth, Data Science, and engineering teams across OpenAI to make purchasing effective and reliable, and new offerings easier to launch and monetize.\n\nAbout the Role\n\nWe’re looking for experienced Staff+ full-stack engineers to shape purchasing experiences and monetization capabilities across OpenAI products.\n\nYou’ll work across web experiences, product APIs, and shared components, combining strong product judgment with technical depth. The work ranges from improving checkout conversion and performance to enabling new pricing models, offers, and ways for customers to purchase our products.\n\nYou’ll help identify opportunities, turn ambiguous goals into concrete technical plans, and lead initiatives from exploration through launch. As patterns emerge across products, you’ll develop reusable capabilities that make future launches faster and more consistent.\n\nThis is a hands-on technical leadership role with substantial ownership over architecture, implementation, and product outcomes.\n\nThis role is based in San Francisco, with three days per week in the…",
+      "postedAt": "2026-09-24T17:42:19.514+00:00",
+      "compHint": "$266K - $445K",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Full Stack Staff & Software Engineer, Consumer Monetization at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": []
+      }
+    },
+    {
+      "id": "9244cd17",
+      "source": "ashby",
+      "company": "Notion",
+      "title": "Software Engineer, User Database Infrastructure",
+      "location": "San Francisco, California",
+      "remote": true,
+      "url": "https://jobs.ashbyhq.com/notion/ead663e3-3eb2-4e0e-97e5-86820062dd68",
+      "descriptionText": "WHO WE ARE\n\nNotion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion.\n\nNotinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work.\n\nABOUT THE ROLE:\n\nThis role will be based in San Francisco. We work from our offices on Mondays, Tuesdays and Thursdays (our Anchor Days) because we do our best thinking and building together in person. We’re looking for someone who’s excited to work alongside the team during those days.\n\nYou’ll build the systems that let any knowledge worker leverage fast, scalable databases without having to become a DBA.\n\nYou’ll be a hands-on technical leader, helping set the architectural direction and roadmap as we take a new product from early alpha to general availability. You’ll work directly with early…",
+      "postedAt": "2026-09-16T18:46:07.790+00:00",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Software Engineer, User Database Infrastructure at Notion scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: comp unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": [
+          "comp unstated"
+        ]
+      }
+    },
+    {
+      "id": "26bd6273",
+      "source": "ashby",
+      "company": "OpenAI",
+      "title": "Forward Deployed Engineer (FDE) - Seattle",
+      "location": "Seattle",
+      "remote": true,
+      "url": "https://jobs.ashbyhq.com/openai/7f4c5eef-37f9-4454-a1fb-ef1e66b075d9",
+      "descriptionText": "About the team\n\nOpenAI’s Forward Deployed Engineering team partners with customers to turn research breakthroughs into production systems. We operate at the intersection of customer delivery and core platform development.\n\n \n\nAbout the role\n\nForward Deployed Engineers (FDEs) lead complex end-to-end deployments of frontier models in production alongside our most strategic customers. You will own discovery, technical scoping, system design, build, and production rollout, partnering directly with customer engineering and domain teams.\n\n \n\nYou will measure success through production adoption, measurable workflow impact, and eval-driven feedback that changes product and model roadmaps. You’ll work closely with our Product, Research, Partnerships, GRC, Security, and GTM teams.\n\n \n\nThis role is based in Seattle. We use a hybrid work model of 3 days in the office per week. We offer relocation assistance. Travel up to 50% is required.\n\n \n\nIn this role you will\n\n- Own technical delivery across multiple deployments from first prototype to stable production\n\n- Build full-stack systems that deliver customer value and sharpen how we learn\n\n- Embed closely with customer teams, understand their needs, and guide adoption of what you build\n\n- Scope work, sequence delivery, and remove blockers early\n\n- Make trade-offs between scope, speed, and quality; adjust plans to protect delivery\n\n- Contribute directly in the code when progress or clarity depends on it\n\n- Codify working patterns into…",
+      "postedAt": "2026-09-11T20:56:13.406+00:00",
+      "compHint": "$185K - $300K",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Forward Deployed Engineer (FDE) - Seattle at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": []
+      }
+    },
+    {
+      "id": "c7278138",
+      "source": "ashby",
+      "company": "OpenAI",
+      "title": "Forward Deployed Engineer (FDE) - SF",
+      "location": "San Francisco",
+      "remote": true,
+      "url": "https://jobs.ashbyhq.com/openai/967f94aa-1706-4dba-ac89-bfbc2c38b688",
+      "descriptionText": "About the team\n\nOpenAI’s Forward Deployed Engineering team partners with customers to turn research breakthroughs into production systems. We operate at the intersection of customer delivery and core platform development.\n\n \n\nAbout the role\n\nForward Deployed Engineers (FDEs) lead complex end-to-end deployments of frontier models in production alongside our most strategic customers. You will own discovery, technical scoping, system design, build, and production rollout, partnering directly with customer engineering and domain teams.\n\n \n\nYou will measure success through production adoption, measurable workflow impact, and eval-driven feedback that changes product and model roadmaps. You’ll work closely with our Product, Research, Partnerships, GRC, Security, and GTM teams.\n\n \n\nThis role is based in San Francisco. We use a hybrid work model of 3 days in the office per week. We offer relocation assistance. Travel up to 50% is required.\n\n \n\nIn this role you will\n\n- Own technical delivery across multiple deployments from first prototype to stable production\n\n- Build full-stack systems that deliver customer value and sharpen how we learn\n\n- Embed closely with customer teams, understand their needs, and guide adoption of what you build\n\n- Scope work, sequence delivery, and remove blockers early\n\n- Make trade-offs between scope, speed, and quality; adjust plans to protect delivery\n\n- Contribute directly in the code when progress or clarity depends on it\n\n- Codify working patterns…",
+      "postedAt": "2026-09-11T20:56:10.864+00:00",
+      "compHint": "$185K - $300K",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Forward Deployed Engineer (FDE) - SF at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": []
+      }
+    },
+    {
+      "id": "b7aedb94",
+      "source": "ashby",
+      "company": "OpenAI",
+      "title": "Forward Deployed Engineer (FDE), Legal-SF",
+      "location": "New York City",
+      "remote": true,
+      "url": "https://jobs.ashbyhq.com/openai/832094fd-4d89-4fe4-bc18-9ba88d347a18",
+      "descriptionText": "ABOUT THE TEAM\n\nOpenAI’s Forward Deployed Engineering team partners with customers to turn research breakthroughs into production systems. We embed deeply with users to solve high-leverage problems. We move quickly from prototype to deployment and surface patterns that shape the platform. We operate at the intersection of customer delivery and core development. We work closely with Product, Research, and Go-To-Market (GTM).\n\nABOUT THE ROLE\n\nWe are hiring a Forward Deployed Engineer (FDE) to build and deploy AI systems for legal work. You will embed deeply with customers—often working closely with senior legal practitioners—to identify the right first use case, rapidly prototype a solution, and prove measurable value. Early engagements may focus on creating a “hero” workflow that shows how OpenAI’s models can support legal analysis, drafting, research, or real-time work with complex case records.\n\nYou will own the technical work from discovery and proof of concept through production adoption, while translating customer workflows and constraints into clear product feedback. As the motion matures, you will turn successful deployments into repeatable patterns that can scale across larger accounts and the broader legal market.\n\nThis role is based in San Francisco or New York City. We use a hybrid work model of three days in the office per week and offer relocation assistance. Travel up to 50% may be required.\n\nIN THIS ROLE, YOU WILL\n\n- Embed with law firms and legal teams to…",
+      "postedAt": "2026-08-27T16:14:22.852+00:00",
+      "compHint": "$185K - $300K",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Forward Deployed Engineer (FDE), Legal-SF at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": []
+      }
+    },
+    {
+      "id": "caa800d4",
+      "source": "ashby",
+      "company": "OpenAI",
+      "title": "Senior Staff Software Engineer, Identity",
+      "location": "San Francisco",
+      "remote": true,
+      "url": "https://jobs.ashbyhq.com/openai/7facc4fa-70f0-4f2b-8b0c-8bb79c3296c1",
+      "descriptionText": "About the Team\n\nThe Enterprise Identity team builds the identity foundation that enables organizations to adopt and use OpenAI products securely and reliably. The team owns the enterprise identity stack, including SSO, SCIM, tenant architecture, and identity capabilities across the enterprise admin experience and OpenAI's growing multi-product portfolio.\n\nAbout the Role\n\nWe are looking for a hands-on senior technical leader to own the architecture and evolution of OpenAI's Enterprise Identity systems. You will set the long-term technical vision for the entire stack, establish shared identity primitives across products, and be accountable for systems that are foundational to our enterprise business.\n\nThis role requires operating well beyond a single service or feature area. You will identify the most consequential architectural investments, align teams around durable solutions, and ensure our identity platform meets an exceptionally high bar for scale, availability, latency, and security.\n\nThis role will be based in our San Francisco or Mountain View office.\n\nIn this role, you will:\n\n- Own the technical vision and architecture for the Enterprise Identity stack, including SSO, SCIM, tenant architecture, groups, permissions, and identity capabilities in enterprise administration surfaces.\n\n- Lead the design and evolution of highly available, latency-sensitive identity systems serving a large and diverse global enterprise customer base.\n\n- Establish common identity models and…",
+      "postedAt": "2026-08-06T17:52:18.473+00:00",
+      "compHint": "$347K - $405K",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Senior Staff Software Engineer, Identity at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": []
+      }
+    },
+    {
+      "id": "392770f1",
+      "source": "ashby",
+      "company": "OpenAI",
+      "title": "Software Engineer, API Enterprise Controls",
+      "location": "San Francisco",
+      "remote": "unknown",
+      "url": "https://jobs.ashbyhq.com/openai/4c0a6cb6-d365-4e5b-bdff-c093d951026d",
+      "descriptionText": "About the Team\n\nAPI Enterprise Controls is part of the API Infrastructure organization and owns the platform capabilities that help developers, startups, and enterprises adopt the OpenAI API securely and confidently. We build the systems underneath our APIs and developer platform across authentication and identity, service accounts and key management, secure networking, compliance, auditability, observability, and operational controls. Our users are developers and teams running critical applications on OpenAI, and we partner closely with Product, go-to-market, security, and infrastructure teams to turn their most important needs into reliable, intuitive platform capabilities.\n\nAbout the Role\n\nWe are looking for an exceptional backend software engineer to help define and ship the enterprise capabilities our API Platform needs to scale.; this is a product-engineering role grounded in deep backend systems. You will work across databases, streaming systems, request routing, authentication, and developer-facing APIs while bringing strong product judgment, developer empathy, and attention to the small details that make a platform easier to understand, trust, and operate. You will lead large cross-functional initiatives, work closely with Product and go-to-market teams, engage directly with sophisticated users, and carry ambiguous needs from discovery through design, launch, and iteration.\n\nIn this role, you will:\n\n- Own backend product capabilities end to end across authentication…",
+      "postedAt": "2026-08-05T21:59:31.333+00:00",
+      "compHint": "$266K - $445K",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Software Engineer, API Enterprise Controls at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": [
+          "remote unstated"
+        ]
       }
     }
   ],
