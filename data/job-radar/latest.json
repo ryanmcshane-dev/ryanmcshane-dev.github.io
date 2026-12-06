@@ -1,34 +1,39 @@
 {
-  "generatedAt": "2026-12-05T21:23:09.523Z",
+  "generatedAt": "2026-12-06T21:25:16.025Z",
   "tier": "tier-1",
   "counts": {
-    "fetched": 2004,
-    "kept": 497,
-    "dropped": 1507,
+    "fetched": 2029,
+    "kept": 521,
+    "dropped": 1508,
     "byVerdict": {
-      "strong": 85,
-      "possible": 216,
-      "weak": 154,
-      "skip": 42
+      "strong": 87,
+      "possible": 227,
+      "weak": 160,
+      "skip": 47
     },
     "droppedByReason": {
       "excluded-title": 833,
-      "off-role-family": 472,
+      "off-role-family": 469,
       "on-site-only": 16,
-      "non-us-location": 167,
-      "below-comp-floor": 19
+      "non-us-location": 161,
+      "below-comp-floor": 29
     }
   },
   "errors": [
     {
-      "company": "Plaid",
-      "ats": "lever",
-      "message": "Lever \"plaid\" → HTTP 404"
-    },
-    {
       "company": "Workday",
       "ats": "workday",
       "message": "Workday \"workday\" list (software engineer) → HTTP 429"
+    },
+    {
+      "company": "Unum",
+      "ats": "workday",
+      "message": "Workday \"unum\" list (software engineer) → HTTP 429"
+    },
+    {
+      "company": "Plaid",
+      "ats": "lever",
+      "message": "Lever \"plaid\" → HTTP 404"
     }
   ],
   "items": [
@@ -41,7 +46,7 @@
       "remote": true,
       "url": "https://careers.airbnb.com/positions/8431720?gh_jid=8431720",
       "descriptionText": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.\n\nThe Difference You Will Make:\n\nThe Service Tools team's mission is to enable Airbnb backend developers to develop, test, and maintain their code quickly and reliably. We own the standard development lifecycle for service owners — from…",
-      "postedAt": "2026-12-03T18:09:51-05:00",
+      "postedAt": "2026-12-05T20:40:14-05:00",
       "score": {
         "fit": 95,
         "verdict": "strong",
@@ -60,6 +65,32 @@
       }
     },
     {
+      "id": "78e9e219",
+      "source": "greenhouse",
+      "company": "Airbnb",
+      "title": "Senior Staff Engineer, Guest & Host (Host Listings & Quality)",
+      "location": "United States",
+      "remote": true,
+      "url": "https://careers.airbnb.com/positions/8238592?gh_jid=8238592",
+      "descriptionText": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.\n\nThe Community You Will Join\n\nAs a Senior Staff Engineer on Airbnb's Guest & Host team, you'll set the technical direction for the backend platforms at the core of our marketplace. These systems store and serve listing data for Stays,…",
+      "postedAt": "2026-12-05T20:40:14-05:00",
+      "score": {
+        "fit": 92,
+        "verdict": "strong",
+        "rationale": "Senior Staff Engineer, Guest & Host (Host Listings & Quality) at Airbnb scores 92/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Top-choice company. Concerns: comp unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)",
+          "Top-choice company"
+        ],
+        "concerns": [
+          "comp unstated"
+        ]
+      }
+    },
+    {
       "id": "d630b327",
       "source": "greenhouse",
       "company": "Airbnb",
@@ -68,7 +99,7 @@
       "remote": true,
       "url": "https://careers.airbnb.com/positions/8325753?gh_jid=8325753",
       "descriptionText": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.\n\nThe Community You Will Join:\n\nThe UI Foundation team has a deep history at Airbnb, responsible for the design system, accessibility, motion, and the tooling that connects how Airbnb designs and builds products. Within UI Foundation, the…",
-      "postedAt": "2026-12-05T15:35:08-05:00",
+      "postedAt": "2026-12-05T20:40:14-05:00",
       "score": {
         "fit": 92,
         "verdict": "strong",
@@ -106,32 +137,6 @@
           "AI-native engineering (a SWE who drives AI adoption)",
           "Strong engineering culture",
           "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": [
-          "comp unstated"
-        ]
-      }
-    },
-    {
-      "id": "78e9e219",
-      "source": "greenhouse",
-      "company": "Airbnb",
-      "title": "Senior Staff Engineer, Guest & Host (Host Listings & Quality)",
-      "location": "United States",
-      "remote": true,
-      "url": "https://careers.airbnb.com/positions/8238592?gh_jid=8238592",
-      "descriptionText": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.\n\nThe Community You Will Join\n\nAs a Senior Staff Engineer on Airbnb's Guest & Host team, you'll set the technical direction for the backend platforms at the core of our marketplace. These systems store and serve listing data for Stays,…",
-      "postedAt": "2026-12-03T01:52:23-05:00",
-      "score": {
-        "fit": 92,
-        "verdict": "strong",
-        "rationale": "Senior Staff Engineer, Guest & Host (Host Listings & Quality) at Airbnb scores 92/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Top-choice company. Concerns: comp unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Top-choice company"
         ],
         "concerns": [
           "comp unstated"
@@ -185,59 +190,6 @@
           "Platform / reliability / observability — Ryan's secondary strength",
           "AI-native engineering (a SWE who drives AI adoption)",
           "Product engineering",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": [
-          "comp unstated"
-        ]
-      }
-    },
-    {
-      "id": "e09acb3a",
-      "source": "adzuna",
-      "company": "Affirm",
-      "title": "Senior Software Engineer, Backend (Batch Infra)",
-      "location": "US",
-      "remote": "unknown",
-      "url": "https://www.adzuna.com/details/5991094470?utm_medium=api&utm_source=e9201d43",
-      "descriptionText": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. The Data and Storage Services team is responsible for Affirm's data infrastructure across OLTP and OLAP systems, spanning critical online checkout databases, batch orchestration, streaming infrastructure, event-driven frameworks, BI, analytics tooling, large-scale data platforms, and agentic data tools such as semantic…",
-      "postedAt": "2026-12-05T08:02:17Z",
-      "compHint": "$169,000 - $219,000",
-      "score": {
-        "fit": 89,
-        "verdict": "strong",
-        "rationale": "Senior Software Engineer, Backend (Batch Infra) at Affirm scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: remote unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": [
-          "remote unstated"
-        ]
-      }
-    },
-    {
-      "id": "2aa6675e",
-      "source": "greenhouse",
-      "company": "Twilio",
-      "title": "Staff Software Engineer, Backend",
-      "location": "Remote - US",
-      "remote": true,
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8447760",
-      "descriptionText": "Who we are\n\nAt Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n\nOur dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel…",
-      "postedAt": "2026-12-04T18:30:13-05:00",
-      "score": {
-        "fit": 89,
-        "verdict": "strong",
-        "rationale": "Staff Software Engineer, Backend at Twilio scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
           "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
         ],
         "concerns": [
@@ -323,31 +275,6 @@
       }
     },
     {
-      "id": "2ff41af3",
-      "source": "greenhouse",
-      "company": "Block",
-      "title": "Staff Software Engineer, Financial Platform - Issuing",
-      "location": "Seattle, WA, United States of America",
-      "remote": true,
-      "url": "http://block.xyz/careers/jobs/5421096008?gh_jid=5421096008",
-      "descriptionText": "It all started with an idea at Block in 2013. Initially built to take the pain out of peer-to-peer payments, Cash App has gone from a simple product with a single purpose to a dynamic ecosystem, developing unique financial products, including Afterpay/Clearpay, to provide a better way to send, spend, invest, borrow and save to our 50+ million monthly active customers. We want to redefine the world’s relationship with money to make it more relatable, instantly available, and universally accessible.\n\nToday, Cash App has thousands of employees working globally across office and remote locations,…",
-      "postedAt": "2026-12-02T12:17:13-05:00",
-      "compHint": "$263,600–$395,400, $263,600–$395,400, $263,600–$395,400, $263,600–$395,400",
-      "score": {
-        "fit": 89,
-        "verdict": "strong",
-        "rationale": "Staff Software Engineer, Financial Platform - Issuing at Block scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": []
-      }
-    },
-    {
       "id": "f1d2e5c4",
       "source": "greenhouse",
       "company": "Affirm",
@@ -361,6 +288,32 @@
         "fit": 89,
         "verdict": "strong",
         "rationale": "Senior Software Engineer, Fullstack (Capital Orchestration) at Affirm scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)",
+          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
+        ],
+        "concerns": [
+          "comp unstated"
+        ]
+      }
+    },
+    {
+      "id": "cea72d81",
+      "source": "greenhouse",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Backend (Observability)",
+      "location": "Remote US",
+      "remote": true,
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040396003",
+      "descriptionText": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nThe Observability team builds the platform every Affirm engineer relies on to understand the behavior and performance of our systems. Our platform ingests 200+ TB/day of metrics, logs, and traces from hundreds of services across 80+ Kubernetes clusters, and when a user's checkout fails, our data is how engineers find out why. Over the next year, we’re moving to wide events, with one context-rich event per request,…",
+      "postedAt": "2026-12-01T14:26:48-05:00",
+      "score": {
+        "fit": 89,
+        "verdict": "strong",
+        "rationale": "Staff Software Engineer, Backend (Observability) at Affirm scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
@@ -745,7 +698,7 @@
       "remote": true,
       "url": "https://careers.airbnb.com/positions/8257909?gh_jid=8257909",
       "descriptionText": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.\n\nThe Community You Will Join:\n\nThe Cloud Infrastructure team is responsible for delivering and operating the foundational platforms and cloud environment that power Airbnb. We provide reliable, secure, efficient, and ergonomic platform…",
-      "postedAt": "2026-12-05T16:13:59-05:00",
+      "postedAt": "2026-12-05T20:40:14-05:00",
       "score": {
         "fit": 85,
         "verdict": "strong",
@@ -764,20 +717,98 @@
       }
     },
     {
-      "id": "7f312aaa",
+      "id": "96c6847d",
       "source": "adzuna",
-      "company": "Coupang",
-      "title": "Senior Staff Cloud Backend Engineer",
-      "location": "Seattle, King County",
+      "company": "Dropbox",
+      "title": "Strategic Account Executive, DBX Platform",
+      "location": "US",
       "remote": "unknown",
-      "url": "https://www.adzuna.com/details/5990582862?utm_medium=api&utm_source=e9201d43",
-      "descriptionText": "Company Introduction Coupang Corp. is a Korea-based subsidiary of Coupang, Inc. (NYSE: CPNG), a Fortune 150 global technology company headquartered in Seattle. Serving more than 25 million active customers across Korea, we design products and services around daily life through Coupang, Rocket Delivery, Coupang Eats, Coupang Play and Coupang Pay. Powered by our proprietary AI, engineering and end-to-end fulfillment and logistics infrastructure, our teams move fast to solve complex problems at ma…",
-      "postedAt": "2026-12-05T00:29:23Z",
-      "compHint": "$174,000 - $299,000",
+      "url": "https://www.adzuna.com/details/5992472955?utm_medium=api&utm_source=e9201d43",
+      "descriptionText": "Role Description Dropbox is building a new infrastructure business. DBX Agent Cloud gives AI builders and data-intensive companies globally distributed, S3-compatible object storage for workloads spanning clouds, regions, and GPU providers, without egress fees that lock data in place. The business has established customer momentum, and we are hiring senior, highly technical enterprise sellers to build a repeatable named-account business. As a Strategic Account Executive, you will own a named gr…",
+      "postedAt": "2026-12-06T09:33:31Z",
+      "compHint": "$306,000 - $414,000",
       "score": {
         "fit": 84,
         "verdict": "strong",
-        "rationale": "Senior Staff Cloud Backend Engineer at Coupang scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
+        "rationale": "Strategic Account Executive, DBX Platform at Dropbox scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": [
+          "remote unstated"
+        ]
+      }
+    },
+    {
+      "id": "2ee1d400",
+      "source": "adzuna",
+      "company": "True Talent Solutions Partners",
+      "title": "Senior/Staff Full Stack Engineer",
+      "location": "San Francisco, California",
+      "remote": "unknown",
+      "url": "https://www.adzuna.com/details/5992266744?utm_medium=api&utm_source=e9201d43",
+      "descriptionText": "About the Role Join an engineering team building AI-powered software for drug discovery and scientific research. You will shape foundational systems and product capabilities as the platform scales to meet growing demand. What You'll Do Build product features and systems from scratch across frontend and backend. Design, build, and own scalable backend services, APIs, and data pipelines across application, identity, data storage, and machine learning layers. Ship production code in fast-moving sp…",
+      "postedAt": "2026-12-06T06:37:44Z",
+      "compHint": "$180,000 - $220,000",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Senior/Staff Full Stack Engineer at True Talent Solutions Partners scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": [
+          "remote unstated"
+        ]
+      }
+    },
+    {
+      "id": "fbe66db4",
+      "source": "adzuna",
+      "company": "True Talent Solutions Partners",
+      "title": "Senior Member of Technical Staff, Platform",
+      "location": "Palo Alto, Santa Clara County",
+      "remote": "unknown",
+      "url": "https://www.adzuna.com/details/5992253960?utm_medium=api&utm_source=e9201d43",
+      "descriptionText": "About the Role Join the platform team at an AI company to build the infrastructure and developer tools that support research and customer-facing products. You will work across agent serving, backend systems, and ML workflows, helping teams develop and deploy reliable systems. What You'll Do Design and maintain cloud infrastructure, storage, CI/CD pipelines, observability, and security for research and production environments. Build internal developer tools, automation, and shared libraries that…",
+      "postedAt": "2026-12-06T06:02:58Z",
+      "compHint": "$200,000 - $300,000",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Senior Member of Technical Staff, Platform at True Talent Solutions Partners scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": [
+          "remote unstated"
+        ]
+      }
+    },
+    {
+      "id": "c83f4477",
+      "source": "adzuna",
+      "company": "True Talent Solutions Partners",
+      "title": "Founding Backend Software Engineer",
+      "location": "San Francisco, California",
+      "remote": "unknown",
+      "url": "https://www.adzuna.com/details/5991998104?utm_medium=api&utm_source=e9201d43",
+      "descriptionText": "About the Role Join an early-stage AI video team as a founding backend engineer and technical lead. You will build the scalable infrastructure behind AI-powered video creation and help set engineering standards on a small, high-caliber team. What You'll Do Design and develop scalable backend systems for AI-powered video creation. Build infrastructure for agentic workflows, video generation pipelines, reinforcement learning loops, and real-time data processing. Own distributed systems architectu…",
+      "postedAt": "2026-12-06T01:13:47Z",
+      "compHint": "$225,000 - $275,000",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Founding Backend Software Engineer at True Talent Solutions Partners scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
@@ -836,31 +867,6 @@
         ],
         "concerns": [
           "remote unstated"
-        ]
-      }
-    },
-    {
-      "id": "4926ab7a",
-      "source": "greenhouse",
-      "company": "Dropbox",
-      "title": "Strategic Account Executive, DBX Platform",
-      "location": "Remote - US: All locations",
-      "remote": true,
-      "url": "https://jobs.dropbox.com/listing/8430106?gh_jid=8430106",
-      "descriptionText": "Role Description\n\nDropbox is building a new infrastructure business. DBX Agent Cloud gives AI builders and data-intensive companies globally distributed, S3-compatible object storage for workloads spanning clouds, regions, and GPU providers, without egress fees that lock data in place. The business has established customer momentum, and we are hiring senior, highly technical enterprise sellers to build a repeatable named-account business.\n\nAs a Strategic Account Executive, you will own a named greenfield territory of AI labs, AI-native application companies, generative media and physical AI…",
-      "postedAt": "2026-12-04T09:09:31-05:00",
-      "score": {
-        "fit": 84,
-        "verdict": "strong",
-        "rationale": "Strategic Account Executive, DBX Platform at Dropbox scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: comp unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)"
-        ],
-        "concerns": [
-          "comp unstated"
         ]
       }
     },
