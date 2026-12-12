@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-11T06:42:38.680Z",
+  "generatedAt": "2026-12-12T06:39:50.100Z",
   "tier": "tier-1",
   "counts": {
-    "fetched": 1974,
-    "kept": 523,
-    "dropped": 1451,
+    "fetched": 1953,
+    "kept": 524,
+    "dropped": 1429,
     "byVerdict": {
-      "strong": 87,
-      "possible": 218,
-      "weak": 179,
-      "skip": 39
+      "strong": 84,
+      "possible": 226,
+      "weak": 178,
+      "skip": 36
     },
     "droppedByReason": {
-      "excluded-title": 796,
-      "off-role-family": 472,
+      "excluded-title": 778,
+      "off-role-family": 469,
       "on-site-only": 15,
-      "non-us-location": 144,
-      "below-comp-floor": 24
+      "non-us-location": 145,
+      "below-comp-floor": 22
     }
   },
   "errors": [
@@ -26,6 +26,11 @@
       "message": "Workday \"workday\" list (software engineer) → HTTP 429"
     },
     {
+      "company": "Unum",
+      "ats": "workday",
+      "message": "Workday \"unum\" list (software engineer) → HTTP 429"
+    },
+    {
       "company": "Plaid",
       "ats": "lever",
       "message": "Lever \"plaid\" → HTTP 404"
@@ -33,25 +38,25 @@
   ],
   "candidates": [
     {
-      "id": "2b282948",
+      "id": "43cddc0c",
       "source": "greenhouse",
-      "company": "Twilio",
-      "title": "Software Development Engineer 3",
-      "location": "Remote - US",
+      "company": "Affirm",
+      "title": "Senior Software Engineer",
+      "location": "Remote US",
       "remote": true,
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8306760",
-      "descriptionText": "Who we are\n\nAt Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n\nOur dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n.\n\nHiring and how we work\n\nWe use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n\nAlso, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n.\n\nSee yourself at Twilio\n\nJoin the team as our next Senior Software Engineer in the Enterprise AI Engineering team.\n\nAbout the job\n\nTwilio is undergoing a major business transformation powered by Enterprise AI, supported by a dedicated engineering team building the foundations for a unified, secure, and scalable operating system across GTM functions (Sales, Support, Operations, etc.) as well as Internal non-GTM functions (Finance, HR, Legal, etc.) Our platform is designed to support a multitude of business…",
-      "postedAt": "2026-12-09T16:03:44-05:00",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040267003",
+      "descriptionText": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nAffirm's engineering team is building a large-scale, fault-tolerant, and global infrastructure that is shared across multiple financial products, merchants, and vendors. Ensuring that our infrastructure is transparently available to all engineers is critical to the success of the business. We pride ourselves on our culture across engineering of writing blameless postmortems as well as writing detailed tech specs and gathering feedback before large changes to systems.\n\nThe AI Platform team owns Affirm's paved path for building, running, evaluating, and governing AI systems. Our customers are not only Affirm users, but also every engineer and a growing set of production workloads at Affirm. As a team, we are responsible for building and exposing simple, governed interfaces to models, tools, and agents, with identity, cost attribution, reliability, and security built in. Examples of components we own include the LLM Gateway that fronts every approved model (Claude, ChatGPT, and open-weight models across AWS Bedrock and other providers), the MCP Gateway that mediates and audits tool calls, the Agent Runtime that gives agentic workloads bounded execution, and the evals and observability layer that tells teams whether an AI change is better, cheaper, or safe to ship. We are early: the gateway is in daily…",
+      "postedAt": "2026-12-11T11:12:03-05:00",
       "score": {
         "fit": 92,
         "verdict": "strong",
-        "rationale": "Software Development Engineer 3 at Twilio scores 92/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Strong engineering culture; Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
+        "rationale": "Senior Software Engineer at Affirm scores 92/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Product engineering; Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
           "Platform / reliability / observability — Ryan's secondary strength",
           "AI-native engineering (a SWE who drives AI adoption)",
-          "Strong engineering culture",
+          "Product engineering",
           "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
         ],
         "concerns": [
@@ -166,111 +171,6 @@
       }
     },
     {
-      "id": "43cddc0c",
-      "source": "greenhouse",
-      "company": "Affirm",
-      "title": "Senior Software Engineer, Backend (AI Platform)",
-      "location": "Remote US",
-      "remote": true,
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040267003",
-      "descriptionText": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nAffirm's engineering team is building a large-scale, fault-tolerant, and global infrastructure that is shared across multiple financial products, merchants, and vendors. Ensuring that our infrastructure is transparently available to all engineers is critical to the success of the business. We pride ourselves on our culture across engineering of writing blameless postmortems as well as writing detailed tech specs and gathering feedback before large changes to systems.\n\nThe AI Platform team owns Affirm's paved path for building, running, evaluating, and governing AI systems. Our customers are not only Affirm users, but also every engineer and a growing set of production workloads at Affirm. As a team, we are responsible for building and exposing simple, governed interfaces to models, tools, and agents, with identity, cost attribution, reliability, and security built in. Examples of components we own include the LLM Gateway that fronts every approved model (Claude, ChatGPT, and open-weight models across AWS Bedrock and other providers), the MCP Gateway that mediates and audits tool calls, the Agent Runtime that gives agentic workloads bounded execution, and the evals and observability layer that tells teams whether an AI change is better, cheaper, or safe to ship. We are early: the gateway is in daily…",
-      "postedAt": "2026-12-01T14:26:48-05:00",
-      "score": {
-        "fit": 92,
-        "verdict": "strong",
-        "rationale": "Senior Software Engineer, Backend (AI Platform) at Affirm scores 92/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Product engineering; Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Product engineering",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": [
-          "comp unstated"
-        ]
-      }
-    },
-    {
-      "id": "8d7998a8",
-      "source": "greenhouse",
-      "company": "Twilio",
-      "title": "Software Engineer (L3)",
-      "location": "Remote - US",
-      "remote": true,
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8470849",
-      "descriptionText": "Who we are\n\nAt Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n\nOur dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n.\n\nHiring and how we work\n\nWe use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n\nAlso, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n.\n\nSee yourself at Twilio\n\nJoin the team as Twilio’s next Senior Software Engineer\n\nAbout the job\n\nThis position is needed to build the backend systems and APIs that capture, store, and serve a real-time timeline of customer interactions across Twilio’s data platform.\n\nAs a Senior Software Engineer on our Timeline team, you’ll help build a new product from the ground up. You’ll ingest high-volume events from across Twilio, resolve them to customer profiles, store them durably, and serve them through APIs that…",
-      "postedAt": "2026-12-10T16:45:26-05:00",
-      "score": {
-        "fit": 89,
-        "verdict": "strong",
-        "rationale": "Software Engineer (L3) at Twilio scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": [
-          "comp unstated"
-        ]
-      }
-    },
-    {
-      "id": "9d033116",
-      "source": "greenhouse",
-      "company": "Twilio",
-      "title": "Staff Platform Engineer",
-      "location": "Remote - US",
-      "remote": true,
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8400404",
-      "descriptionText": "Who we are\n\nAt Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n\nOur dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n.\n\nHiring and how we work\n\nWe use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n\nAlso, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n.\n\nSee yourself at Twilio\n\nJoin the team as Twilio’s next Staff Software Engineer, Developer Enablement.\n\nAbout the job\n\nThis position is needed to set the technical direction for the platform that makes change at Twilio safe and routine, whether a person or an agent makes the change.\n\nDeveloper Enablement is a new pillar in Platform Engineering. We build the platform that lets engineers direct AI agents to do much of their work, safely. You’ll set the technical direction for one of two teams. Verification…",
-      "postedAt": "2026-12-10T12:18:14-05:00",
-      "score": {
-        "fit": 89,
-        "verdict": "strong",
-        "rationale": "Staff Platform Engineer at Twilio scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": [
-          "comp unstated"
-        ]
-      }
-    },
-    {
-      "id": "0c31d48b",
-      "source": "greenhouse",
-      "company": "Twilio",
-      "title": "Senior Platform Engineer",
-      "location": "Remote - US",
-      "remote": true,
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8400397",
-      "descriptionText": "Who we are\n\nAt Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n\nOur dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n.\n\nHiring and how we work\n\nWe use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n\nAlso, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n.\n\nSee yourself at Twilio\n\nJoin the team as Twilio’s next Senior Software Engineer, Developer Enablement.\n\nAbout the job\n\nThis position is needed to build the platform that makes change at Twilio safe and routine, whether a person or an agent makes the change.\n\nDeveloper Enablement is a new pillar in Platform Engineering. We build the platform that lets engineers direct AI agents to do much of their work, safely. You’ll join one of two teams. Verification makes every change safe to ship by default. Agent…",
-      "postedAt": "2026-12-10T12:13:28-05:00",
-      "score": {
-        "fit": 89,
-        "verdict": "strong",
-        "rationale": "Senior Platform Engineer at Twilio scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": [
-          "comp unstated"
-        ]
-      }
-    },
-    {
       "id": "191ef198",
       "source": "greenhouse",
       "company": "Twilio",
@@ -284,6 +184,32 @@
         "fit": 89,
         "verdict": "strong",
         "rationale": "Software Engineer Platform Access L3 at Twilio scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)",
+          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
+        ],
+        "concerns": [
+          "comp unstated"
+        ]
+      }
+    },
+    {
+      "id": "7866d2c4",
+      "source": "greenhouse",
+      "company": "Twilio",
+      "title": "Senior/Staff Engineer - Agent Shield",
+      "location": "Remote - US",
+      "remote": true,
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8458308",
+      "descriptionText": "Who we are\n\nAt Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n\nOur dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n.\n\nHiring and how we work\n\nWe use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n\nAlso, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n.\n\nSee yourself at Twilio\n\nJoin the team as Twilio’s next Senior / Staff Engineer - Agent Shield. We are hiring for multiple positions at either a Senior or Staff level.\n\nAbout the job\n\nThis position is needed to shape how enterprises let AI agents act on behalf of their people, safely.\n\nAI agents are starting to act for people: reading their email, updating their tickets, and working with their data in third-party systems. Enterprises need to decide which agents may do what, on whose behalf, and to stop them…",
+      "postedAt": "2026-12-09T08:27:40-05:00",
+      "score": {
+        "fit": 89,
+        "verdict": "strong",
+        "rationale": "Senior/Staff Engineer - Agent Shield at Twilio scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
@@ -451,6 +377,31 @@
       }
     },
     {
+      "id": "2ff41af3",
+      "source": "greenhouse",
+      "company": "Block",
+      "title": "Staff Software Engineer, Financial Platform - Issuing",
+      "location": "Seattle, WA, United States of America",
+      "remote": true,
+      "url": "http://block.xyz/careers/jobs/5421096008?gh_jid=5421096008",
+      "descriptionText": "It all started with an idea at Block in 2013. Initially built to take the pain out of peer-to-peer payments, Cash App has gone from a simple product with a single purpose to a dynamic ecosystem, developing unique financial products, including Afterpay/Clearpay, to provide a better way to send, spend, invest, borrow and save to our 50+ million monthly active customers. We want to redefine the world’s relationship with money to make it more relatable, instantly available, and universally accessible.\n\nToday, Cash App has thousands of employees working globally across office and remote locations, with a culture geared toward innovation, collaboration and impact. We’ve been a distributed team since day one, and many of our roles can be done remotely from the countries where Cash App operates. No matter the location, we tailor our experience to ensure our employees are creative, productive, and happy.\n\nThe Role\n\nAt Block, we strive to build the best financial products in the world. The Financial Platform Issuing team owns the card issuing platform that serves every Block brand — powering Cash App Card, the fourth-largest debit card program in the US, alongside Square Card and the new card programs Block launches next.\n\nWe run the full lifecycle of a card: issuance, fulfillment, and activation; real-time transaction authorization and processing across card networks; digital wallet provisioning; 3-D Secure authentication; clearing and settlement; and disputes. When a customer taps…",
+      "postedAt": "2026-12-02T12:17:13-05:00",
+      "compHint": "$263,600–$395,400, $263,600–$395,400, $263,600–$395,400, $263,600–$395,400",
+      "score": {
+        "fit": 89,
+        "verdict": "strong",
+        "rationale": "Staff Software Engineer, Financial Platform - Issuing at Block scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)",
+          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
+        ],
+        "concerns": []
+      }
+    },
+    {
       "id": "f1d2e5c4",
       "source": "greenhouse",
       "company": "Affirm",
@@ -550,6 +501,58 @@
           "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
         ],
         "concerns": []
+      }
+    },
+    {
+      "id": "c1ff77ff",
+      "source": "greenhouse",
+      "company": "Dropbox",
+      "title": "Staff Backend Product Software Engineer, Tigris Agent Cloud",
+      "location": "Remote - US: All locations",
+      "remote": true,
+      "url": "https://jobs.dropbox.com/listing/8443107?gh_jid=8443107",
+      "descriptionText": "Role Description\n\nAs a Staff Engineer on the Tigris Agent Cloud team at Dropbox, you’ll solve backend engineering problems in object storage. You’ll help turn product ideas into production software and improve the reliability and performance of the systems behind them as the product grows.\n\nA big part of the role is setting long-term technical direction and turning it into projects teams can deliver. In partnership with product and engineering teams, that means deciding what to tackle first, weighing technical tradeoffs, and leading cross-team projects from design through launch. The job stays close to the code, with hands-on implementation and opportunities to mentor engineers through design and code reviews.\n\nOur Engineering Career Framework is viewable by anyone outside the company and describes what’s expected for our engineers at each of our career levels. Check out our blog post on this topic and more here .\n\nResponsibilities\n\nDeliver ongoing business impact through ownership of product capabilities or technical systems\n\nCollaborate with cross-functional teams to balance technical requirements with business goals\n\nMentor junior engineers and contribute to team development and growth\n\nLead problem-solving initiatives and drive tradeoffs to achieve optimal solutions\n\nParticipate in on-call rotations to maintain service reliability\n\nMany teams at Dropbox run Services with on-call rotations, which entails being available for calls during both core and non-core business…",
+      "postedAt": "2026-12-11T13:03:00-05:00",
+      "score": {
+        "fit": 87,
+        "verdict": "strong",
+        "rationale": "Staff Backend Product Software Engineer, Tigris Agent Cloud at Dropbox scores 87/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Strong engineering culture. Concerns: comp unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)",
+          "Strong engineering culture"
+        ],
+        "concerns": [
+          "comp unstated"
+        ]
+      }
+    },
+    {
+      "id": "3ee39d2d",
+      "source": "greenhouse",
+      "company": "Dropbox",
+      "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
+      "location": "Remote - US: All locations",
+      "remote": true,
+      "url": "https://jobs.dropbox.com/listing/8469714?gh_jid=8469714",
+      "descriptionText": "Role Description\n\nAs a Staff Software Engineer on the Tigris Data Infrastructure team at Dropbox, you’ll design, build, and operate the distributed systems behind our object storage platform. You’ll write production software across public cloud and bare-metal data centers, tackling the systems problems that come with scaling storage, networking, and compute across regions.\n\nYou’ll work closely with Product Engineering and customers to turn real storage and networking constraints into practical designs. Some projects will start with a proof of concept in a customer’s environment. Others will involve reworking existing systems to handle more traffic, improve reliability, or make failures easier to diagnose and recover from.\n\nYou’ll help set the technical direction for a small, distributed team and lead projects from design through production. You’ll bring the same engineering discipline to the software you build and to how it’s deployed, monitored, and supported.\n\nOur Engineering Career Framework is viewable by anyone outside the company and describes what’s expected for our engineers at each of our career levels. Check out our blog post on this topic and more here .\n\nResponsibilities\n\nLead the design and implementation of distributed infrastructure software for Tigris’s object storage platform across public cloud and bare-metal data centers.\n\nDefine the technical direction for major platform projects, turn long-term goals into milestones, and lead delivery across teams while…",
+      "postedAt": "2026-12-11T13:03:00-05:00",
+      "score": {
+        "fit": 87,
+        "verdict": "strong",
+        "rationale": "Staff Infrastructure Software Engineer, Tigris Agent Cloud at Dropbox scores 87/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Product engineering. Concerns: comp unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)",
+          "Product engineering"
+        ],
+        "concerns": [
+          "comp unstated"
+        ]
       }
     },
     {
@@ -813,6 +816,33 @@
       }
     },
     {
+      "id": "2ee8012b",
+      "source": "greenhouse",
+      "company": "Airbnb",
+      "title": "Staff Client Platform Engineer, Tech Foundations",
+      "location": "San Francisco, CA",
+      "remote": true,
+      "url": "https://careers.airbnb.com/positions/8469738?gh_jid=8469738",
+      "descriptionText": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.\n\nThe Community You Will Join\n\nAirbnb is a mission-driven company dedicated to helping create a world where anyone can belong anywhere. It takes a unified team committed to our core values to achieve this goal. Airbnb's various functions embody the company's innovative spirit and our fast-moving team is committed to leading as a 21st century company.\n\nThe Client and Identity Engineering team is accountable for establishing the user identity and endpoint security infrastructure in Airbnb's corporate environment. Client and Identity Engineering encompass corporate zero trust deployments. Our systems enable all Airbnb employees and partners to have secure access to the data they need at the right time and in the right context. We provide Airbnb employees and partners with the best-in-class experience, enabling them to effectively build our platform.\n\nThe Difference You Will Make\n\nThe team works on systems which have higher reliability and security requirements than most backend systems or services. Our products are critical services, downtime across these services can result in downtime for Airbnb employees and partners. In…",
+      "postedAt": "2026-12-11T16:08:34-05:00",
+      "score": {
+        "fit": 85,
+        "verdict": "strong",
+        "rationale": "Staff Client Platform Engineer, Tech Foundations at Airbnb scores 85/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; Strong engineering culture; Top-choice company. Concerns: comp unstated; no AI-native engineering signal.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "Strong engineering culture",
+          "Top-choice company"
+        ],
+        "concerns": [
+          "comp unstated",
+          "no AI-native engineering signal"
+        ]
+      }
+    },
+    {
       "id": "eee7fa80",
       "source": "greenhouse",
       "company": "Airbnb",
@@ -840,20 +870,20 @@
       }
     },
     {
-      "id": "4b487f9b",
+      "id": "c8121511",
       "source": "adzuna",
-      "company": "Oracle",
-      "title": "Principal Network Developer",
-      "location": "Seattle, King County",
+      "company": "Ellipsis Health",
+      "title": "Lead Backend Engineer, Forward Deployed",
+      "location": "San Francisco, California",
       "remote": "unknown",
-      "url": "https://www.adzuna.com/details/5997456129?utm_medium=api&utm_source=e9201d43",
-      "descriptionText": "Description Designs and engineers hyperscale backend RDMA networks for AI/ML, GPU, HPC, and database workloads. Requires demonstrated experience designing large-scale data center fabrics, with deep expertise in RoCE, Ethernet switching, congestion control, routing, and network performance. Owns architecture, topology, capacity planning, and detailed designs, including platform selection, failure domains, and scalability tradeoffs. Partners with hardware vendors and internal teams to introduce a…",
-      "postedAt": "2026-12-10T05:57:45Z",
-      "compHint": "$102,300 - $209,500",
+      "url": "https://www.adzuna.com/details/6000685701?utm_medium=api&utm_source=e9201d43",
+      "descriptionText": "Ellipsis Health is creating cutting-edge AI/ML products that solve healthcare staffing challenges and administrative burdens using conversational AI and our patented voice biomarker technology, helping deliver better healthcare for everyone. We are seeking a Lead Backend Engineer to help design, build, and scale the core systems powering our conversational AI platform. In this role, you will work across backend services, APIs, and orchestration layers, collaborating closely with AI/ML engineers…",
+      "postedAt": "2026-12-12T01:19:14Z",
+      "compHint": "$175,000 - $250,000",
       "score": {
         "fit": 84,
         "verdict": "strong",
-        "rationale": "Principal Network Developer at Oracle scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
+        "rationale": "Lead Backend Engineer, Forward Deployed at Ellipsis Health scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
@@ -866,20 +896,19 @@
       }
     },
     {
-      "id": "b56a3a9f",
-      "source": "adzuna",
-      "company": "Google",
-      "title": "Staff Software Engineer, Search Ads, Ads Quality Infrastructure DevAI",
-      "location": "Mountain View, Santa Clara County",
-      "remote": "unknown",
-      "url": "https://www.adzuna.com/land/ad/5997016882?se=0F0XDS718RG54YGDmfflhw&utm_medium=api&utm_source=e9201d43&v=9157D44C5CC2216B38CE077D8AF740DA3052E40B",
-      "descriptionText": "info_outline X In most instances, this position requires in-person interviews as part of the hiring process. Minimum qualifications: Bachelor’s degree or equivalent practical experience. 8 years of experience in software development. 5 years of experience building and developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage, or hardware architecture. Experience developing autonomous AI agents to perform tasks. Experience designing …",
-      "postedAt": "2026-12-10T01:19:18Z",
-      "compHint": "$207,000 - $300,000",
+      "id": "4926ab7a",
+      "source": "greenhouse",
+      "company": "Dropbox",
+      "title": "Strategic Account Executive, DBX Platform",
+      "location": "Remote - US: All locations",
+      "remote": true,
+      "url": "https://jobs.dropbox.com/listing/8430106?gh_jid=8430106",
+      "descriptionText": "Role Description\n\nDropbox is building a new infrastructure business. DBX Agent Cloud gives AI builders and data-intensive companies globally distributed, S3-compatible object storage for workloads spanning clouds, regions, and GPU providers, without egress fees that lock data in place. The business has established customer momentum, and we are hiring senior, highly technical enterprise sellers to build a repeatable named-account business.\n\nAs a Strategic Account Executive, you will own a named greenfield territory of AI labs, AI-native application companies, generative media and physical AI companies, and data-intensive enterprises. You will create, win, and grow new revenue while reporting to the Head of Sales for DBX Agent Cloud. Your buyers include founders and CTOs, infrastructure and platform engineering leaders, ML/AI platform teams, developers, FinOps, and procurement. You will win workloads away from hyperscalers and incumbent providers by understanding customer architecture and data access patterns, building the technical and economic case, and leading evaluations through production and long-term commitment.\n\nThis role is for someone who has sold infrastructure, cloud, data, or usage-based platforms and wants to do it earlier, with greater ownership and impact. You must be equally credible with engineers discussing a multi-cloud training pipeline and executives negotiating a committed-spend agreement. As one of the first sellers on the team, you will work…",
+      "postedAt": "2026-12-11T13:03:00-05:00",
       "score": {
         "fit": 84,
         "verdict": "strong",
-        "rationale": "Staff Software Engineer, Search Ads, Ads Quality Infrastructure DevAI at Google scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
+        "rationale": "Strategic Account Executive, DBX Platform at Dropbox scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: comp unstated.",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
@@ -887,7 +916,7 @@
           "AI-native engineering (a SWE who drives AI adoption)"
         ],
         "concerns": [
-          "remote unstated"
+          "comp unstated"
         ]
       }
     },
@@ -962,31 +991,6 @@
         ],
         "concerns": [
           "remote unstated"
-        ]
-      }
-    },
-    {
-      "id": "4926ab7a",
-      "source": "greenhouse",
-      "company": "Dropbox",
-      "title": "Strategic Account Executive, DBX Platform",
-      "location": "Remote - US: All locations",
-      "remote": true,
-      "url": "https://jobs.dropbox.com/listing/8430106?gh_jid=8430106",
-      "descriptionText": "Role Description\n\nDropbox is building a new infrastructure business. DBX Agent Cloud gives AI builders and data-intensive companies globally distributed, S3-compatible object storage for workloads spanning clouds, regions, and GPU providers, without egress fees that lock data in place. The business has established customer momentum, and we are hiring senior, highly technical enterprise sellers to build a repeatable named-account business.\n\nAs a Strategic Account Executive, you will own a named greenfield territory of AI labs, AI-native application companies, generative media and physical AI companies, and data-intensive enterprises. You will create, win, and grow new revenue while reporting to the Head of Sales for DBX Agent Cloud. Your buyers include founders and CTOs, infrastructure and platform engineering leaders, ML/AI platform teams, developers, FinOps, and procurement. You will win workloads away from hyperscalers and incumbent providers by understanding customer architecture and data access patterns, building the technical and economic case, and leading evaluations through production and long-term commitment.\n\nThis role is for someone who has sold infrastructure, cloud, data, or usage-based platforms and wants to do it earlier, with greater ownership and impact. You must be equally credible with engineers discussing a multi-cloud training pipeline and executives negotiating a committed-spend agreement. As one of the first sellers on the team, you will work…",
-      "postedAt": "2026-12-04T09:09:31-05:00",
-      "score": {
-        "fit": 84,
-        "verdict": "strong",
-        "rationale": "Strategic Account Executive, DBX Platform at Dropbox scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: comp unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)"
-        ],
-        "concerns": [
-          "comp unstated"
         ]
       }
     },
@@ -1212,8 +1216,8 @@
       "source": "ashby",
       "company": "OpenAI",
       "title": "Principal Software Engineer, Productivity",
-      "location": "San Francisco",
-      "remote": "unknown",
+      "location": "New York City",
+      "remote": true,
       "url": "https://jobs.ashbyhq.com/openai/dd9c7c04-7181-4c65-9c6a-0e04313e3707",
       "descriptionText": "ABOUT THE TEAM\n\nThe Connector Ecosystem team builds the platform and product experiences that let people extend ChatGPT and Codex. We work on plugins, skills, connectors, interactive apps, and open standards like the Model Context Protocol (MCP). We make plugins easy to discover, install, and use, ensure they’re invoked at the right time, and help people find new ways to get value from them.\n\nWe want anyone to be able to turn a useful workflow into a plugin, share it, and have other people use it. A plugin can package instructions and skills with connections to the tools and data it needs. Our work spans creation and publishing, reliable execution across our products, clear permissions and approvals, and the controls admins need to bring plugins to their organizations. We work closely with research to improve tool quality as models evolve.\n\nABOUT THE ROLE\n\nWe’re looking for a product-minded Principal Software Engineer to set technical direction, build the systems behind plugins, and improve how models use them. Depending on your focus, you may scale generalist infrastructure and identity-related integrations across products, improve plugin quality at the intersection of backend engineering and applied AI, or work on the product experience itself to drive plugin usage. You’ll lead complex initiatives across teams and own problems from diagnosis and design through implementation and release.\n\nYou’ll remain hands-on while driving product and design decisions alongside Product,…",
       "postedAt": "2026-10-22T22:35:52.950+00:00",
@@ -1221,16 +1225,14 @@
       "score": {
         "fit": 84,
         "verdict": "strong",
-        "rationale": "Principal Software Engineer, Productivity at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
+        "rationale": "Principal Software Engineer, Productivity at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
           "Platform / reliability / observability — Ryan's secondary strength",
           "AI-native engineering (a SWE who drives AI adoption)"
         ],
-        "concerns": [
-          "remote unstated"
-        ]
+        "concerns": []
       }
     },
     {
