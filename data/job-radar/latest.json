@@ -1,35 +1,25 @@
 {
-  "generatedAt": "2026-12-14T04:29:41.043Z",
+  "generatedAt": "2026-12-15T10:55:37.932Z",
   "tier": "tier-1",
   "counts": {
-    "fetched": 1847,
-    "kept": 443,
-    "dropped": 1404,
+    "fetched": 1931,
+    "kept": 513,
+    "dropped": 1418,
     "byVerdict": {
-      "strong": 89,
-      "possible": 196,
-      "weak": 128,
-      "skip": 30
+      "strong": 98,
+      "possible": 218,
+      "weak": 165,
+      "skip": 32
     },
     "droppedByReason": {
-      "excluded-title": 776,
-      "off-role-family": 462,
+      "excluded-title": 778,
+      "off-role-family": 466,
       "on-site-only": 15,
-      "non-us-location": 144,
-      "below-comp-floor": 7
+      "non-us-location": 138,
+      "below-comp-floor": 21
     }
   },
   "errors": [
-    {
-      "company": "Unum",
-      "ats": "workday",
-      "message": "Workday \"unum\" list (software engineer) → HTTP 429"
-    },
-    {
-      "company": "Workday",
-      "ats": "workday",
-      "message": "Workday \"workday\" list (software engineer) → HTTP 429"
-    },
     {
       "company": "Plaid",
       "ats": "lever",
@@ -198,6 +188,58 @@
       }
     },
     {
+      "id": "c07a9e4b",
+      "source": "workday",
+      "company": "Workday",
+      "title": "Senior Software Engineer",
+      "location": "USA, CA, Pleasanton — United States of America",
+      "remote": "unknown",
+      "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Senior-Software-Engineer_JR-0107919",
+      "descriptionText": "Your work days are brighter here.\n\nWe’re obsessed with making hard work pay off, for our people, our customers, and the world around us. As a Fortune 500 company and a leading AI platform for managing people, money, and agents, we’re shaping the future of work so teams can reach their potential and focus on what matters most. The minute you join, you’ll feel it. Not just in the products we build, but in how we show up for each other. Our culture is rooted in integrity, empathy, and shared enthusiasm. We’re in this together, tackling big challenges with bold ideas and genuine care. We look for…",
+      "postedAt": "2026-10-07",
+      "score": {
+        "fit": 92,
+        "verdict": "strong",
+        "rationale": "Senior Software Engineer at Workday scores 92/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); HCM / group-benefits domain overlap — Ryan's EOI / Absence Management experience translates directly. Concerns: comp unstated; remote unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)",
+          "HCM / group-benefits domain overlap — Ryan's EOI / Absence Management experience translates directly"
+        ],
+        "concerns": [
+          "comp unstated",
+          "remote unstated"
+        ]
+      }
+    },
+    {
+      "id": "33d02d01",
+      "source": "greenhouse",
+      "company": "Block",
+      "title": "Software Engineer, Finance Applications",
+      "location": "Bay Area, CA, United States of America",
+      "remote": true,
+      "url": "http://block.xyz/careers/jobs/4901418008?gh_jid=4901418008",
+      "descriptionText": "Block is one company built from many blocks, all united by the same purpose of economic empowerment. The blocks that form our foundational teams — People, Finance, Counsel, Hardware, Information Security, Platform Infrastructure Engineering, and more — provide support and guidance at the corporate level. They work across business groups and around the globe, spanning time zones and disciplines to develop inclusive People policies, forecast finances, give legal counsel, safeguard systems, nurture new initiatives, and more. Every challenge creates possibilities, and we need different…",
+      "postedAt": "2026-12-14T16:22:16-05:00",
+      "compHint": "$217,800–$326,800, $207,000–$310,400, $196,100–$294,100, $185,200–$277,800",
+      "score": {
+        "fit": 89,
+        "verdict": "strong",
+        "rationale": "Software Engineer, Finance Applications at Block scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)",
+          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
+        ],
+        "concerns": []
+      }
+    },
+    {
       "id": "8d7998a8",
       "source": "greenhouse",
       "company": "Twilio",
@@ -237,32 +279,6 @@
         "fit": 89,
         "verdict": "strong",
         "rationale": "Software Engineer (L2) at Twilio scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": [
-          "comp unstated"
-        ]
-      }
-    },
-    {
-      "id": "9d033116",
-      "source": "greenhouse",
-      "company": "Twilio",
-      "title": "Staff Platform Engineer",
-      "location": "Remote - US",
-      "remote": true,
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8400404",
-      "descriptionText": "Who we are\n\nAt Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n\nOur dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel…",
-      "postedAt": "2026-12-10T12:18:14-05:00",
-      "score": {
-        "fit": 89,
-        "verdict": "strong",
-        "rationale": "Staff Platform Engineer at Twilio scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
@@ -406,13 +422,13 @@
       }
     },
     {
-      "id": "35aceb8b",
+      "id": "56d52b15",
       "source": "greenhouse",
       "company": "Block",
       "title": "Senior Software Engineer, Product Platform",
-      "location": "New York, NY, United States of America",
+      "location": "Bay Area, CA, United States of America",
       "remote": true,
-      "url": "http://block.xyz/careers/jobs/5440325008?gh_jid=5440325008",
+      "url": "http://block.xyz/careers/jobs/5438117008?gh_jid=5438117008",
       "descriptionText": "Block builds simple, powerful tools that make progress towards an economy that’s truly open to all.\n\nEach of our brands unlocks different aspects of the economy for more people. Square makes commerce and financial services accessible to sellers. Cash App is the easy way to spend, send, and store money. Afterpay is transforming the way customers manage their spending over time. TIDAL is a music platform that empowers artists to thrive as entrepreneurs. Bitkey is a simple self-custody wallet built for bitcoin. Proto is a suite of bitcoin mining products and services. Together, we’re helping…",
       "postedAt": "2026-12-08T13:46:54-05:00",
       "compHint": "$217,800–$326,800, $207,000–$310,400, $196,100–$294,100, $185,200–$277,800",
@@ -558,28 +574,30 @@
       }
     },
     {
-      "id": "33d02d01",
-      "source": "greenhouse",
-      "company": "Block",
-      "title": "Software Engineer, Finance Applications",
-      "location": "Bay Area, CA, United States of America",
-      "remote": true,
-      "url": "http://block.xyz/careers/jobs/4901418008?gh_jid=4901418008",
-      "descriptionText": "Block is one company built from many blocks, all united by the same purpose of economic empowerment. The blocks that form our foundational teams — People, Finance, Counsel, Hardware, Information Security, Platform Infrastructure Engineering, and more — provide support and guidance at the corporate level. They work across business groups and around the globe, spanning time zones and disciplines to develop inclusive People policies, forecast finances, give legal counsel, safeguard systems, nurture new initiatives, and more. Every challenge creates possibilities, and we need different…",
-      "postedAt": "2026-11-23T14:08:25-05:00",
-      "compHint": "$217,800–$326,800, $207,000–$310,400, $196,100–$294,100, $185,200–$277,800",
+      "id": "9146b445",
+      "source": "adzuna",
+      "company": "True Talent Solutions Partners",
+      "title": "Product Engineer, Mid-Senior",
+      "location": "New York City, New York",
+      "remote": "unknown",
+      "url": "https://www.adzuna.com/details/6003664237?utm_medium=api&utm_source=e9201d43",
+      "descriptionText": "About the Role Join a product engineering team building AI-powered tools for a staffing and industrial operations marketplace. You will apply existing AI agents and models to real customer and operational workflows, while also taking on broader product and platform work as priorities evolve. What You'll Do Apply AI agents and frontier models across worker, business, and operations products to automate vetting, matching, and fulfillment. Lead frontend and backend development, and mentor other en…",
+      "postedAt": "2026-12-14T07:29:54Z",
+      "compHint": "$140,000 - $200,000",
       "score": {
-        "fit": 89,
+        "fit": 87,
         "verdict": "strong",
-        "rationale": "Software Engineer, Finance Applications at Block scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar.",
+        "rationale": "Product Engineer, Mid-Senior at True Talent Solutions Partners scores 87/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Product engineering. Concerns: remote unstated.",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
           "Platform / reliability / observability — Ryan's secondary strength",
           "AI-native engineering (a SWE who drives AI adoption)",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
+          "Product engineering"
         ],
-        "concerns": []
+        "concerns": [
+          "remote unstated"
+        ]
       }
     },
     {
@@ -602,6 +620,32 @@
           "Platform / reliability / observability — Ryan's secondary strength",
           "AI-native engineering (a SWE who drives AI adoption)",
           "Strong engineering culture"
+        ],
+        "concerns": [
+          "comp unstated"
+        ]
+      }
+    },
+    {
+      "id": "3ee39d2d",
+      "source": "greenhouse",
+      "company": "Dropbox",
+      "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
+      "location": "Remote - US: All locations",
+      "remote": true,
+      "url": "https://jobs.dropbox.com/listing/8469714?gh_jid=8469714",
+      "descriptionText": "Role Description\n\nAs a Staff Software Engineer on the Tigris Data Infrastructure team at Dropbox, you’ll design, build, and operate the distributed systems behind our object storage platform. You’ll write production software across public cloud and bare-metal data centers, tackling the systems problems that come with scaling storage, networking, and compute across regions.\n\nYou’ll work closely with Product Engineering and customers to turn real storage and networking constraints into practical designs. Some projects will start with a proof of concept in a customer’s environment. Others will…",
+      "postedAt": "2026-12-11T13:03:00-05:00",
+      "score": {
+        "fit": 87,
+        "verdict": "strong",
+        "rationale": "Staff Infrastructure Software Engineer, Tigris Agent Cloud at Dropbox scores 87/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Product engineering. Concerns: comp unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)",
+          "Product engineering"
         ],
         "concerns": [
           "comp unstated"
@@ -923,19 +967,19 @@
       }
     },
     {
-      "id": "190c9f13",
+      "id": "6c253e5d",
       "source": "adzuna",
-      "company": "L3Harris Technologies",
-      "title": "Lead, Software Engineer - Backend /Integration - TS Clearance",
-      "location": "Patrick Air Force Base, Brevard County",
+      "company": "Citi",
+      "title": "FX Risk Lead Java Developer  GenAI - Citi",
+      "location": "Grand Central, Manhattan",
       "remote": "unknown",
-      "url": "https://www.adzuna.com/land/ad/6003080132?se=gKIr-nb38RGtX7yeciEipw&utm_medium=api&utm_source=e9201d43&v=035A2167CD3CC1D635225BF057D868159C2C9B63",
-      "descriptionText": "We are seeking a TS/SCI-cleared, highly skilled and motivated Lead Software/Integration Engineer with experience in modern backend development, Java, AWS, Docker, Linux, CI/CD, and AI-assisted development experience to support mission modernization, software integration, and mission-system reliability improvements. The ideal candidate will provide technical leadership across software and infrastructure teams and work onsite at Patrick Space Force Base. Essential Functions: Develop secure and sc…",
-      "postedAt": "2026-12-13T22:12:08Z",
+      "url": "https://www.adzuna.com/land/ad/6004863761?se=5sEdD3b48RG4MNsJhGoiCg&utm_medium=api&utm_source=e9201d43&v=3E34C34A3047646BE8F6906092D37D2C56816280",
+      "descriptionText": "Job Overview FX Risk Lead Java Developer GenAI About the Team Citi's FX Risk technology team builds and runs the systems that support real-time FX risk management across global markets. The team owns a purpose-built platform that has been in production for five years and continues to be a strategic product for the business. As a Lead Java Developer you will design and deliver high-performance, low-latency services, set engineering standards for the team and work with quantitative analysts, tra…",
+      "postedAt": "2026-12-15T04:48:19Z",
       "score": {
         "fit": 84,
         "verdict": "strong",
-        "rationale": "Lead, Software Engineer - Backend /Integration - TS Clearance at L3Harris Technologies scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: comp unstated; location \"Patrick Air Force Base, Brevard County\" — confirm US eligibility; remote unstated.",
+        "rationale": "FX Risk Lead Java Developer  GenAI - Citi at Citi scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: comp unstated; location \"Grand Central, Manhattan\" — confirm US eligibility; remote unstated.",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
@@ -944,7 +988,186 @@
         ],
         "concerns": [
           "comp unstated",
-          "location \"Patrick Air Force Base, Brevard County\" — confirm US eligibility",
+          "location \"Grand Central, Manhattan\" — confirm US eligibility",
+          "remote unstated"
+        ]
+      }
+    },
+    {
+      "id": "9c733e21",
+      "source": "ashby",
+      "company": "OpenAI",
+      "title": "Infrastructure Partnership Delivery Lead",
+      "location": "US - Remote",
+      "remote": true,
+      "url": "https://jobs.ashbyhq.com/openai/176b9de4-a5cf-4655-987c-872da1f5fe57",
+      "descriptionText": "About the Team\n\nOpenAI, in close collaboration with our capital partners, is building the world’s most advanced AI infrastructure ecosystem to develop massive next-generation datacenter campuses in partnership with industry leaders.\n\nThe Infrastructure Operations team sits at the center of this effort, driving infrastructure strategy and execution from site development through full operational readiness. This team operates at the intersection of technical infrastructure, delivery, operations, and commercial partnerships, working across internal teams and external partners to enable…",
+      "postedAt": "2026-12-15T04:05:29.305+00:00",
+      "compHint": "$226K - $378K",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Infrastructure Partnership Delivery Lead at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": []
+      }
+    },
+    {
+      "id": "6b25d031",
+      "source": "adzuna",
+      "company": "Actalent",
+      "title": "Senior Full Stack Engineer- Mobile",
+      "location": "Cherry Hills Village, Arapahoe County",
+      "remote": "unknown",
+      "url": "https://www.adzuna.com/details/6004724952?utm_medium=api&utm_source=e9201d43",
+      "descriptionText": "Job Title: Senior Full Stack Engineer - Mobile Job Description We are seeking a Senior Full Stack Mobile Software Engineer to design, develop, and maintain cross-platform iOS and Android applications using Ionic, Angular, TypeScript, and Capacitor, while also supporting backend services built in C#/.NET and Azure. The ideal candidate has extensive experience deploying mobile applications to the Apple App Store and Google Play, integrating native device functionality, and building AI-enabled app…",
+      "postedAt": "2026-12-15T01:38:27Z",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Senior Full Stack Engineer- Mobile at Actalent scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: comp unstated; location \"Cherry Hills Village, Arapahoe County\" — confirm US eligibility; remote unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": [
+          "comp unstated",
+          "location \"Cherry Hills Village, Arapahoe County\" — confirm US eligibility",
+          "remote unstated"
+        ]
+      }
+    },
+    {
+      "id": "a373b138",
+      "source": "ashby",
+      "company": "OpenAI",
+      "title": "Software Engineer, Delivery / CD",
+      "location": "San Francisco",
+      "remote": "unknown",
+      "url": "https://jobs.ashbyhq.com/openai/e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2",
+      "descriptionText": "ABOUT THE ROLE\n\nOpenAI’s Delivery team builds and operates the software that rolls out product and infrastructure changes across hundreds of Kubernetes clusters around the world. Our goal is to make the safest path to production the fastest one.\n\nWe’re building toward agentic delivery, where an agent can test a change in isolation, roll it out gradually, and use evidence from production to decide when to proceed, roll back, or ask for help.\n\nYou bring deep, hands-on experience building and operating distributed systems at scale. You’re excited about AI engineering and constantly experimenting…",
+      "postedAt": "2026-12-14T21:28:23.652+00:00",
+      "compHint": "$230K - $490K",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Software Engineer, Delivery / CD at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": [
+          "remote unstated"
+        ]
+      }
+    },
+    {
+      "id": "5fa49976",
+      "source": "ashby",
+      "company": "OpenAI",
+      "title": "Software Engineer, Model Serving Platform (Performance)",
+      "location": "San Francisco",
+      "remote": true,
+      "url": "https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09",
+      "descriptionText": "ABOUT THE TEAM\n\nThe Model Serving Platform team builds the foundational infrastructure that powers AI inference across OpenAI's products, including ChatGPT, Codex, and the OpenAI API.\n\nOur mission is to make model serving exceptionally reliable, fast, and cost-efficient at scale. We own critical infrastructure spanning API services, model serving, request routing, capacity management, and GPU fleet efficiency. We are building a unified platform that abstracts away the complexity of managing model lifecycles, serving inference, and operating infrastructure, allowing product teams to focus on…",
+      "postedAt": "2026-12-14T20:44:20.042+00:00",
+      "compHint": "$401K - $510K",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Software Engineer, Model Serving Platform (Performance) at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": []
+      }
+    },
+    {
+      "id": "314e739a",
+      "source": "adzuna",
+      "company": "True Talent Solutions Partners",
+      "title": "Senior Software Engineer, Platform",
+      "location": "New York City, New York",
+      "remote": "unknown",
+      "url": "https://www.adzuna.com/details/6003419793?utm_medium=api&utm_source=e9201d43",
+      "descriptionText": "About the Role Join a small platform engineering team at an AI-focused SaaS company, building the data foundations and backend capabilities behind an AI-powered customer feedback product. You will own platform work end to end and help bring applied AI features into production. What You'll Do Design and build data models, integrations, and pipelines that support analysis of consumer feedback. Own platform capabilities across APIs, backend infrastructure, data systems, and observability. Partner …",
+      "postedAt": "2026-12-14T03:34:48Z",
+      "compHint": "$180,000 - $200,000",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Senior Software Engineer, Platform at True Talent Solutions Partners scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": [
+          "remote unstated"
+        ]
+      }
+    },
+    {
+      "id": "e72d237b",
+      "source": "adzuna",
+      "company": "True Talent Solutions Partners",
+      "title": "Founding Senior Engineer",
+      "location": "New York City, New York",
+      "remote": "unknown",
+      "url": "https://www.adzuna.com/details/6003246248?utm_medium=api&utm_source=e9201d43",
+      "descriptionText": "About the Role Join an early-stage AI company building growth automation for consumer brands. As a founding senior engineer, you will ship product hands-on while shaping the engineering culture and architecture, with a focus on backend systems and infrastructure. What You'll Do Build data infrastructure that tracks merchant lifecycle events and connects actions to outcomes. Develop an agentic growth system that evaluates operations, identifies opportunities, and executes improvements automatica…",
+      "postedAt": "2026-12-14T01:08:21Z",
+      "compHint": "$185,000 - $225,000",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Founding Senior Engineer at True Talent Solutions Partners scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": [
+          "remote unstated"
+        ]
+      }
+    },
+    {
+      "id": "72eae3c8",
+      "source": "adzuna",
+      "company": "Clera",
+      "title": "Founding Backend Engineer",
+      "location": "New York City, New York",
+      "remote": "unknown",
+      "url": "https://www.adzuna.com/details/6003220894?utm_medium=api&utm_source=e9201d43",
+      "descriptionText": "About the Role Join a small, senior AI engineering team as its founding backend engineer, reporting to the CTO. You will own the real-time infrastructure powering AI agents on live video calls, building systems that respond in under a second and scale reliably as call volume grows. What You'll Do Build and maintain a fast, stable live-call pipeline for real-time voice, video, and browser streaming. Own infrastructure decisions, including deployments, scaling, observability, incident response, a…",
+      "postedAt": "2026-12-14T00:14:40Z",
+      "compHint": "$200,000 - $250,000",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Founding Backend Engineer at Clera scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": [
           "remote unstated"
         ]
       }
@@ -976,19 +1199,19 @@
       }
     },
     {
-      "id": "4926ab7a",
+      "id": "97046ec0",
       "source": "greenhouse",
       "company": "Dropbox",
-      "title": "Strategic Account Executive, DBX Platform",
-      "location": "Remote - US: All locations",
+      "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
+      "location": "Remote - US: Select locations",
       "remote": true,
-      "url": "https://jobs.dropbox.com/listing/8430106?gh_jid=8430106",
-      "descriptionText": "Role Description\n\nDropbox is building a new infrastructure business. DBX Agent Cloud gives AI builders and data-intensive companies globally distributed, S3-compatible object storage for workloads spanning clouds, regions, and GPU providers, without egress fees that lock data in place. The business has established customer momentum, and we are hiring senior, highly technical enterprise sellers to build a repeatable named-account business.\n\nAs a Strategic Account Executive, you will own a named greenfield territory of AI labs, AI-native application companies, generative media and physical AI…",
+      "url": "https://jobs.dropbox.com/listing/8356941?gh_jid=8356941",
+      "descriptionText": "Role Description\n\nAs a Senior Client Platform Engineer on CorpFleet Engineering, you will lead the migration to FleetDM and build the shared platform capabilities that support dependable endpoint operations. You will combine hands-on engineering with technical planning, partnering with Windows, macOS, and Linux engineers to introduce changes safely across a distributed environment.\nYou will develop automation, integrations, and configuration-as-code workflows, validate platform capabilities, and guide phased adoption. Beyond migration, you will improve platform reliability, visibility, and…",
       "postedAt": "2026-12-11T13:03:00-05:00",
       "score": {
         "fit": 84,
         "verdict": "strong",
-        "rationale": "Strategic Account Executive, DBX Platform at Dropbox scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: comp unstated.",
+        "rationale": "Senior Client Platform Engineer, Endpoint Platform & Automation at Dropbox scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: comp unstated.",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
@@ -998,30 +1221,6 @@
         "concerns": [
           "comp unstated"
         ]
-      }
-    },
-    {
-      "id": "5fa49976",
-      "source": "ashby",
-      "company": "OpenAI",
-      "title": "Principal Software Engineer, Model Serving Platform (Performance)",
-      "location": "San Francisco",
-      "remote": true,
-      "url": "https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09",
-      "descriptionText": "ABOUT THE TEAM\n\nThe Model Serving Platform team builds the foundational infrastructure that powers AI inference across OpenAI's products, including ChatGPT, Codex, and the OpenAI API.\n\nOur mission is to make model serving exceptionally reliable, fast, and cost-efficient at scale. We own critical infrastructure spanning API services, model serving, request routing, capacity management, and GPU fleet efficiency. We are building a unified platform that abstracts away the complexity of managing model lifecycles, serving inference, and operating infrastructure, allowing product teams to focus on…",
-      "postedAt": "2026-12-09T18:25:13.350+00:00",
-      "compHint": "$401K - $510K",
-      "score": {
-        "fit": 84,
-        "verdict": "strong",
-        "rationale": "Principal Software Engineer, Model Serving Platform (Performance) at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)"
-        ],
-        "concerns": []
       }
     },
     {
@@ -1121,198 +1320,6 @@
         "concerns": [
           "comp unstated"
         ]
-      }
-    },
-    {
-      "id": "4a8f6cdb",
-      "source": "ashby",
-      "company": "OpenAI",
-      "title": "Full Stack Software Engineer, Dots for Companies",
-      "location": "San Francisco",
-      "remote": true,
-      "url": "https://jobs.ashbyhq.com/openai/7447dd43-9bf5-445f-bb8c-ba57756c8d04",
-      "descriptionText": "About the Team\n\nDots for Companies helps organizations put AI to work. Our scope includes increasing adoption and retention in Business and Enterprise plans, exploring shared AI teammates with their own responsibilities, and building the tools people need to manage their work. We build on the broader Dots platform while developing experiences specific to companies.\n\nAbout the Role\n\nWe are looking for Senior and Staff Full Stack Software Engineers to build Dots product experiences from the interface through the services that power them. You will help define how people delegate tasks to…",
-      "postedAt": "2026-11-17T21:50:05.840+00:00",
-      "compHint": "$347K - $385K",
-      "score": {
-        "fit": 84,
-        "verdict": "strong",
-        "rationale": "Full Stack Software Engineer, Dots for Companies at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)"
-        ],
-        "concerns": []
-      }
-    },
-    {
-      "id": "e2ee9bfe",
-      "source": "ashby",
-      "company": "Ramp",
-      "title": "Senior Engineer, Backend, Procurement",
-      "location": "New York, NY (HQ)",
-      "remote": true,
-      "url": "https://jobs.ashbyhq.com/ramp/8101bdeb-69ff-4797-838b-7344842b85a4",
-      "descriptionText": "ABOUT RAMP\n\nRamp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.\n\nThe problems are high-stakes, data-dense, and unforgiving.\n\nWe hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes…",
-      "postedAt": "2026-11-10T21:13:22.545+00:00",
-      "compHint": "$204K - $280K",
-      "score": {
-        "fit": 84,
-        "verdict": "strong",
-        "rationale": "Senior Engineer, Backend, Procurement at Ramp scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)"
-        ],
-        "concerns": []
-      }
-    },
-    {
-      "id": "dde79544",
-      "source": "ashby",
-      "company": "Ramp",
-      "title": "Senior Engineer, Backend, Bill Pay",
-      "location": "New York, NY (HQ)",
-      "remote": true,
-      "url": "https://jobs.ashbyhq.com/ramp/26855617-1697-4fd2-8c33-a5fb11fc4c77",
-      "descriptionText": "ABOUT RAMP\n\nRamp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.\n\nThe problems are high-stakes, data-dense, and unforgiving.\n\nWe hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes…",
-      "postedAt": "2026-11-10T20:13:53.266+00:00",
-      "compHint": "$204K - $280K",
-      "score": {
-        "fit": 84,
-        "verdict": "strong",
-        "rationale": "Senior Engineer, Backend, Bill Pay at Ramp scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)"
-        ],
-        "concerns": []
-      }
-    },
-    {
-      "id": "4dde0e23",
-      "source": "ashby",
-      "company": "OpenAI",
-      "title": "Forward Deployed Engineer (FDE), Financial Services- NYC",
-      "location": "New York City",
-      "remote": true,
-      "url": "https://jobs.ashbyhq.com/openai/c90cfa58-7513-4998-a1ce-f6168dd8fc95",
-      "descriptionText": "About the team\n\nOpenAI’s Forward Deployed Engineering team partners with banks, asset managers, insurers, and private capital firms to deploy production-grade AI systems in high-stakes financial environments. We operate at the intersection of customer delivery and core platform development, embedding deeply with customers to translate frontier model capabilities into reliable, auditable systems that create measurable business impact. Our work turns early deployments into repeatable solution patterns, operating standards, and evaluation practices that scale across regulated financial…",
-      "postedAt": "2026-11-05T23:38:18.194+00:00",
-      "compHint": "$185K - $300K",
-      "score": {
-        "fit": 84,
-        "verdict": "strong",
-        "rationale": "Forward Deployed Engineer (FDE), Financial Services- NYC at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)"
-        ],
-        "concerns": []
-      }
-    },
-    {
-      "id": "bdfdce67",
-      "source": "ashby",
-      "company": "OpenAI",
-      "title": "Forward Deployed Engineer (FDE) - NYC",
-      "location": "New York City",
-      "remote": true,
-      "url": "https://jobs.ashbyhq.com/openai/9471b38b-f65c-4a01-9626-bd33fca90f1d",
-      "descriptionText": "About the team\n\nOpenAI’s Forward Deployed Engineering team partners with customers to turn research breakthroughs into production systems. We operate at the intersection of customer delivery and core platform development.\n\n \n\nAbout the role\n\nForward Deployed Engineers (FDEs) lead complex end-to-end deployments of frontier models in production alongside our most strategic customers. You will own discovery, technical scoping, system design, build, and production rollout, partnering directly with customer engineering and domain teams.\n\n \n\nYou will measure success through production adoption,…",
-      "postedAt": "2026-11-05T21:21:22.242+00:00",
-      "compHint": "$185K - $300K",
-      "score": {
-        "fit": 84,
-        "verdict": "strong",
-        "rationale": "Forward Deployed Engineer (FDE) - NYC at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)"
-        ],
-        "concerns": []
-      }
-    },
-    {
-      "id": "c1819fab",
-      "source": "ashby",
-      "company": "OpenAI",
-      "title": "Staff Backend Software Engineer, Financial Engineering",
-      "location": "San Francisco",
-      "remote": true,
-      "url": "https://jobs.ashbyhq.com/openai/02b170ae-de32-46f5-8ef1-844b268681fe",
-      "descriptionText": "About the Team\n\nFinancial Engineering (FinEng) builds the financial systems behind ChatGPT, Codex, and OpenAI’s API platform. These products serve people, developers, and businesses around the world. We make them easy to buy, use, and pay for. Our systems support everything from individual subscriptions to usage-based billing and complex enterprise agreements.\n\nWe also build the foundations for how products are packaged, accessed, and used: product catalogs, SKUs and bundles, workspaces, entitlements, and usage metering. These systems connect what customers purchase to the capabilities they…",
-      "postedAt": "2026-11-04T00:02:33.947+00:00",
-      "compHint": "$266K - $445K",
-      "score": {
-        "fit": 84,
-        "verdict": "strong",
-        "rationale": "Staff Backend Software Engineer, Financial Engineering at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)"
-        ],
-        "concerns": []
-      }
-    },
-    {
-      "id": "7fa4f44f",
-      "source": "ashby",
-      "company": "OpenAI",
-      "title": "Full Stack Software Engineer, Monetization Platform",
-      "location": "San Francisco",
-      "remote": true,
-      "url": "https://jobs.ashbyhq.com/openai/191e42f8-cd62-4082-8f72-505c26505e67",
-      "descriptionText": "About the Team\n\nAs AI becomes capable of doing more useful work, the way people access and pay for it needs to evolve. Monetization Platform is a new team within Growth building the systems and experiences that make that possible across the entire suite of OpenAI products. Our mission is to make powerful AI easier to access, its value easier to understand, and new ways of using it easier to bring to market.\n\nWe work where product experience, platform architecture, and business strategy meet. A new plan or pricing model can change what customers can accomplish—and requires careful engineering…",
-      "postedAt": "2026-10-23T17:15:11.941+00:00",
-      "compHint": "$266K - $445K",
-      "score": {
-        "fit": 84,
-        "verdict": "strong",
-        "rationale": "Full Stack Software Engineer, Monetization Platform at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)"
-        ],
-        "concerns": []
-      }
-    },
-    {
-      "id": "9fb8f614",
-      "source": "ashby",
-      "company": "OpenAI",
-      "title": "Principal Software Engineer, Productivity",
-      "location": "New York City",
-      "remote": true,
-      "url": "https://jobs.ashbyhq.com/openai/dd9c7c04-7181-4c65-9c6a-0e04313e3707",
-      "descriptionText": "ABOUT THE TEAM\n\nThe Connector Ecosystem team builds the platform and product experiences that let people extend ChatGPT and Codex. We work on plugins, skills, connectors, interactive apps, and open standards like the Model Context Protocol (MCP). We make plugins easy to discover, install, and use, ensure they’re invoked at the right time, and help people find new ways to get value from them.\n\nWe want anyone to be able to turn a useful workflow into a plugin, share it, and have other people use it. A plugin can package instructions and skills with connections to the tools and data it needs.…",
-      "postedAt": "2026-10-22T22:35:52.950+00:00",
-      "compHint": "$459K - $536K",
-      "score": {
-        "fit": 84,
-        "verdict": "strong",
-        "rationale": "Principal Software Engineer, Productivity at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)"
-        ],
-        "concerns": []
       }
     }
   ]
