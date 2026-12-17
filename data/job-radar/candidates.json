@@ -1,56 +1,51 @@
 {
-  "generatedAt": "2026-12-16T21:52:20.830Z",
+  "generatedAt": "2026-12-17T18:33:24.667Z",
   "tier": "tier-1",
   "counts": {
-    "fetched": 1931,
-    "kept": 518,
-    "dropped": 1413,
+    "fetched": 1925,
+    "kept": 528,
+    "dropped": 1397,
     "byVerdict": {
       "strong": 89,
-      "possible": 218,
-      "weak": 172,
-      "skip": 39
+      "possible": 216,
+      "weak": 186,
+      "skip": 37
     },
     "droppedByReason": {
-      "excluded-title": 771,
-      "off-role-family": 474,
+      "excluded-title": 755,
+      "off-role-family": 471,
       "on-site-only": 14,
-      "non-us-location": 136,
-      "below-comp-floor": 18
+      "non-us-location": 143,
+      "below-comp-floor": 14
     }
   },
   "errors": [
     {
+      "company": "Unum",
+      "ats": "workday",
+      "message": "Workday \"unum\" list (software engineer) → HTTP 429"
+    },
+    {
       "company": "Plaid",
       "ats": "lever",
       "message": "Lever \"plaid\" → HTTP 404"
-    },
-    {
-      "company": "Workday",
-      "ats": "workday",
-      "message": "Workday \"workday\" list (software engineer) → HTTP 429"
-    },
-    {
-      "company": "Unum",
-      "ats": "workday",
-      "message": "Workday \"unum\" list (backend engineer) → HTTP 429"
     }
   ],
   "candidates": [
     {
-      "id": "d630b327",
+      "id": "5c74caea",
       "source": "greenhouse",
       "company": "Airbnb",
-      "title": "Staff Software Engineer, Prototyping Platform (Full Stack)",
-      "location": "San Francisco Bay Area, CA",
+      "title": "Senior Software Engineer, Dev Tools",
+      "location": "San Francisco, CA",
       "remote": true,
-      "url": "https://careers.airbnb.com/positions/8325753?gh_jid=8325753",
-      "descriptionText": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.\n\nThe Community You Will Join:\n\nThe UI Foundation team has a deep history at Airbnb, responsible for the design system, accessibility, motion, and the tooling that connects how Airbnb designs and builds products. Within UI Foundation, the UI Tooling team is the connective tissue between Airbnb's Design Language System and the day-to-day workflows of hundreds of designers, engineers, and product managers across the company.\n\nUI Tooling owns the platforms, integrations, and tooling that power how designers, engineers, and product managers work - spanning design tooling, UI engineering workflow tooling, collaboration platforms, and increasingly, AI-powered workflows across all three. As AI enablement for designers and engineers accelerates, this team sits at the center of some of Airbnb's most strategic infrastructure investments.\n\nThe Difference You Will Make:\n\nAs a Staff Software Engineer on the UI Tooling team, you will lead our prototyping and rapid deployment platform, Kyber. You will drive implementation, maintenance, and scaling of a system that supports thousands of internal projects and users and enables…",
-      "postedAt": "2026-12-16T16:08:28-05:00",
+      "url": "https://careers.airbnb.com/positions/8496968?gh_jid=8496968",
+      "descriptionText": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.\n\nThe Community You Will Join:\n\nDev Tools’ mission is to help Airbnb engineers and AI agents build, validate, review, and ship high-quality software quickly, reliably, and safely.\n\nAI-assisted development is rapidly increasing the speed, volume, and concurrency of software delivery. Our team is building the infrastructure needed to support that growth - from cloud development environments and agent execution platforms to source control, code review, validation, and polyglot monorepo tooling.\n\nThe Difference You Will Make:\n\nAs a senior engineer on Dev Tools, you will design, build, and operate foundational systems used across Airbnb engineering. You will work on technically challenging infrastructure problems involving distributed systems, Kubernetes, developer workflows, scalability, reliability, and cost efficiency, while partnering closely with teams across Developer Platform, DevAI, CI/CD, Cloud Infrastructure, and Security. You won't just build - you'll shape the technical direction and set the bar for craft on a small, high-impact team.\n\nHigh leverage: Every improvement you make is felt by every engineer at Airbnb —…",
+      "postedAt": "2026-12-16T17:31:09-05:00",
       "score": {
         "fit": 92,
         "verdict": "strong",
-        "rationale": "Staff Software Engineer, Prototyping Platform (Full Stack) at Airbnb scores 92/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Top-choice company. Concerns: comp unstated.",
+        "rationale": "Senior Software Engineer, Dev Tools at Airbnb scores 92/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Top-choice company. Concerns: comp unstated.",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
@@ -171,19 +166,20 @@
       }
     },
     {
-      "id": "270d1bf5",
-      "source": "greenhouse",
+      "id": "6ba54560",
+      "source": "adzuna",
       "company": "Affirm",
       "title": "Staff Software Engineer, Backend (AI Enablement)",
-      "location": "Remote US",
-      "remote": true,
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223487003",
-      "descriptionText": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nAffirm is reinventing credit to make it more honest and friendly, giving consumers the flexibility to buy now and pay later without any hidden fees or compounding interest.\n\nAI Enablement helps Affirm engineers and agents take an idea through implementation, validation, deployment, and monitoring. Our goal is a streamlined end-to-end agentic workflow that brings in the right human for decisions at the right time.\n\nAs a Staff Software Engineer within Developer Productivity, you’ll set technical direction and stay hands-on in building these workflows. Code review is the starting point: clear expectations, accurate reviewer routing, useful automated feedback, and an obvious next action for authors and reviewers. From there, you’ll help agents prepare changes, run checks, interpret failures, and revise code, building toward reliable deployment and monitoring.\n\nYou’ll partner with AI Platform on model access, tools, and runtime capabilities, and work with CI/CD, Developer Environments, Test Engineering, Code Standards, and service teams to connect the workflow. Clear ownership, validation evidence, permissions, and recovery paths are part of the design.\n\nWe’re pragmatic, curious, and close to the engineers using our tools. You’ll mentor engineers, guide technical decisions across teams, and use…",
-      "postedAt": "2026-12-15T18:08:38-05:00",
+      "location": "US",
+      "remote": "unknown",
+      "url": "https://www.adzuna.com/details/6008170787?utm_medium=api&utm_source=e9201d43",
+      "descriptionText": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. Affirm is reinventing credit to make it more honest and friendly, giving consumers the flexibility to buy now and pay later without any hidden fees or compounding interest. AI Enablement helps Affirm engineers and agents take an idea through implementation, validation, deployment, and monitoring. Our goal is a streamli…",
+      "postedAt": "2026-12-17T06:24:33Z",
+      "compHint": "$230,000 - $290,000",
       "score": {
         "fit": 89,
         "verdict": "strong",
-        "rationale": "Staff Software Engineer, Backend (AI Enablement) at Affirm scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
+        "rationale": "Staff Software Engineer, Backend (AI Enablement) at Affirm scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: remote unstated.",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
@@ -192,7 +188,7 @@
           "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
         ],
         "concerns": [
-          "comp unstated"
+          "remote unstated"
         ]
       }
     },
@@ -223,13 +219,13 @@
       }
     },
     {
-      "id": "35aceb8b",
+      "id": "56d52b15",
       "source": "greenhouse",
       "company": "Block",
       "title": "Senior Software Engineer, Product Platform",
-      "location": "New York, NY, United States of America",
+      "location": "Bay Area, CA, United States of America",
       "remote": true,
-      "url": "http://block.xyz/careers/jobs/5440325008?gh_jid=5440325008",
+      "url": "http://block.xyz/careers/jobs/5438117008?gh_jid=5438117008",
       "descriptionText": "Block builds simple, powerful tools that make progress towards an economy that’s truly open to all.\n\nEach of our brands unlocks different aspects of the economy for more people. Square makes commerce and financial services accessible to sellers. Cash App is the easy way to spend, send, and store money. Afterpay is transforming the way customers manage their spending over time. TIDAL is a music platform that empowers artists to thrive as entrepreneurs. Bitkey is a simple self-custody wallet built for bitcoin. Proto is a suite of bitcoin mining products and services. Together, we’re helping build a financial system that is open to everyone. Join us.\n\nThe Role\n\nProduct Platform Engineering builds and unifies the foundational systems Block engineers use to create, ship, and operate products. Within Product Platform Engineering, the Data Stores team builds the database and storage platforms that help engineering teams manage data safely, reliably, and efficiently.\n\nWe are looking for a Senior Software Engineer with experience in databases and a generalist mindset. You will build new database platform capabilities, improve the systems engineers depend on every day, and work across backend services, distributed systems, cloud infrastructure, and developer tooling. This is a software engineering role for someone who enjoys going deep on database problems without being limited to one technical domain. You will ask good questions, make sound technical bets, and use AI as a native part…",
       "postedAt": "2026-12-15T12:07:02-05:00",
       "compHint": "$217,800–$326,800, $207,000–$310,400, $196,100–$294,100, $185,200–$277,800",
@@ -237,31 +233,6 @@
         "fit": 89,
         "verdict": "strong",
         "rationale": "Senior Software Engineer, Product Platform at Block scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": []
-      }
-    },
-    {
-      "id": "0c2df632",
-      "source": "greenhouse",
-      "company": "Block",
-      "title": "Software Engineer, Bank Rails",
-      "location": "Bay Area, CA, United States of America",
-      "remote": true,
-      "url": "http://block.xyz/careers/jobs/5505294008?gh_jid=5505294008",
-      "descriptionText": "Block is one company built from many blocks, all united by the same purpose of economic empowerment. The blocks that form our foundational teams — People, Finance, Counsel, Hardware, Information Security, Platform Infrastructure Engineering, and more — provide support and guidance at the corporate level. They work across business groups and around the globe, spanning time zones and disciplines to develop inclusive People policies, forecast finances, give legal counsel, safeguard systems, nurture new initiatives, and more. Every challenge creates possibilities, and we need different perspectives to see them all. Bring yours to Block.\n\nThe Role\n\nThe Bank Rails team builds and runs the systems that move money between Block and the banking systems globally. We own ACH origination and receiving, wires, checks, faster payments and the bank account linking and verification that Square sellers and Cash App customers rely on to get paid. When a seller's deposit lands in their bank account, or a paycheck arrives in Cash App by direct deposit, it runs through our services.\n\nAs a L5 software engineer on the team, you will own ambiguous, multi-quarter problems, not just features. You will partner with our lead engineers on technical direction, then take that direction and deliver against it independently, leading projects that span multiple services from design through launch. You will show agency beyond your own team's boundaries: chasing a problem into another team's systems when that…",
-      "postedAt": "2026-12-15T12:07:02-05:00",
-      "compHint": "$180,000–$270,000, $171,000–$256,600, $162,000–$243,000, $153,000–$229,600",
-      "score": {
-        "fit": 89,
-        "verdict": "strong",
-        "rationale": "Software Engineer, Bank Rails at Block scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar.",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
@@ -312,31 +283,6 @@
         "fit": 89,
         "verdict": "strong",
         "rationale": "Software Engineer, Payment Interfaces at Block scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": []
-      }
-    },
-    {
-      "id": "86a8f92d",
-      "source": "greenhouse",
-      "company": "Block",
-      "title": "Staff Software Engineer, Cards",
-      "location": "Bay Area, CA, United States of America",
-      "remote": true,
-      "url": "http://block.xyz/careers/jobs/5196194008?gh_jid=5196194008",
-      "descriptionText": "Block is one company built from many blocks, all united by the same purpose: economic empowerment. We build technology that increases access and independence for sellers, individuals, and artists around the world. Working at Block means working on and across our brands—Square, Cash App, Afterpay, TIDAL, Spiral, and Proto— in roles that connect, enable, and push all of them forward faster.\n\nWe’re remote-first by design and operate with intelligence at the center of everything we do. At Block, you'll be challenged by some of the brightest, most creative minds in the industry and have the tools and autonomy to do the most meaningful work of your career.\n\nThe Role\n\nThe Cards team builds debit and credit products for Cash App customers and Square sellers. We build the services and experiences people and businesses rely on to get, use, and manage their cards. That includes moments where the details matter, such as activating a card, understanding a transaction, or locking a card when something looks wrong.\n\nAs a Staff Software Engineer on Cards, you’ll set technical direction for major debit and credit initiatives across Cash App and Square and build the services that make those experiences dependable. You’ll write production code and lead decisions where product services, mobile clients, and the issuing platform meet. You’ll identify where shared capabilities can serve both brands and where the needs of customers and sellers call for different approaches.\n\nYou Will\n\nLead major…",
-      "postedAt": "2026-12-15T12:07:02-05:00",
-      "compHint": "$263,600–$395,400, $263,600–$395,400, $263,600–$395,400, $263,600–$395,400",
-      "score": {
-        "fit": 89,
-        "verdict": "strong",
-        "rationale": "Staff Software Engineer, Cards at Block scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar.",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
@@ -548,32 +494,6 @@
           "Platform / reliability / observability — Ryan's secondary strength",
           "AI-native engineering (a SWE who drives AI adoption)",
           "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
-        ],
-        "concerns": [
-          "comp unstated"
-        ]
-      }
-    },
-    {
-      "id": "3ee39d2d",
-      "source": "greenhouse",
-      "company": "Dropbox",
-      "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
-      "location": "Remote - US: All locations",
-      "remote": true,
-      "url": "https://jobs.dropbox.com/listing/8469714?gh_jid=8469714",
-      "descriptionText": "Role Description\n\nAs a Staff Software Engineer on the Tigris Data Infrastructure team at Dropbox, you’ll design, build, and operate the distributed systems behind our object storage platform. You’ll write production software across public cloud and bare-metal data centers, tackling the systems problems that come with scaling storage, networking, and compute across regions.\n\nYou’ll work closely with Product Engineering and customers to turn real storage and networking constraints into practical designs. Some projects will start with a proof of concept in a customer’s environment. Others will involve reworking existing systems to handle more traffic, improve reliability, or make failures easier to diagnose and recover from.\n\nYou’ll help set the technical direction for a small, distributed team and lead projects from design through production. You’ll bring the same engineering discipline to the software you build and to how it’s deployed, monitored, and supported.\n\nOur Engineering Career Framework is viewable by anyone outside the company and describes what’s expected for our engineers at each of our career levels. Check out our blog post on this topic and more here .\n\nResponsibilities\n\nLead the design and implementation of distributed infrastructure software for Tigris’s object storage platform across public cloud and bare-metal data centers.\n\nDefine the technical direction for major platform projects, turn long-term goals into milestones, and lead delivery across teams while…",
-      "postedAt": "2026-12-15T11:04:04-05:00",
-      "score": {
-        "fit": 87,
-        "verdict": "strong",
-        "rationale": "Staff Infrastructure Software Engineer, Tigris Agent Cloud at Dropbox scores 87/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Product engineering. Concerns: comp unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "Product engineering"
         ],
         "concerns": [
           "comp unstated"
@@ -895,20 +815,127 @@
       }
     },
     {
-      "id": "bdea3d44",
-      "source": "adzuna",
-      "company": "Spring Health",
-      "title": "Senior Software Engineer II, AI Transformation",
-      "location": "New York City, New York",
+      "id": "259c6c83",
+      "source": "greenhouse",
+      "company": "Databricks",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Manufacturing",
+      "location": "Boston, Massachusetts",
       "remote": "unknown",
-      "url": "https://www.adzuna.com/details/6006599379?utm_medium=api&utm_source=e9201d43",
-      "descriptionText": "Our mission: eliminating every barrier to mental health. Spring Health is a global mental health company on a mission to eliminate every barrier to mental health. We're building a world where getting support is simple, personal, and built around the person, so care can continue through every job, move, health plan, and life stage. Our AI-native platform helps us deliver personalized support across self-guided tools, coaching, therapy, medication management, and specialty care. With outcomes ind…",
-      "postedAt": "2026-12-16T09:29:14Z",
-      "compHint": "$180,000 - $223,000",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494154002",
+      "descriptionText": "CSQ127R319\n\nAs a Sr. Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations. FDEs deliver with customer empathy, integrating with client systems, training, and other technical needs to help customers get most value out of their data.\n\nThis is a hands-on, customer-facing role for builders who thrive at the intersection of technology and business impact. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. FDEs are billable and know how to complete projects according to specification with exceptional customer empathy.\n\nThe impact you will have:\n\nProduction Solution Delivery: Lead impactful customer technical projects by delivering production-grade systems, designing and building reference architectures, custom applications and data ingestion and ML/AI model integration\n\nTransformational Impact: Guide strategic customers as they implement transformational big data projects including end-to-end design, build and deployment of industry-leading big data and AI…",
+      "postedAt": "2026-12-17T13:10:07-05:00",
       "score": {
         "fit": 84,
         "verdict": "strong",
-        "rationale": "Senior Software Engineer II, AI Transformation at Spring Health scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
+        "rationale": "Sr. Forward Deployed Engineer (FDE) - Manufacturing at Databricks scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: comp unstated; remote unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": [
+          "comp unstated",
+          "remote unstated"
+        ]
+      }
+    },
+    {
+      "id": "54726c52",
+      "source": "adzuna",
+      "company": "GEICO",
+      "title": "Staff Engineer- Java Platform & Applied AI",
+      "location": "Bethesda, Montgomery County",
+      "remote": "unknown",
+      "url": "https://www.adzuna.com/details/6008528393?utm_medium=api&utm_source=e9201d43",
+      "descriptionText": "Why Join GEICO? At GEICO, we offer a rewarding career where your ambitions are met with endless possibilities. Every day we honor our iconic brand by offering quality coverage to millions of customers and being there when they need us most. We thrive on relentless innovation to exceed our customers' expectations while making a real impact on local communities nationwide. Founded in 1936, GEICO is a member of the Berkshire Hathaway family of companies and one of the largest auto insurers in the …",
+      "postedAt": "2026-12-17T11:04:10Z",
+      "compHint": "$115,000 - $230,000",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Staff Engineer- Java Platform & Applied AI at GEICO scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: location \"Bethesda, Montgomery County\" — confirm US eligibility; remote unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": [
+          "location \"Bethesda, Montgomery County\" — confirm US eligibility",
+          "remote unstated"
+        ]
+      }
+    },
+    {
+      "id": "b000abaf",
+      "source": "adzuna",
+      "company": "Walmart",
+      "title": "Staff, Software Engineer - Backend",
+      "location": "Bentonville, Benton County",
+      "remote": "unknown",
+      "url": "https://www.adzuna.com/details/6008440328?utm_medium=api&utm_source=e9201d43",
+      "descriptionText": "Position Summary Staff, Software Engineer - Backend (Data Ventures) Role summary: The Backend Staff, Software Engineer plays a critical role in delivering scalable platform capabilities and driving the full software development lifecycle, including design, coding, testing, deployment, and maintenance. This position leads technical initiatives aligned with strategic roadmaps, applies cloud-native architecture principles, and integrates AI/ML solutions to enhance platform functionality. The role …",
+      "postedAt": "2026-12-17T09:15:15Z",
+      "compHint": "$143,000 - $286,000",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Staff, Software Engineer - Backend at Walmart scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: location \"Bentonville, Benton County\" — confirm US eligibility; remote unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": [
+          "location \"Bentonville, Benton County\" — confirm US eligibility",
+          "remote unstated"
+        ]
+      }
+    },
+    {
+      "id": "8b02d429",
+      "source": "adzuna",
+      "company": "Verkada",
+      "title": "Staff Backend Engineer - Licensing & Revenue Platform",
+      "location": "San Mateo, San Mateo County",
+      "remote": "unknown",
+      "url": "https://www.adzuna.com/details/6008377178?utm_medium=api&utm_source=e9201d43",
+      "descriptionText": "Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. We’ve got serious momentum in the market: more than 30,000 customers (including 100 of the Fortune 500), a $5.8B valuation , more than $1 billion in annualized bookings, and backing from CapitalG, Sequoia Capital, General Catalyst, …",
+      "postedAt": "2026-12-17T08:34:22Z",
+      "compHint": "$150,000 - $300,000",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Staff Backend Engineer - Licensing & Revenue Platform at Verkada scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: location \"San Mateo, San Mateo County\" — confirm US eligibility; remote unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": [
+          "location \"San Mateo, San Mateo County\" — confirm US eligibility",
+          "remote unstated"
+        ]
+      }
+    },
+    {
+      "id": "c75a32b6",
+      "source": "adzuna",
+      "company": "Sharp Performance",
+      "title": "Staff Software Engineer, AI & Platform Engineering",
+      "location": "US",
+      "remote": "unknown",
+      "url": "https://www.adzuna.com/details/6008025986?utm_medium=api&utm_source=e9201d43",
+      "descriptionText": "About the Role AI is fundamentally changing how software is built. At Sharp, we're not waiting to see how that plays out. We're building our engineering organization around it. We're hiring a Staff Software Engineer who operates at the intersection of modern software engineering, platform architecture, and applied AI. Sharp Performance runs a 1-1 coaching marketplace. The C-Squad owns the core platform behind it: the backend, data model, infrastructure, and integrations that every other squad b…",
+      "postedAt": "2026-12-17T04:28:14Z",
+      "compHint": "$200,000 - $225,000",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Staff Software Engineer, AI & Platform Engineering at Sharp Performance scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
@@ -921,100 +948,46 @@
       }
     },
     {
-      "id": "76a64270",
+      "id": "aba668d7",
       "source": "adzuna",
       "company": "True Talent Solutions Partners",
-      "title": "Member of Technical Staff, Full Stack",
+      "title": "Senior Software Engineer",
+      "location": "New York City, New York",
+      "remote": "unknown",
+      "url": "https://www.adzuna.com/details/6008000838?utm_medium=api&utm_source=e9201d43",
+      "descriptionText": "About the Role Join a small legal technology team building a comprehensive dataset of U.S. case law and the services that make it useful to AI platforms and legal professionals. You will work across backend systems and data pipelines, helping improve the reliability and accuracy of core legal data capabilities. What You'll Do Build pipelines that enrich legal documents with metadata about relationships between court decisions. Improve the reliability and accuracy of a large collection of web sc…",
+      "postedAt": "2026-12-17T03:50:56Z",
+      "compHint": "$220,000 - $280,000",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Senior Software Engineer at True Talent Solutions Partners scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": [
+          "remote unstated"
+        ]
+      }
+    },
+    {
+      "id": "c11688fe",
+      "source": "adzuna",
+      "company": "True Talent Solutions Partners",
+      "title": "Senior/Staff Full Stack Engineer",
       "location": "San Francisco, California",
       "remote": "unknown",
-      "url": "https://www.adzuna.com/details/6006599054?utm_medium=api&utm_source=e9201d43",
-      "descriptionText": "About the Role Join a small, highly technical team at a Series A/B AI infrastructure company building systems that help enterprise agents improve continuously. This backend-leaning full-stack role owns core platform infrastructure and product features that make agent evaluation and improvement more reliable. What You'll Do Build backend systems for agent evaluation and continuous improvement. Design and improve data models for evaluation datasets, experiments, agent traces, knowledge versions, …",
-      "postedAt": "2026-12-16T09:28:26Z",
-      "compHint": "$180,000 - $200,000",
+      "url": "https://www.adzuna.com/details/6007713127?utm_medium=api&utm_source=e9201d43",
+      "descriptionText": "About the Role Join the engineering team at a growing AI company working to accelerate drug discovery and improve human health. You will build foundational product systems that support researchers and help the platform scale. What You'll Do Build new product features and systems across frontend and backend. Design and own scalable backend services, APIs, and data pipelines across application, identity, storage, and machine learning layers. Ship production code in fast-moving development cycles …",
+      "postedAt": "2026-12-17T00:26:07Z",
+      "compHint": "$180,000 - $220,000",
       "score": {
         "fit": 84,
         "verdict": "strong",
-        "rationale": "Member of Technical Staff, Full Stack at True Talent Solutions Partners scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)"
-        ],
-        "concerns": [
-          "remote unstated"
-        ]
-      }
-    },
-    {
-      "id": "cd5544b0",
-      "source": "adzuna",
-      "company": "Beacon AI",
-      "title": "Senior Software Engineer, Backend",
-      "location": "San Carlos, San Mateo County",
-      "remote": "unknown",
-      "url": "https://www.adzuna.com/details/6006244798?utm_medium=api&utm_source=e9201d43",
-      "descriptionText": "About Beacon AI We’re a fast-moving team of aviators, engineers, and operators building an AI platform to make flying safer, more efficient, and more capable. Backed by top investors, we’ve secured a dozen Department of Defense contracts and partnered with major airlines to deliver mission-critical systems. We operate without silos or heavy processes. Small, focused teams own what they build, ship quickly, and learn fast, pushing the boundaries of how humans and AI work together in aviation. Ro…",
-      "postedAt": "2026-12-16T06:27:24Z",
-      "compHint": "$173,000 - $215,000",
-      "score": {
-        "fit": 84,
-        "verdict": "strong",
-        "rationale": "Senior Software Engineer, Backend at Beacon AI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: location \"San Carlos, San Mateo County\" — confirm US eligibility; remote unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)"
-        ],
-        "concerns": [
-          "location \"San Carlos, San Mateo County\" — confirm US eligibility",
-          "remote unstated"
-        ]
-      }
-    },
-    {
-      "id": "6b3f5e13",
-      "source": "adzuna",
-      "company": "Beacon AI",
-      "title": "Staff Software Engineer, Backend",
-      "location": "San Carlos, San Mateo County",
-      "remote": "unknown",
-      "url": "https://www.adzuna.com/details/6006051661?utm_medium=api&utm_source=e9201d43",
-      "descriptionText": "About Beacon AI We’re a fast-moving team of aviators, engineers, and operators building an AI platform to make flying safer, more efficient, and more capable. Backed by top investors, we’ve secured a dozen Department of Defense contracts and partnered with major airlines to deliver mission-critical systems. We operate without silos or heavy processes. Small, focused teams own what they build, ship quickly, and learn fast, pushing the boundaries of how humans and AI work together in aviation. Ro…",
-      "postedAt": "2026-12-16T03:01:27Z",
-      "compHint": "$215,000 - $235,000",
-      "score": {
-        "fit": 84,
-        "verdict": "strong",
-        "rationale": "Staff Software Engineer, Backend at Beacon AI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: location \"San Carlos, San Mateo County\" — confirm US eligibility; remote unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)"
-        ],
-        "concerns": [
-          "location \"San Carlos, San Mateo County\" — confirm US eligibility",
-          "remote unstated"
-        ]
-      }
-    },
-    {
-      "id": "21c47859",
-      "source": "adzuna",
-      "company": "Google",
-      "title": "Staff Software Engineer, AI and Modular Infrastructure",
-      "location": "San Jose, Santa Clara County",
-      "remote": "unknown",
-      "url": "https://www.adzuna.com/land/ad/6006040360?se=YOjx9pr58RGe849CeCczOA&utm_medium=api&utm_source=e9201d43&v=E626EDAD6BCA35361358DFA72BFC5DE0F0A36426",
-      "descriptionText": "info_outline X In most instances, this position requires in-person interviews as part of the hiring process. Minimum qualifications: Bachelor’s degree or equivalent practical experience. 8 years of experience in software development. 5 years of experience with full stack development, across back-end such as Java, Python, Golang, or C++ codebases, and front-end experience including JavaScript or TypeScript, HTML, CSS or equivalent. Experience in technical leadership. Experience designing softwar…",
-      "postedAt": "2026-12-16T02:45:48Z",
-      "compHint": "$207,000 - $300,000",
-      "score": {
-        "fit": 84,
-        "verdict": "strong",
-        "rationale": "Staff Software Engineer, AI and Modular Infrastructure at Google scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
+        "rationale": "Senior/Staff Full Stack Engineer at True Talent Solutions Partners scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
@@ -1318,13 +1291,37 @@
         ],
         "concerns": []
       }
+    },
+    {
+      "id": "c1819fab",
+      "source": "ashby",
+      "company": "OpenAI",
+      "title": "Staff Backend Software Engineer, Financial Engineering",
+      "location": "San Francisco",
+      "remote": true,
+      "url": "https://jobs.ashbyhq.com/openai/02b170ae-de32-46f5-8ef1-844b268681fe",
+      "descriptionText": "About the Team\n\nFinancial Engineering (FinEng) builds the financial systems behind ChatGPT, Codex, and OpenAI’s API platform. These products serve people, developers, and businesses around the world. We make them easy to buy, use, and pay for. Our systems support everything from individual subscriptions to usage-based billing and complex enterprise agreements.\n\nWe also build the foundations for how products are packaged, accessed, and used: product catalogs, SKUs and bundles, workspaces, entitlements, and usage metering. These systems connect what customers purchase to the capabilities they can access and the usage they can manage.\n\nThat reach creates challenging engineering problems. We build services and data pipelines that handle large volumes of usage and transactions, keep payments, product access, and financial records consistent across systems, and adapt as products and pricing change. The same foundations must support a simple checkout and the detailed spending controls a large business needs.\n\nYour work will help teams launch new products faster and give customers confidence in what they are paying for. The work spans customer experiences, backend services, and data systems, with opportunities to influence technical design and see your work through to production.\n\nWe’re hiring Staff+ engineers with strong backend experience. Experience in payments, billing, or financial systems is a strong plus, but not required.\n\nIn this role, you will:\n\n- Design and build systems…",
+      "postedAt": "2026-11-04T00:02:33.947+00:00",
+      "compHint": "$266K - $445K",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Staff Backend Software Engineer, Financial Engineering at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": []
+      }
     }
   ],
   "droppedSample": [
     {
       "company": "Airbnb",
       "title": "Account Executive",
-      "url": "https://careers.airbnb.com/positions/8485188?gh_jid=8485188",
+      "url": "https://careers.airbnb.com/positions/8485116?gh_jid=8485116",
       "reason": "off-role-family",
       "detail": "title matches no role-family term"
     },
@@ -1355,6 +1352,13 @@
       "url": "https://careers.airbnb.com/positions/8376045?gh_jid=8376045",
       "reason": "excluded-title",
       "detail": "title matches: intern, marketing"
+    },
+    {
+      "company": "Airbnb",
+      "title": "Business Operations and Growth Lead",
+      "url": "https://careers.airbnb.com/positions/8474214?gh_jid=8474214",
+      "reason": "off-role-family",
+      "detail": "title matches no role-family term"
     },
     {
       "company": "Airbnb",
@@ -1397,13 +1401,6 @@
       "url": "https://careers.airbnb.com/positions/8316843?gh_jid=8316843",
       "reason": "excluded-title",
       "detail": "title matches: manager"
-    },
-    {
-      "company": "Airbnb",
-      "title": "Creative Director Copy, Social",
-      "url": "https://careers.airbnb.com/positions/8394407?gh_jid=8394407",
-      "reason": "excluded-title",
-      "detail": "title matches: director"
     }
   ]
 }
