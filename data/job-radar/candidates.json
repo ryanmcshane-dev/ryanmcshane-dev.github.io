@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-24T19:37:28.554Z",
+  "generatedAt": "2026-12-25T19:24:36.445Z",
   "tier": "tier-1",
   "counts": {
-    "fetched": 1911,
-    "kept": 514,
-    "dropped": 1397,
+    "fetched": 1880,
+    "kept": 504,
+    "dropped": 1376,
     "byVerdict": {
       "strong": 91,
-      "possible": 206,
-      "weak": 176,
-      "skip": 41
+      "possible": 209,
+      "weak": 169,
+      "skip": 35
     },
     "droppedByReason": {
-      "excluded-title": 736,
-      "off-role-family": 475,
+      "excluded-title": 726,
+      "off-role-family": 469,
       "on-site-only": 18,
       "non-us-location": 143,
-      "below-comp-floor": 25
+      "below-comp-floor": 20
     }
   },
   "errors": [
@@ -26,9 +26,9 @@
       "message": "Lever \"plaid\" → HTTP 404"
     },
     {
-      "company": "Unum",
+      "company": "Workday",
       "ats": "workday",
-      "message": "Workday \"unum\" list (software engineer) → HTTP 429"
+      "message": "Workday \"workday\" list (software engineer) → HTTP 429"
     }
   ],
   "candidates": [
@@ -83,6 +83,33 @@
         ],
         "concerns": [
           "comp unstated"
+        ]
+      }
+    },
+    {
+      "id": "d2aa3222",
+      "source": "workday",
+      "company": "Unum",
+      "title": "Senior MLOps Engineer",
+      "location": "Chattanooga, Tennessee, USA — United States of America",
+      "remote": "unknown",
+      "url": "https://unum.wd1.myworkdayjobs.com/External/job/Chattanooga-Tennessee-USA/Senior-MLOps-Engineer_836516",
+      "descriptionText": "Job Posting End Date: December 31\n\nOur Fortune 500 company is driving a digital transformation and looking for forward-thinking innovators to disrupt how our industry thinks about and uses technology. As one of the world's leading employee benefits providers, we help millions of people gain affordable access to benefits that help them protect their families, their finances and their futures.\n\nAre you an asker of questions, a solver of problems, and a challenger of the status quo? Our mission is to provide a differentiated customer experience and exceed the expectations people have of technology at any company — not just insurers. \n\nWe are seeking individuals to join our team of talented IT professionals who share never-ending passion and an unwavering focus on our customer experience. Team members comfortable working in an agile, fast-paced, and delivery-focused environment thrive in our environment where we value an entrepreneurial spirit and those who challenge the status-quo.\n\nUnum is changing, and we’re excited about what’s next. Join us.\n\nGeneral Summary:\nWe’re looking for a hands-on Senior MLOps Engineer who has experience building and operating machine learning systems in production.\n\nThis is not primarily a data science/model-development role, and it is not a traditional DevOps position. We’re looking for someone who has personally worked across the production ML lifecycle, including CI/CD, model deployment and serving, monitoring, Kubernetes, cloud infrastructure,…",
+      "postedAt": "2026-12-18",
+      "score": {
+        "fit": 92,
+        "verdict": "strong",
+        "rationale": "Senior MLOps Engineer at Unum scores 92/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); HCM / group-benefits domain overlap — Ryan's EOI / Absence Management experience translates directly. Concerns: comp unstated; remote unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)",
+          "HCM / group-benefits domain overlap — Ryan's EOI / Absence Management experience translates directly"
+        ],
+        "concerns": [
+          "comp unstated",
+          "remote unstated"
         ]
       }
     },
@@ -167,60 +194,6 @@
       }
     },
     {
-      "id": "9015b262",
-      "source": "workday",
-      "company": "Workday",
-      "title": "P4 Sr Software Development Engineer",
-      "location": "USA, CA, Pleasanton — United States of America",
-      "remote": "unknown",
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/P4-Sr-Software-Development-Engineer_JR-0110776",
-      "descriptionText": "Your work days are brighter here.\n\nWe’re obsessed with making hard work pay off, for our people, our customers, and the world around us. As a Fortune 500 company and a leading AI platform for managing people, money, and agents, we’re shaping the future of work so teams can reach their potential and focus on what matters most. The minute you join, you’ll feel it. Not just in the products we build, but in how we show up for each other. Our culture is rooted in integrity, empathy, and shared enthusiasm. We’re in this together, tackling big challenges with bold ideas and genuine care. We look for curious minds and courageous collaborators who bring sun-drenched optimism and drive. Whether you're building smarter solutions, supporting customers, or creating a space where everyone belongs, you’ll do meaningful work with Workmates who’ve got your back. In return, we’ll give you the trust to take risks, the tools to grow, the skills to develop and the support of a company invested in you for the long haul. So, if you want to inspire a brighter work day for everyone, including yourself, you’ve found a match in Workday, and we hope to be a match for you too.\n\nAbout the Team\nWorkday, founded in 2005, stands as a groundbreaking force in the human capital and financial management industry, with a global presence and a diverse array of customers. Across our offices worldwide, our teams are united by a shared dedication to innovation, collaboration, and excellence!\n\nThe Core Services…",
-      "postedAt": "2026-11-04",
-      "score": {
-        "fit": 92,
-        "verdict": "strong",
-        "rationale": "P4 Sr Software Development Engineer at Workday scores 92/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); HCM / group-benefits domain overlap — Ryan's EOI / Absence Management experience translates directly. Concerns: comp unstated; remote unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "HCM / group-benefits domain overlap — Ryan's EOI / Absence Management experience translates directly"
-        ],
-        "concerns": [
-          "comp unstated",
-          "remote unstated"
-        ]
-      }
-    },
-    {
-      "id": "c07a9e4b",
-      "source": "workday",
-      "company": "Workday",
-      "title": "Senior Software Engineer",
-      "location": "USA, CA, Pleasanton — United States of America",
-      "remote": "unknown",
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Senior-Software-Engineer_JR-0107919",
-      "descriptionText": "Your work days are brighter here.\n\nWe’re obsessed with making hard work pay off, for our people, our customers, and the world around us. As a Fortune 500 company and a leading AI platform for managing people, money, and agents, we’re shaping the future of work so teams can reach their potential and focus on what matters most. The minute you join, you’ll feel it. Not just in the products we build, but in how we show up for each other. Our culture is rooted in integrity, empathy, and shared enthusiasm. We’re in this together, tackling big challenges with bold ideas and genuine care. We look for curious minds and courageous collaborators who bring sun-drenched optimism and drive. Whether you're building smarter solutions, supporting customers, or creating a space where everyone belongs, you’ll do meaningful work with Workmates who’ve got your back. In return, we’ll give you the trust to take risks, the tools to grow, the skills to develop and the support of a company invested in you for the long haul. So, if you want to inspire a brighter work day for everyone, including yourself, you’ve found a match in Workday, and we hope to be a match for you too.\n\nAbout the Team\nWorkday, founded in 2005, stands as a groundbreaking force in the human capital and financial management industry, with a global presence and a diverse array of customers. Across our offices worldwide, our teams are united by a shared dedication to innovation, collaboration, and excellence!\n\nThe Core Services…",
-      "postedAt": "2026-10-07",
-      "score": {
-        "fit": 92,
-        "verdict": "strong",
-        "rationale": "Senior Software Engineer at Workday scores 92/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); HCM / group-benefits domain overlap — Ryan's EOI / Absence Management experience translates directly. Concerns: comp unstated; remote unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)",
-          "HCM / group-benefits domain overlap — Ryan's EOI / Absence Management experience translates directly"
-        ],
-        "concerns": [
-          "comp unstated",
-          "remote unstated"
-        ]
-      }
-    },
-    {
       "id": "0c31d48b",
       "source": "greenhouse",
       "company": "Twilio",
@@ -273,13 +246,13 @@
       }
     },
     {
-      "id": "56d52b15",
+      "id": "35aceb8b",
       "source": "greenhouse",
       "company": "Block",
       "title": "Senior Software Engineer, Product Platform",
-      "location": "Bay Area, CA, United States of America",
+      "location": "New York, NY, United States of America",
       "remote": true,
-      "url": "http://block.xyz/careers/jobs/5438117008?gh_jid=5438117008",
+      "url": "http://block.xyz/careers/jobs/5440325008?gh_jid=5440325008",
       "descriptionText": "Block builds simple, powerful tools that make progress towards an economy that’s truly open to all.\n\nEach of our brands unlocks different aspects of the economy for more people. Square makes commerce and financial services accessible to sellers. Cash App is the easy way to spend, send, and store money. Afterpay is transforming the way customers manage their spending over time. TIDAL is a music platform that empowers artists to thrive as entrepreneurs. Bitkey is a simple self-custody wallet built for bitcoin. Proto is a suite of bitcoin mining products and services. Together, we’re helping build a financial system that is open to everyone. Join us.\n\nThe Role\n\nProduct Platform Engineering builds and unifies the foundational systems Block engineers use to create, ship, and operate products. Within Product Platform Engineering, the Data Stores team builds the database and storage platforms that help engineering teams manage data safely, reliably, and efficiently.\n\nWe are looking for a Senior Software Engineer with experience in databases and a generalist mindset. You will build new database platform capabilities, improve the systems engineers depend on every day, and work across backend services, distributed systems, cloud infrastructure, and developer tooling. This is a software engineering role for someone who enjoys going deep on database problems without being limited to one technical domain. You will ask good questions, make sound technical bets, and use AI as a native part…",
       "postedAt": "2026-12-18T16:24:29-05:00",
       "compHint": "$217,800–$326,800, $207,000–$310,400, $196,100–$294,100, $185,200–$277,800",
@@ -348,13 +321,13 @@
       }
     },
     {
-      "id": "86a8f92d",
+      "id": "5fcf0251",
       "source": "greenhouse",
       "company": "Block",
       "title": "Staff Software Engineer, Cards",
-      "location": "Bay Area, CA, United States of America",
+      "location": "New York, NY, United States of America",
       "remote": true,
-      "url": "http://block.xyz/careers/jobs/5196194008?gh_jid=5196194008",
+      "url": "http://block.xyz/careers/jobs/5207148008?gh_jid=5207148008",
       "descriptionText": "Block is one company built from many blocks, all united by the same purpose: economic empowerment. We build technology that increases access and independence for sellers, individuals, and artists around the world. Working at Block means working on and across our brands—Square, Cash App, Afterpay, TIDAL, Spiral, and Proto— in roles that connect, enable, and push all of them forward faster.\n\nWe’re remote-first by design and operate with intelligence at the center of everything we do. At Block, you'll be challenged by some of the brightest, most creative minds in the industry and have the tools and autonomy to do the most meaningful work of your career.\n\nThe Role\n\nThe Cards team builds debit and credit products for Cash App customers and Square sellers. We build the services and experiences people and businesses rely on to get, use, and manage their cards. That includes moments where the details matter, such as activating a card, understanding a transaction, or locking a card when something looks wrong.\n\nAs a Staff Software Engineer on Cards, you’ll set technical direction for major debit and credit initiatives across Cash App and Square and build the services that make those experiences dependable. You’ll write production code and lead decisions where product services, mobile clients, and the issuing platform meet. You’ll identify where shared capabilities can serve both brands and where the needs of customers and sellers call for different approaches.\n\nYou Will\n\nLead major…",
       "postedAt": "2026-12-18T16:23:14-05:00",
       "compHint": "$263,600–$395,400, $263,600–$395,400, $263,600–$395,400, $263,600–$395,400",
@@ -625,6 +598,32 @@
           "Platform / reliability / observability — Ryan's secondary strength",
           "AI-native engineering (a SWE who drives AI adoption)",
           "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
+        ],
+        "concerns": [
+          "comp unstated"
+        ]
+      }
+    },
+    {
+      "id": "3ee39d2d",
+      "source": "greenhouse",
+      "company": "Dropbox",
+      "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
+      "location": "Remote - US: All locations",
+      "remote": true,
+      "url": "https://jobs.dropbox.com/listing/8469714?gh_jid=8469714",
+      "descriptionText": "Role Description\n\nAs a Staff Software Engineer on the Tigris Data Infrastructure team at Dropbox, you’ll design, build, and operate the distributed systems behind our object storage platform. You’ll write production software across public cloud and bare-metal data centers, tackling the systems problems that come with scaling storage, networking, and compute across regions.\n\nYou’ll work closely with Product Engineering and customers to turn real storage and networking constraints into practical designs. Some projects will start with a proof of concept in a customer’s environment. Others will involve reworking existing systems to handle more traffic, improve reliability, or make failures easier to diagnose and recover from.\n\nYou’ll help set the technical direction for a small, distributed team and lead projects from design through production. You’ll bring the same engineering discipline to the software you build and to how it’s deployed, monitored, and supported.\n\nOur Engineering Career Framework is viewable by anyone outside the company and describes what’s expected for our engineers at each of our career levels. Check out our blog post on this topic and more here .\n\nResponsibilities\n\nLead the design and implementation of distributed infrastructure software for Tigris’s object storage platform across public cloud and bare-metal data centers.\n\nDefine the technical direction for major platform projects, turn long-term goals into milestones, and lead delivery across teams while…",
+      "postedAt": "2026-12-18T10:24:06-05:00",
+      "score": {
+        "fit": 87,
+        "verdict": "strong",
+        "rationale": "Staff Infrastructure Software Engineer, Tigris Agent Cloud at Dropbox scores 87/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Product engineering. Concerns: comp unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)",
+          "Product engineering"
         ],
         "concerns": [
           "comp unstated"
@@ -921,13 +920,65 @@
       }
     },
     {
+      "id": "783831d7",
+      "source": "adzuna",
+      "company": "Zip",
+      "title": "Senior Software Engineer (Merchant & Partner Solutions)",
+      "location": "Grand Central, Manhattan",
+      "remote": true,
+      "url": "https://www.adzuna.com/land/ad/6020992447?se=xgTX0JgA8hGIIfOwjlDbWg&utm_medium=api&utm_source=e9201d43&v=8059510DAB8618E106E624391F3F096E78A302B8",
+      "descriptionText": "• Build the payments infrastructure that enables Zip customers to transact securely and seamlessly at scale. • Bring deep frontend, backend, and payments expertise, strong technical ownership, and practical AI fluency to solve complex engineering challenges. • Remote-first opportunity for US-based employees with the option to work in-person out of our Manhattan office Start your adventure with Zip Join Zip’s Merchant and Partner Solutions (MPS) team and help build the payments infrastructure th…",
+      "postedAt": "2026-12-25T12:14:58Z",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Senior Software Engineer (Merchant & Partner Solutions) at Zip scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: comp unstated; location \"Grand Central, Manhattan\" — confirm US eligibility.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": [
+          "comp unstated",
+          "location \"Grand Central, Manhattan\" — confirm US eligibility"
+        ]
+      }
+    },
+    {
+      "id": "76382eb1",
+      "source": "adzuna",
+      "company": "Zip",
+      "title": "Senior Software Engineer, Backend",
+      "location": "Grand Central, Manhattan",
+      "remote": true,
+      "url": "https://www.adzuna.com/land/ad/6020992441?se=xgTX0JgA8hGIIfOwjlDbWg&utm_medium=api&utm_source=e9201d43&v=AE89558A58C8FBEC2F3169A065DCB0E4B74374AD",
+      "descriptionText": "• Build the payments infrastructure that enables Zip customers to transact securely and seamlessly at scale. • Bring deep backend and payments expertise, strong technical ownership, and practical AI fluency to solve complex engineering challenges. • Remote-first opportunity for US-based employees with the option to work in-person out of our Manhattan office Start your adventure with Zip Join Zip’s Engineering team and help build the payments infrastructure that powers how our customers transact…",
+      "postedAt": "2026-12-25T12:14:58Z",
+      "score": {
+        "fit": 84,
+        "verdict": "strong",
+        "rationale": "Senior Software Engineer, Backend at Zip scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: comp unstated; location \"Grand Central, Manhattan\" — confirm US eligibility.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)"
+        ],
+        "concerns": [
+          "comp unstated",
+          "location \"Grand Central, Manhattan\" — confirm US eligibility"
+        ]
+      }
+    },
+    {
       "id": "002e9117",
       "source": "adzuna",
       "company": "Google",
       "title": "Senior Staff Software Engineer, Open Agent Infrastructure, GKE",
       "location": "Sunnyvale, Santa Clara County",
       "remote": "unknown",
-      "url": "https://www.adzuna.com/land/ad/6019754735?se=qrhWctH_8RG9T98GgRMdPQ&utm_medium=api&utm_source=e9201d43&v=11A072FF3803CD515A3F6BDC5E39E0F71C8B14D7",
+      "url": "https://www.adzuna.com/land/ad/6019754735?se=aCY70ZgA8hGIIfOwjlDbWg&utm_medium=api&utm_source=e9201d43&v=11A072FF3803CD515A3F6BDC5E39E0F71C8B14D7",
       "descriptionText": "info_outline X In most instances, this position requires in-person interviews as part of the hiring process. Minimum qualifications: Bachelor’s degree or equivalent practical experience. 8 years of experience in software development. 7 years of experience building and developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage, or hardware architecture. Experience designing, building, and operating large-scale distributed systems, wit…",
       "postedAt": "2026-12-24T05:49:35Z",
       "compHint": "$262,000 - $364,000",
@@ -942,33 +993,6 @@
           "AI-native engineering (a SWE who drives AI adoption)"
         ],
         "concerns": [
-          "remote unstated"
-        ]
-      }
-    },
-    {
-      "id": "b1f16418",
-      "source": "adzuna",
-      "company": "Google",
-      "title": "Staff Software Engineer, Persistent Disk, AI and Infrastructure",
-      "location": "Kirkland, King County",
-      "remote": "unknown",
-      "url": "https://www.adzuna.com/land/ad/6019517809?se=qrhWctH_8RG9T98GgRMdPQ&utm_medium=api&utm_source=e9201d43&v=485D64AE735B65C7F23128E7C3AD74D6662FAAE6",
-      "descriptionText": "info_outline X In most instances, this position requires in-person interviews as part of the hiring process. Minimum qualifications: Bachelor’s degree or equivalent practical experience. 8 years of experience in software development. 5 years of experience building and developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage, or hardware architecture. Experience in software engineering principles, design patterns, and system archite…",
-      "postedAt": "2026-12-24T01:49:05Z",
-      "compHint": "$207,000 - $300,000",
-      "score": {
-        "fit": 84,
-        "verdict": "strong",
-        "rationale": "Staff Software Engineer, Persistent Disk, AI and Infrastructure at Google scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: location \"Kirkland, King County\" — confirm US eligibility; remote unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)"
-        ],
-        "concerns": [
-          "location \"Kirkland, King County\" — confirm US eligibility",
           "remote unstated"
         ]
       }
@@ -1281,30 +1305,6 @@
         "fit": 84,
         "verdict": "strong",
         "rationale": "Forward Deployed Engineer (FDE), Financial Services- NYC at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)"
-        ],
-        "concerns": []
-      }
-    },
-    {
-      "id": "bdfdce67",
-      "source": "ashby",
-      "company": "OpenAI",
-      "title": "Forward Deployed Engineer (FDE) - NYC",
-      "location": "New York City",
-      "remote": true,
-      "url": "https://jobs.ashbyhq.com/openai/9471b38b-f65c-4a01-9626-bd33fca90f1d",
-      "descriptionText": "About the team\n\nOpenAI’s Forward Deployed Engineering team partners with customers to turn research breakthroughs into production systems. We operate at the intersection of customer delivery and core platform development.\n\n \n\nAbout the role\n\nForward Deployed Engineers (FDEs) lead complex end-to-end deployments of frontier models in production alongside our most strategic customers. You will own discovery, technical scoping, system design, build, and production rollout, partnering directly with customer engineering and domain teams.\n\n \n\nYou will measure success through production adoption, measurable workflow impact, and eval-driven feedback that changes product and model roadmaps. You’ll work closely with our Product, Research, Partnerships, GRC, Security, and GTM teams.\n\n \n\nThis role is based in New York. We use a hybrid work model of 3 days in the office per week. We offer relocation assistance. Travel up to 50% is required.\n\n \n\nIn this role you will\n\n- Own technical delivery across multiple deployments from first prototype to stable production\n\n- Build full-stack systems that deliver customer value and sharpen how we learn\n\n- Embed closely with customer teams, understand their needs, and guide adoption of what you build\n\n- Scope work, sequence delivery, and remove blockers early\n\n- Make trade-offs between scope, speed, and quality; adjust plans to protect delivery\n\n- Contribute directly in the code when progress or clarity depends on it\n\n- Codify working patterns into…",
-      "postedAt": "2026-11-05T21:21:22.242+00:00",
-      "compHint": "$185K - $300K",
-      "score": {
-        "fit": 84,
-        "verdict": "strong",
-        "rationale": "Forward Deployed Engineer (FDE) - NYC at OpenAI scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption).",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
