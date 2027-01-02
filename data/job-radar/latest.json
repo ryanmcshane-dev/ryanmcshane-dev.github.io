@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2027-01-01T20:57:53.067Z",
+  "generatedAt": "2027-01-02T19:00:56.194Z",
   "tier": "tier-1",
   "counts": {
-    "fetched": 1874,
-    "kept": 517,
-    "dropped": 1357,
+    "fetched": 1781,
+    "kept": 447,
+    "dropped": 1334,
     "byVerdict": {
-      "strong": 89,
-      "possible": 226,
-      "weak": 157,
-      "skip": 45
+      "strong": 86,
+      "possible": 189,
+      "weak": 137,
+      "skip": 35
     },
     "droppedByReason": {
-      "excluded-title": 715,
-      "off-role-family": 477,
+      "excluded-title": 706,
+      "off-role-family": 465,
       "on-site-only": 18,
-      "non-us-location": 142,
-      "below-comp-floor": 5
+      "non-us-location": 144,
+      "below-comp-floor": 1
     }
   },
   "errors": [
@@ -26,14 +26,29 @@
       "message": "Workday \"workday\" list (software engineer) → HTTP 429"
     },
     {
+      "company": "Unum",
+      "ats": "workday",
+      "message": "Workday \"unum\" list (software engineer) → HTTP 429"
+    },
+    {
       "company": "Plaid",
       "ats": "lever",
       "message": "Lever \"plaid\" → HTTP 404"
     },
     {
-      "company": "Unum",
-      "ats": "workday",
-      "message": "Workday \"unum\" list (software engineer) → HTTP 429"
+      "company": "Adzuna",
+      "ats": "adzuna",
+      "message": "Adzuna \"senior software engineer\" → HTTP 503"
+    },
+    {
+      "company": "Adzuna",
+      "ats": "adzuna",
+      "message": "Adzuna \"backend engineer\" → HTTP 503"
+    },
+    {
+      "company": "Adzuna",
+      "ats": "adzuna",
+      "message": "Adzuna \"ai engineer\" → HTTP 503"
     }
   ],
   "items": [
@@ -224,13 +239,13 @@
       }
     },
     {
-      "id": "35aceb8b",
+      "id": "56d52b15",
       "source": "greenhouse",
       "company": "Block",
       "title": "Senior Software Engineer, Product Platform",
-      "location": "New York, NY, United States of America",
+      "location": "Bay Area, CA, United States of America",
       "remote": true,
-      "url": "http://block.xyz/careers/jobs/5440325008?gh_jid=5440325008",
+      "url": "http://block.xyz/careers/jobs/5438117008?gh_jid=5438117008",
       "descriptionText": "Block builds simple, powerful tools that make progress towards an economy that’s truly open to all.\n\nEach of our brands unlocks different aspects of the economy for more people. Square makes commerce and financial services accessible to sellers. Cash App is the easy way to spend, send, and store money. Afterpay is transforming the way customers manage their spending over time. TIDAL is a music platform that empowers artists to thrive as entrepreneurs. Bitkey is a simple self-custody wallet built for bitcoin. Proto is a suite of bitcoin mining products and services. Together, we’re helping…",
       "postedAt": "2026-12-18T16:24:29-05:00",
       "compHint": "$217,800–$326,800, $207,000–$310,400, $196,100–$294,100, $185,200–$277,800",
@@ -519,6 +534,32 @@
         "fit": 89,
         "verdict": "strong",
         "rationale": "Senior Software Engineer, Fullstack (Capital Orchestration) at Affirm scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
+        "matched": [
+          "Backend / distributed / event-driven — Ryan's core strength",
+          "Senior / staff / lead level",
+          "Platform / reliability / observability — Ryan's secondary strength",
+          "AI-native engineering (a SWE who drives AI adoption)",
+          "Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar"
+        ],
+        "concerns": [
+          "comp unstated"
+        ]
+      }
+    },
+    {
+      "id": "cea72d81",
+      "source": "greenhouse",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Backend (Observability)",
+      "location": "Remote US",
+      "remote": true,
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040396003",
+      "descriptionText": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nThe Observability team builds the platform every Affirm engineer relies on to understand the behavior and performance of our systems. Our platform ingests 200+ TB/day of metrics, logs, and traces from hundreds of services across 80+ Kubernetes clusters, and when a user's checkout fails, our data is how engineers find out why. Over the next year, we’re moving to wide events, with one context-rich event per request,…",
+      "postedAt": "2026-12-01T14:26:48-05:00",
+      "score": {
+        "fit": 89,
+        "verdict": "strong",
+        "rationale": "Staff Software Engineer, Backend (Observability) at Affirm scores 89/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption); Large, reputable, remote-friendly engineering org with a strong Java / distributed-systems bar. Concerns: comp unstated.",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
@@ -847,44 +888,20 @@
       }
     },
     {
-      "id": "8043bbce",
-      "source": "greenhouse",
-      "company": "Dropbox",
-      "title": "Infrastructure Software Engineer, Fleet Automation",
-      "location": "Remote - US: Select locations",
-      "remote": true,
-      "url": "https://jobs.dropbox.com/listing/8522670?gh_jid=8522670",
-      "descriptionText": "Role Description\n\nAs an Infrastructure Engineer, your role will be crucial in shaping and constructing the robust systems that not only support our current flagship products but also lay the groundwork for the next wave of engineering innovations. From optimizing user experiences across various projects to ensuring seamless scalability and data integrity, you'll be at the forefront of shaping the technological backbone of our platform.\n\nCollaborating closely with cross-functional teams, you'll leverage your expertise to tackle audacious challenges and push the boundaries of what's possible.…",
-      "postedAt": "2027-01-01T03:07:31-05:00",
-      "score": {
-        "fit": 84,
-        "verdict": "strong",
-        "rationale": "Infrastructure Software Engineer, Fleet Automation at Dropbox scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: comp unstated.",
-        "matched": [
-          "Backend / distributed / event-driven — Ryan's core strength",
-          "Senior / staff / lead level",
-          "Platform / reliability / observability — Ryan's secondary strength",
-          "AI-native engineering (a SWE who drives AI adoption)"
-        ],
-        "concerns": [
-          "comp unstated"
-        ]
-      }
-    },
-    {
-      "id": "cbbdc202",
+      "id": "4715dd6b",
       "source": "adzuna",
-      "company": "Noda Ai",
-      "title": "Senior / Staff Quality Software Engineer",
-      "location": "Austin, Travis County",
+      "company": "True Talent Solutions Partners",
+      "title": "Staff/Principal Software Engineer",
+      "location": "US",
       "remote": "unknown",
-      "url": "https://www.adzuna.com/details/6027426472?utm_medium=api&utm_source=e9201d43",
-      "descriptionText": "Senior / Staff Quality Software Engineer – NODA AI Location: Austin, TX (On-site, with less than 10% travel) Clearance Requirement: U.S. Citizen with the ability to obtain a security clearance About NODA NODA is a veteran-owned, venture-backed technology company transforming how unmanned systems collaborate in complex, mission-critical environments. Our distributed orchestration platform enables autonomous coordination of heterogeneous unmanned systems across air, sea, land, and space, with vit…",
-      "postedAt": "2027-01-01T02:47:26Z",
+      "url": "https://www.adzuna.com/details/6029454906?utm_medium=api&utm_source=e9201d43",
+      "descriptionText": "About the Role Join a small, high-performing fintech team building a financial platform for software companies. You will develop full-stack products for contracts, billing, invoicing, and payments, helping bring agentic AI-driven solutions to customers. What You'll Do Own production backend services end to end. Build and ship full-stack features across customer-facing financial products. Work across the product to deliver features quickly as part of a small team. What We're Looking For At least…",
+      "postedAt": "2027-01-02T07:26:58Z",
+      "compHint": "$250,000 - $300,000",
       "score": {
         "fit": 84,
         "verdict": "strong",
-        "rationale": "Senior / Staff Quality Software Engineer at Noda Ai scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: comp unstated; remote unstated.",
+        "rationale": "Staff/Principal Software Engineer at True Talent Solutions Partners scores 84/100 (strong) on the Tier-1 deterministic pass. Matched: Backend / distributed / event-driven — Ryan's core strength; Senior / staff / lead level; Platform / reliability / observability — Ryan's secondary strength; AI-native engineering (a SWE who drives AI adoption). Concerns: remote unstated.",
         "matched": [
           "Backend / distributed / event-driven — Ryan's core strength",
           "Senior / staff / lead level",
@@ -892,7 +909,6 @@
           "AI-native engineering (a SWE who drives AI adoption)"
         ],
         "concerns": [
-          "comp unstated",
           "remote unstated"
         ]
       }
